@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-11-29T02:46:06.492871+00:00",
+  "generated_at": "2026-11-30T03:05:18.916564+00:00",
   "lookback_hours": 168,
   "source_count": 13,
   "item_count": 27,
   "podcasts": [
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "Coding is solved—now what do we do? | Simon Willison",
+      "published_at": "2026-11-29T13:31:32+00:00",
+      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "summary": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
+      "audio_url": "https://api.substack.com/feed/podcast/225548309/71d8275eeec412027acf9c647a26c592.mp3",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "Why the Road to Rosie Starts With a Vacuum | Matic",
+      "published_at": "2026-11-29T11:00:00+00:00",
+      "url": "https://a16z.simplecast.com/episodes/why-the-road-to-rosie-starts-with-a-vacuum-matic-QkfBfhYW",
+      "summary": "The race to build a robot for the home is increasingly focused on humanoids. Matic is taking the opposite approach: start with one mundane chore, make the robot reliable enough that families actually trust it, and build toward “Rosie the Robot” from there. For The Method , Sophia Dew visits Matic’s Mountain View factory and sits down with co-founder Mehul Nariyawala to understand why the company started with floor cleaning, why navigating a home can be harder than it looks, and why Matic believes real-world deployment matters more than impressive demos. Mehul lays out a three-step path from perception to manipulation to full-body automation. Along the way, they get into vision-first robotics, on-device AI, manufacturing and quality control, the limits of simulated training data, and a larger product philosophy: don’t start with the most ambitious technology. Start with a problem people need solved, earn their trust, and expand from there. Resources: Follow Mehul Nariyawala on X: https://x.com/mehul Follow Sophia Dew on X: https://x.com/sophiadew Matic: https://maticrobots.com/ Follow Matic on X: https://x.com/maticrobots Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/9494846d-8091-4dd0-bc8b-d73a61b3a149/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=9494846d-8091-4dd0-bc8b-d73a61b3a149&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
     {
       "source": "Lenny's Podcast",
       "domain": "ai",
@@ -261,18 +285,6 @@
       "source_type": "rss"
     },
     {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)",
-      "published_at": "2026-11-24T11:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE",
-      "summary": "When Apple Pay launched in the U.S., only about 3% of merchants accepted contactless payments. A decade later, Jennifer Bailey has helped expand it to 75 markets and more than 11,000 bank and network partners. Jennifer joins a16z General Partner Alex Rampell to tell the story of building Apple Pay, from solving the chicken-and-egg problem of banks, merchants, and consumers to designing payments around security and privacy without Apple seeing individual transactions. They also discuss the expansion from payments into transit, tickets, car and hotel keys, and digital IDs, plus why customer experience, patience, and timing have shaped Jennifer’s approach to building new products inside Apple. Resources: Follow Jennifer Bailey on LinkedIn: https://www.linkedin.com/in/jbaileyz Bailey: Follow Alex Rampell on X: https://x.com/arampell Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/02cb7d51-09f9-4aae-907e-64eee1212c6d/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=02cb7d51-09f9-4aae-907e-64eee1212c6d&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
       "source": "All-In Podcast",
       "domain": "ai",
       "language": "en",
@@ -318,18 +330,6 @@
       "summary": "Christopher Merrill is the Co-Founder and CEO of Harrison Street, a $110 billion alternative real assets manager that spans real estate, infrastructure, and credit. Our conversation covers investing in demographic-driven real estate and building a differentiated firm by challenging conventional wisdom and learning from mistakes. Learn More Follow Ted on X at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant",
       "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.529_-_Chris_Merrill_-_AUDIO_V1.2.mp3?dest-id=482814",
       "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
-      "source_type": "rss"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "First principles: What it takes to be a great product manager in the AI era | Sherif Mansour",
-      "published_at": "2026-11-22T13:31:53+00:00",
-      "url": "https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to",
-      "summary": "Sherif Mansour on why PMs are thriving in the AI era, the artist PM advantage, and why juniors are your secret weapon now",
-      "audio_url": "https://api.substack.com/feed/podcast/224503136/c3eb6c0917fda5bcefa5862e3b0c1835.mp3",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
       "source_type": "rss"
     }
   ],
