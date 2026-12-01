@@ -1,9 +1,93 @@
 {
-  "generated_at": "2026-11-30T03:05:18.916564+00:00",
+  "generated_at": "2026-12-01T10:20:32.598595+00:00",
   "lookback_hours": 168,
   "source_count": 13,
-  "item_count": 27,
+  "item_count": 25,
   "podcasts": [
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "published_at": "2026-11-30T22:02:40+00:00",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "summary": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+      "audio_url": "",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "published_at": "2026-11-30T18:51:36+00:00",
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+      "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a22d9e-c7cb-74e8-9595-ef608c45e0cc/01a22da3-67b8-7d4f-b681-dc81d3bd6203.mp3",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+      "published_at": "2026-11-30T16:02:00+00:00",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+      "summary": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
+      "audio_url": "",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "url": "https://latent.space/p/canva/",
+      "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+      "audio_url": "",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+      "published_at": "2026-11-30T13:04:13+00:00",
+      "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+      "summary": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
+      "audio_url": "https://api.substack.com/feed/podcast/226571167/873e59bc8ed21c8140f069de87eb7b64.mp3",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "What Actually Makes a Startup Defensible? | Andrey Fradkin",
+      "published_at": "2026-11-30T11:00:00+00:00",
+      "url": "https://a16z.simplecast.com/episodes/what-actually-makes-a-startup-defensible-andrey-fradkin-jm3UQSDA",
+      "summary": "Founders talk constantly about network effects, flywheels, data moats, and defensibility. But how much of that language actually helps predict which companies win? a16z’s Martin Casado sits down with economist Andrey Fradkin to reconcile the startup vocabulary of defensibility with the way economists think about competition. They unpack when network effects are real, why marketplaces and platforms can create durable advantages, and why simply having a feedback loop does not necessarily create a moat. They also discuss the limits of these frameworks. In fast-growing or entirely new markets, worrying too early about defensibility can cause investors to miss great companies, because the technology, business model, and competitive landscape are still being created. Resources: Follow Andrey Fradkin on X: https://x.com/AndreyFradkin Andrey Fradkin: https://andreyfradkin.com/ Justified Posteriors : https://justifiedposteriors.com/ Follow Martin Casado on X: https://x.com/martin_casado Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/b91f2671-462b-42b0-991d-8bec1ae6f13f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=b91f2671-462b-42b0-991d-8bec1ae6f13f&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
+    {
+      "source": "Capital Allocators",
+      "domain": "invest",
+      "language": "en",
+      "title": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)",
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "url": "https://tedseides.libsyn.com/calpers-250-billion-private-equity-turnaround-anton-orlich-ep530-0",
+      "summary": "Anton Orlich is Deputy Chief Investment Officer and Head of Private Markets at CalPERS. Over the last four years, Anton led a transformation of CalPERS $250 billion private markets investing program from a lower quartile to top-decile performer. The astounding results have been the primary driver of the pension's increase in funding status from 60% to 85%. Our conversation covers each aspect of the playbook behind the turnaround, which also was the subject of a recent Harvard Business School case study. It's a story you won't want to miss. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on X at @tseides or LinkedIn Subscribe to the mailing list ( https://capitalallocators. com/ ) Access Transcript with Premium Membership ( https://capitalallocators. com/signup ) Editing and post-production work for this episode was provided by The Podcast Consultant ( https://thepodcastconsultant. com )",
+      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.530_Anton_Orlich_-_AUDIO_V1.mp3?dest-id=482814",
+      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
+      "source_type": "rss"
+    },
     {
       "source": "Lenny's Podcast",
       "domain": "ai",
@@ -126,31 +210,6 @@
       "source_type": "rss"
     },
     {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "published_at": "2026-11-26T23:02:48+00:00",
-      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
-      "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a21990-d1c6-7a0c-b8e0-fa2c1f04b55c/01a21990-d354-76be-8342-c5bfbf222b77.mp3",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "This Thanksgiving, we at SemiAnalysis are thankful for the gift of Bremsstrahlung radiation",
-      "published_at": "2026-11-26T16:03:46+00:00",
-      "url": "https://www.youtube.com/watch?v=RvLfrZamvJU",
-      "summary": "This Thanksgiving, we at SemiAnalysis are thankful for the gift of Bremsstrahlung radiation",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "RvLfrZamvJU"
-    },
-    {
       "source": "a16z",
       "domain": "ai",
       "language": "en",
@@ -175,30 +234,6 @@
       "source_type": "rss"
     },
     {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-      "published_at": "2026-11-25T22:28:01+00:00",
-      "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
-      "summary": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t...",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a214b9-5541-758c-b9a3-1d85f48144ff/01a214d7-cbb8-79f1-a627-087a38d098e9.mp3",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
-      "published_at": "2026-11-25T22:23:41+00:00",
-      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
-      "summary": "November 25, 2026 — From Erdős problems to new bounds for matrix multiplication and Fourier transforms.",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
       "source": "Lenny's Podcast",
       "domain": "ai",
       "language": "en",
@@ -208,18 +243,6 @@
       "summary": "Watch now (32 mins) | 🎙️ My late-2026 How I AI bench: GPT-6.2 disappointed me, Opus 5.5 is my least annoying daily driver, and Gemini 4 Neon is now my top pick",
       "audio_url": "https://api.substack.com/feed/podcast/226276789/784fb4d5819cc07349df297996db3655.mp3",
       "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "Replay: Principles and Algorithms for Work and Life | Ray Dalio (2019)",
-      "published_at": "2026-11-25T11:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/replay-principles-and-algorithms-for-work-and-life-ray-dalio-2019-c5Xl8LYw",
-      "summary": "Can you turn the lessons you learn from experience into a repeatable system for making better decisions? Ray Dalio argues that writing down the principles behind your decisions, testing them against history, and eventually turning them into algorithms can help. In this archive conversation, Ray joins a16z’s Alex Rampell and Sonal Chokshi to discuss decision-making under uncertainty, learning from mistakes, and why understanding cause and effect matters more than blindly trusting a black-box model. They also get into radical open-mindedness, judging people on process rather than outcomes, building teams around complementary strengths, and why knowing what you don’t know may be more valuable than what you do. Resources: Follow Ray Dalio on X: https://x.com/RayDalio X Blog Follow Alex Rampell on X: https://x.com/arampell Andreessen Horowitz Follow Sonal Chokshi on X: https://x.com/smc90 Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/aa7582d3-bf6b-4e30-8ea2-ce0403927f04/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=aa7582d3-bf6b-4e30-8ea2-ce0403927f04&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
       "source_type": "rss"
     },
     {
@@ -282,54 +305,6 @@
       "summary": "Scott Wu is the CEO and co-founder of Cognition, the company behind the AI coding agent Devin. Cognition made its first dollar of revenue in September 2024. Less than two years later, it crossed a $1 billion run rate, and Citi is rolling Devin out to about 14,000 engineers as it brings software projects in-house. We talk about what that means for the job of an engineer, and the trade-off between buying too much compute and not having enough to serve your customers. Scott thinks major breaches at some of the world's largest companies and government agencies are almost inevitable in the next six to 12 months. As AI agents start working in swarms, they're finding flaws that have gone unnoticed for years. I ask him what companies should be doing now and why he still thinks the attackers will lose in the long run. Please enjoy my conversation with Scott Wu. For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠here⁠⁠. ----- Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠colossus.com/subscribe⁠⁠⁠. ----- ⁠⁠⁠Ramp’s⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠ramp.com/invest⁠⁠⁠⁠ to sign up for free and get a $250 welcome bonus. ----- Trusted by thousands of businesses, ⁠⁠⁠Vanta⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠vanta.com/invest⁠⁠⁠. ----- ⁠⁠WorkOS⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel. ----- ⁠⁠Rogo⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠rogo.ai/invest⁠⁠. ----- ⁠⁠⁠Ridgeline⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠⁠⁠. ----- Editing and post-production work for this episode was provided by ⁠⁠The Podcast Consultant⁠⁠. Timestamps: (00:02:03) Cognition by the Numbers (00:04:37) Why Major Breaches Are Coming (00:11:04) Bringing AI Defense to Enterprises (00:14:40) How Dangerous Are Agent Swarms? (00:22:25) Why Compute Is the New Oil (00:27:53) The Compute Planning Tightrope (00:33:53) Rolling Out Devin at Scale (00:37:22) The Engineer's New Job (00:41:12) Agents Triggering More Agents (00:46:26) Open Models and the Frontier (00:49:43) Testing AI Against Real Engineering (00:53:26) Why Cognition Stays Independent (00:56:08) Recruiting for a Generational Company (00:59:40) Leading In the AI Era",
       "audio_url": "https://traffic.megaphone.fm/CLS5759445410.mp3",
       "feed_url": "https://feeds.megaphone.fm/CLS2859450455",
-      "source_type": "rss"
-    },
-    {
-      "source": "All-In Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "CrowdStrike CEO: AI Cyberattack Wave, Hyperspeed Hacks, & The Patching Problem",
-      "published_at": "2026-11-24T02:30:00+00:00",
-      "url": "https://allinchamathjason.libsyn.com/crowdstrike-ceo-ai-cyberattack-wave-hyperspeed-hacks-the-patching-problem",
-      "summary": "(0:00) CrowdStrike CEO, George Kurtz joins the show! (1:38) Are the Outages Cyberattacks? (10:36) How AI Lets Anyone Hack Like a Nation-State Level Threat (16:33) Patching, Technical Debt, and Outages (33:40) Open-Weight and Local AI: Risk and Defense (42:38) Hackers Don't Break In, They Log In Thanks to our partners for making this possible: As wealth grows, complexity compounds. Between investments, tax strategy and estate planning, coordinating it all can feel like a full-time job. Creative Planning can help with the heavy lifting. Learn more at CreativePlanning.com/AllIn Zcash is encrypted Bitcoin. In an age of AI-powered surveillance, financial privacy is freedom. Protect your wealth from prying eyes. Download Vizor Wallet and start using Zcash today. Learn more at https://vizor.cash Follow George: https://x.com/@George_Kurtz Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/friedberg Follow on X: https://x.com/theallinpod Follow on Instagram: https://www.instagram.com/theallinpod Follow on TikTok: https://www.tiktok.com/@allin Follow on LinkedIn: https://www.linkedin.com/company/allinpod Intro Music Credit: https://rb.gy/tppkzl https://x.com/yung_spielburg Intro Video Credit: https://x.com/TheZachEffect #allin #tech #news",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/88_AUDIO_Geoge_Kurtz_INT.mp3?dest-id=1928300",
-      "feed_url": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
-      "source_type": "rss"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "🎙️ How I AI: OpenClaw for executives: Automate every 1% annoyance",
-      "published_at": "2026-11-23T16:01:48+00:00",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-openclaw-for-executives",
-      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "audio_url": "",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "OpenClaw for executives: Automate every 1% annoyance | Ankit Maheshwari (Innovaccer)",
-      "published_at": "2026-11-23T13:04:43+00:00",
-      "url": "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate",
-      "summary": "Watch now (31 mins) | 🎙️ Ankit Maheshwari (CTO, Innovaccer) walks me through the OpenClaw Jarvis he runs on a Mac Mini to clear every 1% annoyance in his life",
-      "audio_url": "https://api.substack.com/feed/podcast/225576082/74277ebadec1be07e36f9da61c5ab5fe.mp3",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Capital Allocators",
-      "domain": "invest",
-      "language": "en",
-      "title": "Alternative Real Assets at $110 Billion Harrison Street – Christopher Merrill (EP.529)",
-      "published_at": "2026-11-23T09:00:00+00:00",
-      "url": "https://tedseides.libsyn.com/alternative-real-assets-at-110-billion-harrison-street-christopher-merrill-ep529",
-      "summary": "Christopher Merrill is the Co-Founder and CEO of Harrison Street, a $110 billion alternative real assets manager that spans real estate, infrastructure, and credit. Our conversation covers investing in demographic-driven real estate and building a differentiated firm by challenging conventional wisdom and learning from mistakes. Learn More Follow Ted on X at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant",
-      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.529_-_Chris_Merrill_-_AUDIO_V1.2.mp3?dest-id=482814",
-      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
       "source_type": "rss"
     }
   ],
