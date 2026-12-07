@@ -1,9 +1,70 @@
 {
-  "generated_at": "2026-12-06T02:55:26.792213+00:00",
+  "generated_at": "2026-12-07T02:58:23.877461+00:00",
   "lookback_hours": 168,
   "source_count": 13,
   "item_count": 29,
   "podcasts": [
+    {
+      "source": "SemiAnalysis",
+      "domain": "ai",
+      "language": "en",
+      "title": "How do you drill billions of holes through 300+ layers of NAND? Freeze the wafer.",
+      "published_at": "2026-12-07T00:01:28+00:00",
+      "url": "https://www.youtube.com/watch?v=305gKo5Dfk4",
+      "summary": "How do you drill billions of holes through 300+ layers of NAND? Freeze the wafer.",
+      "audio_url": "",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
+      "source_type": "youtube",
+      "video_id": "305gKo5Dfk4"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "The Case for AI Systems Engineering",
+      "published_at": "2026-12-06T21:52:58+00:00",
+      "url": "https://latent.space/p/aisys/",
+      "summary": "A systems thinking approach to AI Engineering",
+      "audio_url": "",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+      "published_at": "2026-12-06T13:31:28+00:00",
+      "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "summary": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech",
+      "audio_url": "https://api.substack.com/feed/podcast/225823589/5cb9fd1ac933980f1cf4159f7032adad.mp3",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "Sam Altman: “We’re on the Eve of the Singularity”",
+      "published_at": "2026-12-06T11:00:00+00:00",
+      "url": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm",
+      "summary": "Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singularity, and the strangest part may be the mismatch between machines working at machine speed and society adapting at human speed. Sam joins a16z co-founder Ben Horowitz and Erik Torenberg to discuss why rapidly improving math capabilities have changed his thinking about cryptography and recursive self-improvement, and why he believes there may need to be limits on how much smarter AI can become relative to humans. They also get into swarms of thousands of agents, scientific discovery, robotics, the future of work and companies, and why Sam thinks the coming transformation may look more like a new Renaissance than another Industrial Revolution. Resources: Follow Sam Altman on X: https://x.com/sama Follow Ben Horowitz on X: https://x.com/bhorowitz Follow Erik Torenberg on X: https://x.com/eriktorenberg Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/c52b544f-0d10-4a4a-833f-109c0fe7fc7b/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=c52b544f-0d10-4a4a-833f-109c0fe7fc7b&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "published_at": "2026-12-06T05:37:01+00:00",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
     {
       "source": "SemiAnalysis",
       "domain": "ai",
@@ -111,30 +172,6 @@
       "summary": "Modern warfare requires missiles by the thousands, but many of today’s most capable systems were designed to be produced by the dozens. Covenant’s answer is Anthem: a long-range precision strike system designed from day one for mass production. Covenant President and Chief Growth Officer Abby Denburg joins a16z’s Elena Burger and Will Bitsky to explain why affordable, long-range weapons have become a critical gap in allied arsenals, and why credible deterrence depends on having systems deployed, not simply ordered. They discuss designing for tens of thousands of units a year, building resilient supply chains and factories across the U.S. and Europe, and why Covenant believes production itself has become a strategic capability. Plus, a16z American Dynamism announces its investment in Covenant’s Series C. Resources: Follow Abby Denburg on LinkedIn: https://linkedin.com/in/abby-denburg-b1548144 Follow Will Bitsky on X: https://x.com/bitsky Follow Elena Burger on X: https://x.com/VirtualElena Learn more about a16z American Dynamism: https://a16z.com/american-dynamism/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
       "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/537d7485-c220-49b6-82cb-9e05a8629cc4/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=537d7485-c220-49b6-82cb-9e05a8629cc4&feed=JGE3yC0V",
       "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-      "published_at": "2026-12-04T04:47:10+00:00",
-      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-      "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-      "published_at": "2026-12-04T04:16:07+00:00",
-      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
-      "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a23f3d-c179-7886-a294-334b61bfce00/01a23f43-3817-70bb-b3fd-bd5fb7d75aeb.mp3",
-      "feed_url": "https://www.latent.space/feed",
       "source_type": "rss"
     },
     {
@@ -285,31 +322,6 @@
       "source_type": "rss"
     },
     {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "Ep. 045 - Stolen API Keys Are Worth More Than Cash (Cybersecurity)",
-      "published_at": "2026-12-01T12:00:27+00:00",
-      "url": "https://www.youtube.com/watch?v=X2IVZrwLs9s",
-      "summary": "An OpenAI agent swarm attacked Hugging Face last month, and SemiAnalysis estimates it cost about $12,000 in rented GPUs. It was one of a dozen major breaches and outages in a few weeks, from Binance's $6.34 billion loss to an FAA ground stop caused by a router upgrade. Jordan Nanos (@JordanNanos) sits down with Evan Cloutier and Sam Harshe to explain why AI labs are now selling the cure to a disease they created, why stolen Anthropic API keys are worth more than cash, what Dragos found when it hid bait inside 2 million prompts sent to zero data retention providers, which cryptography would have to be replaced if the RSA and post-quantum rumors hold up, and how big the AI cyber defense market gets by 2027. Referenced: Cybersecurity Monday: The COVID Moment Is Here: https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment Chapters: (00:00) The COVID Moment (01:28) Disease and Cure (08:01) Cryptography (15:13) The Hugging Face Attack (19:33) Keys to the Kingdom (25:33) Chain of Trust (28:02) Contact Tracing for Prompts (35:18) Security Standards (42:13) The $50B Call (46:47) Supply Chain (53:50) Live Prompting (55:05) Closing Thoughts The RSA-2048 and lattice post-quantum breaks discussed are unconfirmed rumors. Cost and ARR figures are SemiAnalysis estimates. Opinions are the speakers' own. Not financial advice.",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "X2IVZrwLs9s"
-    },
-    {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "What Happens When Making the Game Becomes the Game? | Spawn",
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H",
-      "summary": "What if making a game became part of playing it? a16z’s Anish Acharya and Josh Elman sit down with Spawn founder Jacob Sansbury and build a multiplayer game live, changing its world, rules, and mechanics simply by talking to an AI agent. Jacob explains how Spawn collapses the gap between building and playing, letting creators experiment together and immediately react to what’s fun. They also go inside Spawn’s agent-heavy company, where AI handles work across engineering, support, and operations, and discuss why humans still matter for deciding which problems are worth solving and pushing beyond what agents can do alone. Resources: Follow Jacob Sansbury on X: https://x.com/jsnnsa Spawn: https://spawn.co/ Follow Spawn on X: https://x.com/spawn Follow Anish Acharya on X: https://x.com/illscience Follow Josh Elman on X: https://x.com/joshelman Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/69ce6653-7d22-48db-bc38-38fc41136a16/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=69ce6653-7d22-48db-bc38-38fc41136a16&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
       "source": "Lenny's Podcast",
       "domain": "ai",
       "language": "en",
@@ -343,18 +355,6 @@
       "summary": "Anton Orlich is Deputy Chief Investment Officer and Head of Private Markets at CalPERS. Over the last four years, Anton led a transformation of CalPERS $250 billion private markets investing program from a lower quartile to top-decile performer. The astounding results have been the primary driver of the pension's increase in funding status from 60% to 85%. Our conversation covers each aspect of the playbook behind the turnaround, which also was the subject of a recent Harvard Business School case study. It's a story you won't want to miss. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on X at @tseides or LinkedIn Subscribe to the mailing list ( https://capitalallocators. com/ ) Access Transcript with Premium Membership ( https://capitalallocators. com/signup ) Editing and post-production work for this episode was provided by The Podcast Consultant ( https://thepodcastconsultant. com )",
       "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.530_Anton_Orlich_-_AUDIO_V1.mp3?dest-id=482814",
       "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
-      "source_type": "rss"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "Coding is solved—now what do we do? | Simon Willison",
-      "published_at": "2026-11-29T13:31:32+00:00",
-      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
-      "summary": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
-      "audio_url": "https://api.substack.com/feed/podcast/225548309/71d8275eeec412027acf9c647a26c592.mp3",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
       "source_type": "rss"
     }
   ],
