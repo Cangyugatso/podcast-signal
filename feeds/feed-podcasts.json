@@ -1,21 +1,80 @@
 {
-  "generated_at": "2026-12-07T02:58:23.877461+00:00",
+  "generated_at": "2026-12-08T07:23:11.624045+00:00",
   "lookback_hours": 168,
   "source_count": 13,
   "item_count": 29,
   "podcasts": [
     {
-      "source": "SemiAnalysis",
+      "source": "Latent Space",
       "domain": "ai",
       "language": "en",
-      "title": "How do you drill billions of holes through 300+ layers of NAND? Freeze the wafer.",
-      "published_at": "2026-12-07T00:01:28+00:00",
-      "url": "https://www.youtube.com/watch?v=305gKo5Dfk4",
-      "summary": "How do you drill billions of holes through 300+ layers of NAND? Freeze the wafer.",
+      "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+      "published_at": "2026-12-08T04:26:52+00:00",
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "summary": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
       "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "305gKo5Dfk4"
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "published_at": "2026-12-07T22:44:03+00:00",
+      "url": "https://latent.space/p/multiply/",
+      "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a252aa-c85c-708e-b8aa-620c9f56ea67/01a252aa-ca53-782a-818d-61119cffdad6.mp3",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+      "published_at": "2026-12-07T16:01:47+00:00",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "audio_url": "",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+      "published_at": "2026-12-07T13:02:54+00:00",
+      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "summary": "Watch now (41 mins) | 🎙️ Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports",
+      "audio_url": "https://api.substack.com/feed/podcast/227700511/255fb2391ec2dba7a9b78464b958c966.mp3",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”",
+      "published_at": "2026-12-07T11:15:54+00:00",
+      "url": "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W",
+      "summary": "What happens when AI doesn’t just help employees, but starts helping run the company? Databricks CEO Ali Ghodsi says its AI system now prepares his meetings, analyzes the business, suggests decisions, and, as he puts it, “kind of manages me.” Speaking at the TomorrowX Summit, Ali explains how Databricks is using AI across its 12,000-person organization and why the biggest constraint on enterprise AI isn’t model intelligence, but context. If an agent can’t access a company’s meetings, data, permissions, and institutional knowledge, he argues, making the underlying model smarter won’t solve the problem. He also explains why AI adoption across large companies could still take five to 10 years, why he thinks recursive self-improvement is overhyped, and why agents are underhyped as a source of economy-wide productivity gains. Resources: Follow Ali Ghodsi on X: https://x.com/alighodsi Learn more about TomorrowX Summit: https://tomorrowxsummit.com/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/f81c8b82-c962-475e-97a5-5b03b7cf1167/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=f81c8b82-c962-475e-97a5-5b03b7cf1167&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
+    {
+      "source": "Capital Allocators",
+      "domain": "invest",
+      "language": "en",
+      "title": "Powering the Future at LS Power - Darpan Kapadia (EP.531)",
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "url": "https://tedseides.libsyn.com/powering-the-future-at-ls-power-darpan-kapadia-ep531",
+      "summary": "Darpan Kapadia is COO of LS Power, a leading development, investment, and operating company focused on North American power generation, electric transmission, and energy infrastructure. LS has raised $20 billion in private equity assets, currently operates 14GW of power generation across 132 gas-fired and renewable projects, and has built 780 miles of high-voltage transmission lines with another 400 miles in construction or development. Our conversation covers the surge in electricity demand, the challenges of expanding power supply, and the investment opportunities created by complexity and industry transitions. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on X at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant",
+      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.534_Darpan_Kapadia_-_AUDIO_V1.mp3?dest-id=482814",
+      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
+      "source_type": "rss"
     },
     {
       "source": "Latent Space",
@@ -60,7 +119,7 @@
       "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
       "published_at": "2026-12-06T05:37:01+00:00",
       "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
       "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3",
       "feed_url": "https://www.latent.space/feed",
       "source_type": "rss"
@@ -136,30 +195,6 @@
       "summary": "(0:00) RIP Warren Buffett: Legacy and lessons (14:08) What Jensen's return means, contentious hearings, spy narrative shift, state-controlled AI (29:33) Market reaction, Nvidia's new world, open source impact, the truth about chip policy (55:55) Encryption panic: Is AI about to break cryptography? Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/friedberg Follow on X: https://x.com/theallinpod Follow on Instagram: https://www.instagram.com/theallinpod Follow on TikTok: https://www.tiktok.com/@allin Follow on LinkedIn: https://www.linkedin.com/company/allinpod Intro Music Credit: https://rb.gy/tppkzl https://x.com/yung_spielburg Intro Video Credit: https://x.com/TheZachEffect Referenced in the show: https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d https://x.com/chamath/status/2128184306694778994 https://fox40.com/news/national-and-world-news/jensen-huang-endures-brutal-hearing-5-takeaways https://spectrumlocalnews.com/nys/capital-region/politics/2026/12/02/jensen-huang-nvidia-to-testify-again-thursday https://truthsocial.com/@realDonaldTrump/posts/117723302346950955 https://www.nytimes.com/2026/10/29/us/politics/nvidia-china-jensen-huang-trump.html https://www.wsj.com/politics/national-security/no-evidence-china-orchestrated-jensen-huangs-affair-officials-brief-congress-00228bb7 https://www.nytimes.com/2026/11/13/us/politics/nvidia-alice-huang-spy-china.html https://www.washingtonpost.com/technology/2026/11/13/behind-jensen-huangs-spy-scandal-shadow-war-trumps-ear-china https://www.cnn.com/2026/11/12/politics/alice-huang-us-intel-jensen-huang-nvidia https://www.reuters.com/technology/us-talks-with-nvidia-about-ai-chip-sales-china-raimondo-2023-12-11 https://www.reuters.com/world/china/nvidia-chips-pile-up-hong-kong-china-withholds-import-approval-2026-11-05 https://x.com/eastdakota/status/2128329678633287903 https://www.goodreads.com/book/show/25490453 https://x.com/MeanHash/status/2126442118940155936 https://scottaaronson.blog/?p=10379 https://x.com/chamath/status/2090076460866244855",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E299_Ch.mp3?dest-id=1928300",
       "feed_url": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
-      "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "published_at": "2026-12-04T19:48:56+00:00",
-      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-      "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2427a-14b8-7bf8-96c1-70391f3d6d84/01a2427a-1638-709f-b2d6-7d45009fe106.mp3",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "published_at": "2026-12-04T18:24:42+00:00",
-      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-      "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2423f-00a7-7042-b956-6713ad184f55/01a2423f-05b8-7308-935e-96da0562ee6c.mp3",
-      "feed_url": "https://www.latent.space/feed",
       "source_type": "rss"
     },
     {
@@ -260,18 +295,6 @@
       "source_type": "rss"
     },
     {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
-      "published_at": "2026-12-02T19:02:25+00:00",
-      "url": "https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq",
-      "summary": "Is AI about to break the cryptography protecting everything from bank accounts and software updates to military communications? Despite recent fears, the latest results don’t show that. But they do suggest that the way we prepare for cryptographic attacks needs to change. In this episode from the a16z Frontier Show , Robert Hackett sits down with Anne Neuberger, Justin Thaler, and Ian Miers to separate the signal from the noise around recent AI advances in cryptography. They explain why Anthropic’s recent lattice result is far from a practical attack, where quantum computing fits, and why organizations should focus less on panic and more on crypto agility: knowing what cryptography they rely on, testing how quickly they can replace it, and preparing now for a world where AI can discover vulnerabilities much faster. Resources: Follow the speakers Anne Neuberger — https://x.com/AnneNeuberger Justin Thaler — https://x.com/SuccinctJT https://people.cs.georgetown.edu/jthaler/ Ian Miers — Robert Hackett — https://x.com/rhackett https://www.linkedin.com/in/rhhackett More from a16z Frontier Subscribe on YouTube — https://www.youtube.com/@a16zfrontier Read the newsletter — https://a16zfrontier.substack.com/ Visit our website — https://a16zfrontier.com/ Follow on X — https://x.com/a16zfrontier Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/c690e9ab-83c6-4ed6-bd00-b5a20d8ebf84/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=c690e9ab-83c6-4ed6-bd00-b5a20d8ebf84&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
       "source": "SemiAnalysis",
       "domain": "ai",
       "language": "en",
@@ -322,40 +345,17 @@
       "source_type": "rss"
     },
     {
-      "source": "Lenny's Podcast",
+      "source": "SemiAnalysis",
       "domain": "ai",
       "language": "en",
-      "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
-      "published_at": "2026-11-30T16:02:00+00:00",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-      "summary": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
+      "title": "Ep. 045 - Stolen API Keys Are Worth More Than Cash (Cybersecurity)",
+      "published_at": "2026-12-01T12:00:27+00:00",
+      "url": "https://www.youtube.com/watch?v=X2IVZrwLs9s",
+      "summary": "An OpenAI agent swarm attacked Hugging Face last month, and SemiAnalysis estimates it cost about $12,000 in rented GPUs. It was one of a dozen major breaches and outages in a few weeks, from Binance's $6.34 billion loss to an FAA ground stop caused by a router upgrade. Jordan Nanos (@JordanNanos) sits down with Evan Cloutier and Sam Harshe to explain why AI labs are now selling the cure to a disease they created, why stolen Anthropic API keys are worth more than cash, what Dragos found when it hid bait inside 2 million prompts sent to zero data retention providers, which cryptography would have to be replaced if the RSA and post-quantum rumors hold up, and how big the AI cyber defense market gets by 2027. Referenced: Cybersecurity Monday: The COVID Moment Is Here: https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment Chapters: (00:00) The COVID Moment (01:28) Disease and Cure (08:01) Cryptography (15:13) The Hugging Face Attack (19:33) Keys to the Kingdom (25:33) Chain of Trust (28:02) Contact Tracing for Prompts (35:18) Security Standards (42:13) The $50B Call (46:47) Supply Chain (53:50) Live Prompting (55:05) Closing Thoughts The RSA-2048 and lattice post-quantum breaks discussed are unconfirmed rumors. Cost and ARR figures are SemiAnalysis estimates. Opinions are the speakers' own. Not financial advice.",
       "audio_url": "",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
-      "published_at": "2026-11-30T13:04:13+00:00",
-      "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
-      "summary": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
-      "audio_url": "https://api.substack.com/feed/podcast/226571167/873e59bc8ed21c8140f069de87eb7b64.mp3",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Capital Allocators",
-      "domain": "invest",
-      "language": "en",
-      "title": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)",
-      "published_at": "2026-11-30T09:00:00+00:00",
-      "url": "https://tedseides.libsyn.com/calpers-250-billion-private-equity-turnaround-anton-orlich-ep530-0",
-      "summary": "Anton Orlich is Deputy Chief Investment Officer and Head of Private Markets at CalPERS. Over the last four years, Anton led a transformation of CalPERS $250 billion private markets investing program from a lower quartile to top-decile performer. The astounding results have been the primary driver of the pension's increase in funding status from 60% to 85%. Our conversation covers each aspect of the playbook behind the turnaround, which also was the subject of a recent Harvard Business School case study. It's a story you won't want to miss. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on X at @tseides or LinkedIn Subscribe to the mailing list ( https://capitalallocators. com/ ) Access Transcript with Premium Membership ( https://capitalallocators. com/signup ) Editing and post-production work for this episode was provided by The Podcast Consultant ( https://thepodcastconsultant. com )",
-      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.530_Anton_Orlich_-_AUDIO_V1.mp3?dest-id=482814",
-      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
-      "source_type": "rss"
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
+      "source_type": "youtube",
+      "video_id": "X2IVZrwLs9s"
     }
   ],
   "errors": []
