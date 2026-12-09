@@ -1,9 +1,83 @@
 {
-  "generated_at": "2026-12-08T07:23:11.624045+00:00",
+  "generated_at": "2026-12-09T06:20:52.148567+00:00",
   "lookback_hours": 168,
   "source_count": 13,
-  "item_count": 29,
+  "item_count": 27,
   "podcasts": [
+    {
+      "source": "SemiAnalysis",
+      "domain": "ai",
+      "language": "en",
+      "title": "Is Amazon coming for NVIDIA?🚨",
+      "published_at": "2026-12-08T19:43:33+00:00",
+      "url": "https://www.youtube.com/shorts/9PNerL87fCU",
+      "summary": "Is Amazon coming for NVIDIA?🚨 “Trainium3 is like, oh, this is Amazon Basics GB300.” Myron and Clara join Jordan Nanos this week to unpack Trainium3SR’s four gigs of SRAM per package, fast tokens at up to 4,000 per second, Trainium4's 10x compute and 1,152-chip NeuronLink scale-up, and why SemiAnalysis still won’t let its own analysts use fast tokens.",
+      "audio_url": "",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
+      "source_type": "youtube",
+      "video_id": "9PNerL87fCU"
+    },
+    {
+      "source": "SemiAnalysis",
+      "domain": "ai",
+      "language": "en",
+      "title": "Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent)",
+      "published_at": "2026-12-08T18:35:21+00:00",
+      "url": "https://www.youtube.com/watch?v=D3dB9OAHXSE",
+      "summary": "Amazon walked into re:Invent 2026 with Trainium3SR, an SRAM decode chip that packs 4 GB of SRAM into each package, almost an order of magnitude more than the 500 MB on NVIDIA's Groq LP30. Until now Amazon paired Trainium for prefill with Cerebras for decode. Now it has its own decode part, and it runs air-cooled next to the Trainium racks already in its datacenters. Jordan Nanos (@JordanNanos) sits down with Myron Xie and Clara Ee to explain how Trainium3SR stacks up against Groq and Cerebras, why Jordan is rethinking his doubts about fast tokens when SemiAnalysis still won't let its own analysts use them, what took Trainium4 from 6x to 10x the compute of Trainium3, why its 1,152-chip NeuronLink scale-up runs on near-packaged optics instead of CPO, how Graviton5 holds up against AMD Venice now that Meta is renting its cores, and what changes when Annapurna starts selling chips outside AWS. Referenced: The Everything Store Now Sells Annapurna Silicon: https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna Chapters: (00:00) Amazon's SRAM Chip (04:45) NeuronLink Switching (06:12) EFA and SRD (07:52) How Decode Runs (10:51) Trainium3SR vs Groq vs Cerebras (15:46) Do Fast Tokens Matter? (21:24) Trainium4 (23:25) Scale-Up to 1,152 Chips (27:54) NPO Is Here (33:09) Graviton5 (36:23) Annapurna Sells Chips (38:44) Closing Thoughts Ship dates, lane counts and cost figures discussed are SemiAnalysis estimates. Opinions are the speakers' own. Not financial advice.",
+      "audio_url": "",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
+      "source_type": "youtube",
+      "video_id": "D3dB9OAHXSE"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "published_at": "2026-12-08T16:00:00+00:00",
+      "url": "https://latent.space/p/apify/",
+      "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2562a-96b4-76ce-93df-64ceb905e2a6/01a2562a-9a42-77a8-996b-1751b57d7569.mp3",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "url": "https://latent.space/p/time-travel/",
+      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "audio_url": "",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "The management training you never got",
+      "published_at": "2026-12-08T14:31:17+00:00",
+      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+      "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+      "audio_url": "",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "url": "https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS",
+      "summary": "When Jeffrey Katzenberg first saw Pixar’s Luxo Jr. , he saw a new creative medium. Decades later, an AI-generated animated scene gave him the same feeling. Katzenberg looks back at the resistance Pixar faced inside Hollywood, including the fight to get Toy Story made, and argues that today’s backlash to AI follows a familiar pattern. His case is not that AI will make movies on its own, but that new tools can dramatically expand what artists are able to make and who can afford to make it. He also explains why Silicon Valley and Hollywood need each other, where AI companies have mishandled the story, and why consent, ownership, and compensation have to be part of the next creative era. Resources: Follow Jeffrey Katzenberg on X: https://x.com/jeffreykWNDR WndrCo: https://www.wndrco.com/ Referenced in the Episode: Jeffrey Katzenberg, “The World is Changing: AI For Creativity” https://x.com/jeffreykWNDR/status/2102774995315245469 Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/65c31d12-4c73-4ae4-a90a-e1ddd5eca777/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=65c31d12-4c73-4ae4-a90a-e1ddd5eca777&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
     {
       "source": "Latent Space",
       "domain": "ai",
@@ -113,18 +187,6 @@
       "source_type": "rss"
     },
     {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "published_at": "2026-12-06T05:37:01+00:00",
-      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
       "source": "SemiAnalysis",
       "domain": "ai",
       "language": "en",
@@ -174,18 +236,6 @@
       "source_type": "rss"
     },
     {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-      "published_at": "2026-12-05T02:53:58+00:00",
-      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-      "summary": "December 4, 2026 — Is this loss?",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
       "source": "All-In Podcast",
       "domain": "ai",
       "language": "en",
@@ -219,18 +269,6 @@
       "summary": "00:00 Intro 00:35 The rise of agentic AI and economic diffusion 04:04 Productivity, growth, and Solow's paradox 05:52 Impact on entry-level jobs and labor markets 11:03 Economic scenarios for AGI disruption 18:42 Distribution, inequality, and policy 38:52 Radical abundance, scarcity, and a new premium Read Alex's full essays from the DeepMind Institute: https://institute.deepmind.com/ Please leave us a review on Spotify or Apple Podcasts if you enjoyed this episode. We always want to hear from our audience whether that's in the form of feedback, new idea or a guest recommendation! Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
       "audio_url": "https://afp-920373-injected.calisto.simplecastaudio.com/36cf10bf-f6dd-4a98-96a9-8eda9f59db4f/episodes/b01e1ee9-6741-4651-bdb1-5d1351c6ae0a/audio/128/default.mp3?aid=rss_feed&awCollectionId=36cf10bf-f6dd-4a98-96a9-8eda9f59db4f&awEpisodeId=b01e1ee9-6741-4651-bdb1-5d1351c6ae0a&feed=JT6pbPkg",
       "feed_url": "https://feeds.simplecast.com/JT6pbPkg",
-      "source_type": "rss"
-    },
-    {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "Why It Still Matters to Know What’s AI | Pangram’s Max Spero",
-      "published_at": "2026-12-03T15:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX",
-      "summary": "As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and more “Do we know what we’re looking at?” a16z’s Olivia Moore sits down with Pangram co-founder and CEO Max Spero to discuss how AI detection works, why more capable models are not necessarily harder to detect, and how the signals have evolved from obvious words like “delve” to subtler patterns across entire pieces of writing. They also get into where authorship still matters, what makes AI content turn into “slop,” why disclosure changes how we value everything from Substacks to art, and Pangram’s expansion from text into image and video detection. Resources: Follow Max Spero on X: https://x.com/max_spero Pangram: https://www.pangram.com/ Follow Pangram on X: https://x.com/pangram Follow Olivia Moore on X: https://x.com/omooretweets Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/f3af5f95-e6a7-464a-b42f-2d50daf046ff/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=f3af5f95-e6a7-464a-b42f-2d50daf046ff&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
       "source_type": "rss"
     },
     {
@@ -293,69 +331,6 @@
       "audio_url": "",
       "feed_url": "https://www.dwarkesh.com/feed",
       "source_type": "rss"
-    },
-    {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "Warren Buffett passed away today at 96.",
-      "published_at": "2026-12-02T03:14:56+00:00",
-      "url": "https://www.youtube.com/shorts/XXyztext2E4",
-      "summary": "Warren Buffett passed away today at 96. In 1965 he took control of a struggling New England textile company called Berkshire Hathaway. Sixty years later it’s worth about a trillion dollars, built on patience rather than hype. What stands out isn’t just the returns. It’s how he lived: the same Omaha house for decades, McDonald’s for breakfast, and a pledge to give away more than 99% of his wealth. He even planned his succession years ahead, handing Berkshire to Greg Abel. Most people want to get rich fast. He showed it could be done with patience, discipline, and resilience. Rest easy, Oracle.",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "XXyztext2E4"
-    },
-    {
-      "source": "Lex Fridman",
-      "domain": "ai",
-      "language": "en",
-      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
-      "published_at": "2026-12-01T22:43:29+00:00",
-      "url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
-      "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/daniel-kokotajlo-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Daniel’s X: https://x.com/dkokotajlo AI 2027: https://ai-2027.com AI 2040: https://ai-2040.com AI Futures Project: https://aifutures.org AI Futures Project Blog: https://blog.aifutures.org AI Futures Model: https://aifuturesmodel.com SPONSORS: To support this podcast, check out our sponsors & get discounts: Crosby: AI law firm for commercial contracts. Go to https://crosby.ai/lex Fin: AI agent for customer service. Go to https://fin.ai/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinklmnt.com/lex Wispr Flow: AI-powered voice dictation app. Go to https://wisprflow.ai/lex Shop: Turns any AI agent into your personal shopper. Go to https://shop.md/lex Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (02:26) – Sponsors, Comments, and Reflections (10:35) – Details of AI swarm attack (39:21) – Nightmare scenario for future of AI (1:00:32) – Leaving OpenAI (1:15:57) – AI taking human jobs (1:31:00) – AI creating a permanent dictatorship (1:46:11) – US-China AI race (2:23:10) – Point of no return by 2028 (2:36:14) – AI war games (2:48:19) – A crisis of meaning (3:14:53) – Consciousness (3:18:49) – Predicting the future of humanity (3:32:05) – The great filter and alien civilizations (3:41:41) – The nature of good and evil PODCAST LINKS: – Podcast Website: https://lexfridman.com/podcast – Apple Podcasts: https://apple.co/2lwqZIr – Spotify: https://open.spotify.com/episode/7Cc2IgwpnRm2OS32OWIPqX – RSS: https://lexfridman.com/feed/podcast/ – Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4 – Clips Channel: https://www.youtube.com/lexclips",
-      "audio_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3",
-      "feed_url": "https://lexfridman.com/feed/podcast/",
-      "source_type": "rss"
-    },
-    {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "Are the AI labs selling the cure to a disease they created?",
-      "published_at": "2026-12-01T15:03:06+00:00",
-      "url": "https://www.youtube.com/shorts/RlFGCi1eRIA",
-      "summary": "Are the AI labs selling the cure to a disease they created? 🚨 “These frontier labs are creating the disease and then selling the cure.” Evan and Sam join Jordan this week to unpack the $12,000 AI swarm attack on Hugging Face, why old API keys became liquid gold, the canary prompts that caught providers faking zero data retention, and our call for $50B+ of AI cyber defense ARR in 2027, and whether anyone has a plan before we get punched in the mouth.",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "RlFGCi1eRIA"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "Be brief. Be brilliant. Be gone.",
-      "published_at": "2026-12-01T14:03:50+00:00",
-      "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
-      "summary": "How to communicate effectively to executives in high-stakes situations",
-      "audio_url": "",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "Ep. 045 - Stolen API Keys Are Worth More Than Cash (Cybersecurity)",
-      "published_at": "2026-12-01T12:00:27+00:00",
-      "url": "https://www.youtube.com/watch?v=X2IVZrwLs9s",
-      "summary": "An OpenAI agent swarm attacked Hugging Face last month, and SemiAnalysis estimates it cost about $12,000 in rented GPUs. It was one of a dozen major breaches and outages in a few weeks, from Binance's $6.34 billion loss to an FAA ground stop caused by a router upgrade. Jordan Nanos (@JordanNanos) sits down with Evan Cloutier and Sam Harshe to explain why AI labs are now selling the cure to a disease they created, why stolen Anthropic API keys are worth more than cash, what Dragos found when it hid bait inside 2 million prompts sent to zero data retention providers, which cryptography would have to be replaced if the RSA and post-quantum rumors hold up, and how big the AI cyber defense market gets by 2027. Referenced: Cybersecurity Monday: The COVID Moment Is Here: https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment Chapters: (00:00) The COVID Moment (01:28) Disease and Cure (08:01) Cryptography (15:13) The Hugging Face Attack (19:33) Keys to the Kingdom (25:33) Chain of Trust (28:02) Contact Tracing for Prompts (35:18) Security Standards (42:13) The $50B Call (46:47) Supply Chain (53:50) Live Prompting (55:05) Closing Thoughts The RSA-2048 and lattice post-quantum breaks discussed are unconfirmed rumors. Cost and ARR figures are SemiAnalysis estimates. Opinions are the speakers' own. Not financial advice.",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "X2IVZrwLs9s"
     }
   ],
   "errors": []
