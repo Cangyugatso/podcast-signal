@@ -1,9 +1,93 @@
 {
-  "generated_at": "2026-12-10T10:06:32.998444+00:00",
+  "generated_at": "2026-12-11T11:20:58.443223+00:00",
   "lookback_hours": 168,
   "source_count": 13,
-  "item_count": 26,
+  "item_count": 25,
   "podcasts": [
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
+      "published_at": "2026-12-11T11:00:00+00:00",
+      "url": "https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ",
+      "summary": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built. Erik Torenberg sits down with Evans and Sinofsky following Evans’ new AI Questions presentation to discuss why AI adoption remains broad but shallow, whether foundation models become commodity infrastructure, and why giving everyone a chatbot is not the same thing as changing how a company works. They also get into agentic coding, AI CapEx, jobs, change management, and the shift from automating existing workflows to inventing entirely new ways of working. Resources: Follow Benedict Evans on X: https://x.com/benedictevans Benedict Evans: https://www.ben-evans.com/ Follow Steven Sinofsky on X: https://x.com/stevesi Follow Erik Torenberg on X: https://x.com/eriktorenberg Benedict Evans, “AI Questions”: https://www.ben-evans.com/presentations/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/3f681b05-fa1c-4b6e-b466-bf3df5f73e35/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=3f681b05-fa1c-4b6e-b466-bf3df5f73e35&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "published_at": "2026-12-10T21:51:50+00:00",
+      "url": "https://latent.space/p/lovable/",
+      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald",
+      "published_at": "2026-12-10T14:05:00+00:00",
+      "url": "https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj",
+      "summary": "What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to a candidate ready for clinical trials? a16z’s Lisha Li sits down with Tacit Labs co-founder and CEO Nicole Fitzgerald to discuss why science may be the next major frontier for model capabilities after language, coding, and mathematics. Fitzgerald argues that the missing ingredient is not only better models of biology, but data capturing how scientists actually work: designing experiments, reconciling noisy evidence, and deciding what to do next. They discuss Tacit’s work with OpenAI on LifeSciBench, the path toward longer-horizon scientific agents, and Fitzgerald’s provocative end state: “zero-person biotech,” where drug discovery becomes increasingly autonomous and dramatically cheaper. Resources: Follow Nicole Fitzgerald on X: https://x.com/ninklefitz Tacit Labs: https://www.tacitlabs.co/ Follow Tacit Labs on X: https://x.com/tacitlabsco Follow Lisha Li on X: https://x.com/lishali88 Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/856313d0-087a-45e7-b818-34abafdb7f03/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=856313d0-087a-45e7-b818-34abafdb7f03&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "url": "https://latent.space/p/decision-models-security/",
+      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+      "audio_url": "",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Invest Like the Best",
+      "domain": "invest",
+      "language": "en",
+      "title": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
+      "published_at": "2026-12-10T13:00:00+00:00",
+      "url": "https://colossus.com/episode/the-efficiency-frontier/",
+      "summary": "My guests today are Ben and Asher Spector, the brothers behind Flapping Airplanes. Back at MIT, Ben co-founded a student accelerator called Prod and bought his classmates dinner to talk them into starting companies. One of those was Cursor, and watching it grow into a generational company gave them both the confidence to take a big swing of their own. Now they run a 23-person lab betting against what they call the end of history, the idea that AI has become just a race for compute. We get into why they think models are thousands of times less data efficient than humans, how closing that gap could unlock a $10 trillion robotics market, and the megakernels they use to squeeze more out of every GPU. When I asked people which founders they were most excited about, these two came up more than anyone, and I can't wait to see what Flapping Airplanes becomes. I hope you enjoy this great conversation. For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠here⁠⁠⁠⁠. ----- Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠colossus.com/subscribe⁠⁠⁠⁠⁠. ----- ⁠⁠⁠⁠⁠Ramp’s⁠⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠⁠ramp.com/invest⁠⁠⁠⁠⁠⁠ to sign up for free and get a $250 welcome bonus. ----- Trusted by thousands of businesses, ⁠⁠⁠⁠⁠Vanta⁠⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠⁠⁠vanta.com/invest⁠⁠⁠⁠⁠. ----- ⁠⁠⁠⁠WorkOS⁠⁠⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel. ----- ⁠⁠⁠⁠Rogo⁠⁠⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠⁠⁠rogo.ai/invest⁠⁠⁠⁠. ----- ⁠⁠⁠⁠⁠Ridgeline⁠⁠⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠⁠⁠⁠⁠. ----- Editing and post-production work for this episode was provided by ⁠⁠⁠⁠The Podcast Consultant⁠⁠⁠⁠. Timestamps: (00:02:15) Flapping Airplanes’ Bet on Efficiency (00:08:06) The Limits of Today’s Scaling Recipe (00:14:03) Rethinking How Models Are Trained (00:20:24) What AI Efficiency Unlocks (00:24:32) Why Humans Learn From Less (00:32:52) How Megakernels Keep GPUs Busy (00:41:25) Designing Models Around Hardware (00:46:19) Building a Different Frontier Lab (00:52:23) Inside a 23-Person Team (00:55:46) The Big Labs’ Scale Advantage (00:58:47) What AI Could Do for America (01:01:05) The Bull Case for Compute (01:05:44) How Flapping Airplanes Got Started (01:13:05) Turning Students Into Founders (01:18:58) Fundraising and Finding Tailwinds (01:24:33) Why Talent Clusters Matter (01:31:24) The Kindest Thing",
+      "audio_url": "https://traffic.megaphone.fm/CLS9020335976.mp3",
+      "feed_url": "https://feeds.megaphone.fm/CLS2859450455",
+      "source_type": "rss"
+    },
+    {
+      "source": "No Priors",
+      "domain": "ai",
+      "language": "en",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "published_at": "2026-12-10T11:00:00+00:00",
+      "url": "https://traffic.megaphone.fm/PDP6562642866.mp3",
+      "summary": "Cognition went from zero to $1.3 billion of revenue in two years. Scott Wu, co-founder and CEO of Cognition, breaks down how Devin, their AI software engineer, is reshaping enterprise AI, software engineering, and cybersecurity. Scott joins Elad Gil and Sarah Guo to talk about why Cognition is model-agnostic, how Citibank is using Devin to cut spend on outsourcing, why individual hackers now have nation-state attack capabilities, and why recursive self-improvement is already changing how the next generation of AI models gets built. He also shares his AI-pilled view on knowledge work, robotics, biology, and why he believes AI won’t kill software engineering jobs, but instead create far more of them. Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @ScottWu46 | @cognition Chapters: 00:00 – Trailer 00:32 – Scott Wu Introduction 01:07 – Devin: the first AI coding agent 03:04 – Will AI kill software engineering jobs? 04:48 – How Citibank uses Devin to cut outsourcing 06:07 – Why Devin is model-agnostic 07:32 – Why the “SaaS-pocalypse” is overblown 09:59 – The “Vuln-pocalypse”: AI and cybersecurity 13:40 – Security vs. safety 15:30 – Is the internet over, or is this a one-time cost? 18:05 – Recursive self-improvement (RSI) 21:52 – Change management and intelligence saturation 22:44 – Will coding agents take over all knowledge work? 25:10 – Model capability vs. default behavior 27:35 – Scott’s most AI-pilled hot takes 33:13 – AI in the physical world: robotics 34:55 – AI in biology: is the bottleneck data or regulation? 37:55 – Poker, Go, and the hidden depth of intelligence 44:17 – High-risk strategy and decisions 46:42 – Cognition’s growth and what’s next 48:32 – Conclusion",
+      "audio_url": "https://traffic.megaphone.fm/PDP6562642866.mp3",
+      "feed_url": "https://feeds.megaphone.fm/nopriors",
+      "source_type": "rss"
+    },
+    {
+      "source": "The Acquirers Podcast",
+      "domain": "invest",
+      "language": "en",
+      "title": "Bitcoin Pays No Dividend. What’s It Worth?",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "url": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Bitcoin-Pays-No-Dividend--Whats-It-Worth-e3tt6lv",
+      "summary": "A stock gives you a claim on a business. A bond promises payments. What are you buying when you buy bitcoin? Eric Balchunas and James Seyffart, authors of Both Sides of the Coin, join Tobias Carlisle to examine the case for scarcity, the comparison with gold, and how a value investor might think about an asset with no cash flows to discount. Value: After Hours is a podcast about value investing, Fintwit, and all things finance and investment by investors Tobias Carlisle, and Jake Taylor. We are live every Tuesday at 1.30pm E / 10.30am P. What the singularity means for your money. In 47 seconds a day: ⁠⁠⁠thelastinvestment.com⁠⁠⁠ ⁠⁠⁠Investing in AI and the Singularity Whitepaper⁠⁠⁠ My new book ⁠⁠⁠⁠⁠⁠⁠⁠Crash Test Dummy: How to Survive the Coming Market Crash (and Thrive in the Next Boom)⁠⁠⁠⁠⁠⁠⁠⁠ is now available via ⁠⁠⁠⁠⁠⁠⁠⁠https://link.amazon/B04hl5L95⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠VALUE OPTIONS LETTER⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Three to five curated ideas every week — cash-secured puts, covered calls, and spreads on businesses we'd want to own at strikes we'd be willing to pay. Every trade includes the business thesis in plain English, the fair-value estimate and its key assumptions, the specific option trade with target premium, and the pre-identified exit criteria. Every idea reviewed and approved by an analyst before it hits your inbox. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ valueoptionsletter.com/subscribe⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── See our latest episodes at ⁠⁠⁠⁠acquirersmultiple.com/podcast⁠⁠⁠⁠ About Jake Jake's Twitter: https://twitter.com/farnamjake1 Jake's book: The Rebel Allocator https://amzn.to/2sgip3l ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠VALUE OPTIONS LETTER⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Three to five curated ideas every week — cash-secured puts, covered calls, and spreads on businesses we'd want to own at strikes we'd be willing to pay. Every trade includes the business thesis in plain English, the fair-value estimate and its key assumptions, the specific option trade with target premium, and the pre-identified exit criteria. Every idea reviewed and approved by an analyst before it hits your inbox. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠valueoptionsletter.com/subscribe⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── ABOUT THE PODCAST Hi, I'm Tobias Carlisle. I launched The Acquirers Podcast to discuss the process of finding undervalued stocks, deep value investing, hedge funds, activism, buyouts, and special situations. We uncover the tactics and strategies for finding good investments, managing risk, dealing with bad luck, and maximizing success. ⁠⁠⁠⁠⁠⁠SEE LATEST EPISODES⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠SEE OUR FREE DEEP VALUE STOCK SCREENER ⁠⁠⁠⁠⁠⁠ FOLLOW TOBIAS ⁠⁠⁠⁠⁠⁠Acquirers Multiple⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠Acquirers Funds⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠Twitter⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠LinkedIn⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠Facebook⁠⁠⁠⁠⁠⁠ ABOUT TOBIAS CARLISLE Principal, Acquirers Funds. Author of books on investing, most recently ⁠⁠⁠⁠⁠⁠Crash Test Dummy⁠⁠⁠⁠⁠⁠ . Co-host of Value: After Hours. Former activist hedge fund analyst, general counsel of an ASX-listed company, and M&A lawyer. Based in Los Angeles.",
+      "audio_url": "https://traffic.megaphone.fm/APO6625143032.mp3",
+      "feed_url": "https://anchor.fm/s/9603714/podcast/rss",
+      "source_type": "rss"
+    },
     {
       "source": "Latent Space",
       "domain": "ai",
@@ -45,10 +129,10 @@
       "source": "Lenny's Podcast",
       "domain": "ai",
       "language": "en",
-      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
       "published_at": "2026-12-09T13:02:44+00:00",
       "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-      "summary": "Watch now (39 mins) | 🎙️ Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
+      "summary": "Watch now (39 mins) | 🎙️ Nick Mayhew (Metaview) walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to 90% AI adoption in under a year",
       "audio_url": "https://api.substack.com/feed/podcast/228345978/614b058c43362b793ce6962df8413ade.mp3",
       "feed_url": "https://www.lennysnewsletter.com/feed",
       "source_type": "rss"
@@ -104,18 +188,6 @@
       "source_type": "rss"
     },
     {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-      "published_at": "2026-12-08T15:00:00+00:00",
-      "url": "https://latent.space/p/time-travel/",
-      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
       "source": "Lenny's Podcast",
       "domain": "ai",
       "language": "en",
@@ -137,18 +209,6 @@
       "summary": "When Jeffrey Katzenberg first saw Pixar’s Luxo Jr. , he saw a new creative medium. Decades later, an AI-generated animated scene gave him the same feeling. Katzenberg looks back at the resistance Pixar faced inside Hollywood, including the fight to get Toy Story made, and argues that today’s backlash to AI follows a familiar pattern. His case is not that AI will make movies on its own, but that new tools can dramatically expand what artists are able to make and who can afford to make it. He also explains why Silicon Valley and Hollywood need each other, where AI companies have mishandled the story, and why consent, ownership, and compensation have to be part of the next creative era. Resources: Follow Jeffrey Katzenberg on X: https://x.com/jeffreykWNDR WndrCo: https://www.wndrco.com/ Referenced in the Episode: Jeffrey Katzenberg, “The World is Changing: AI For Creativity” https://x.com/jeffreykWNDR/status/2102774995315245469 Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
       "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/65c31d12-4c73-4ae4-a90a-e1ddd5eca777/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=65c31d12-4c73-4ae4-a90a-e1ddd5eca777&feed=JGE3yC0V",
       "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
-      "published_at": "2026-12-08T04:26:52+00:00",
-      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
-      "summary": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
       "source_type": "rss"
     },
     {
@@ -212,18 +272,6 @@
       "source_type": "rss"
     },
     {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "Sam Altman: “We’re on the Eve of the Singularity”",
-      "published_at": "2026-12-06T11:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm",
-      "summary": "Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singularity, and the strangest part may be the mismatch between machines working at machine speed and society adapting at human speed. Sam joins a16z co-founder Ben Horowitz and Erik Torenberg to discuss why rapidly improving math capabilities have changed his thinking about cryptography and recursive self-improvement, and why he believes there may need to be limits on how much smarter AI can become relative to humans. They also get into swarms of thousands of agents, scientific discovery, robotics, the future of work and companies, and why Sam thinks the coming transformation may look more like a new Renaissance than another Industrial Revolution. Resources: Follow Sam Altman on X: https://x.com/sama Follow Ben Horowitz on X: https://x.com/bhorowitz Follow Erik Torenberg on X: https://x.com/eriktorenberg Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/c52b544f-0d10-4a4a-833f-109c0fe7fc7b/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=c52b544f-0d10-4a4a-833f-109c0fe7fc7b&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
       "source": "SemiAnalysis",
       "domain": "ai",
       "language": "en",
@@ -235,18 +283,6 @@
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
       "source_type": "youtube",
       "video_id": "YYrDjobqNV0"
-    },
-    {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "Who Decides Which AI Model Is Best? | Arena",
-      "published_at": "2026-12-05T11:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c",
-      "summary": "OpenAI has ChatGPT, Anthropic has Claude, and Google has Gemini. But how do we actually know which model is best? For The Method , Sophia Dew visits Arena, where co-founder and CEO Anastasios Angelopoulos explains why millions of blind, head-to-head comparisons from real users can reveal things static benchmarks miss. Users prompt two anonymous models, vote for the better result, and collectively shape a live picture of the AI frontier. They also get into Arena’s unusual business model, why frontier labs test unreleased models on the platform, the importance of keeping access free, and why evaluating tomorrow’s long-running agents will require entirely new ways of measuring AI. Resources: Follow Anastasios Angelopoulos on X: https://x.com/ml_angelopoulos Arena: https://arena.ai/ Sophia Dew on X: https://x.com/sophiadew Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/60bac0bf-783c-44f0-99e7-7e4bc6eca180/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=60bac0bf-783c-44f0-99e7-7e4bc6eca180&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
     },
     {
       "source": "The Acquirers Podcast",
@@ -270,55 +306,6 @@
       "summary": "(0:00) RIP Warren Buffett: Legacy and lessons (14:08) What Jensen's return means, contentious hearings, spy narrative shift, state-controlled AI (29:33) Market reaction, Nvidia's new world, open source impact, the truth about chip policy (55:55) Encryption panic: Is AI about to break cryptography? Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/friedberg Follow on X: https://x.com/theallinpod Follow on Instagram: https://www.instagram.com/theallinpod Follow on TikTok: https://www.tiktok.com/@allin Follow on LinkedIn: https://www.linkedin.com/company/allinpod Intro Music Credit: https://rb.gy/tppkzl https://x.com/yung_spielburg Intro Video Credit: https://x.com/TheZachEffect Referenced in the show: https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d https://x.com/chamath/status/2128184306694778994 https://fox40.com/news/national-and-world-news/jensen-huang-endures-brutal-hearing-5-takeaways https://spectrumlocalnews.com/nys/capital-region/politics/2026/12/02/jensen-huang-nvidia-to-testify-again-thursday https://truthsocial.com/@realDonaldTrump/posts/117723302346950955 https://www.nytimes.com/2026/10/29/us/politics/nvidia-china-jensen-huang-trump.html https://www.wsj.com/politics/national-security/no-evidence-china-orchestrated-jensen-huangs-affair-officials-brief-congress-00228bb7 https://www.nytimes.com/2026/11/13/us/politics/nvidia-alice-huang-spy-china.html https://www.washingtonpost.com/technology/2026/11/13/behind-jensen-huangs-spy-scandal-shadow-war-trumps-ear-china https://www.cnn.com/2026/11/12/politics/alice-huang-us-intel-jensen-huang-nvidia https://www.reuters.com/technology/us-talks-with-nvidia-about-ai-chip-sales-china-raimondo-2023-12-11 https://www.reuters.com/world/china/nvidia-chips-pile-up-hong-kong-china-withholds-import-approval-2026-11-05 https://x.com/eastdakota/status/2128329678633287903 https://www.goodreads.com/book/show/25490453 https://x.com/MeanHash/status/2126442118940155936 https://scottaaronson.blog/?p=10379 https://x.com/chamath/status/2090076460866244855",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E299_Ch.mp3?dest-id=1928300",
       "feed_url": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
-      "source_type": "rss"
-    },
-    {
-      "source": "Google DeepMind Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "Reading between the data: AI & economic growth",
-      "published_at": "2026-12-03T18:24:11+00:00",
-      "url": "https://deepmind.com/podcast",
-      "summary": "00:00 Intro 00:35 The rise of agentic AI and economic diffusion 04:04 Productivity, growth, and Solow's paradox 05:52 Impact on entry-level jobs and labor markets 11:03 Economic scenarios for AGI disruption 18:42 Distribution, inequality, and policy 38:52 Radical abundance, scarcity, and a new premium Read Alex's full essays from the DeepMind Institute: https://institute.deepmind.com/ Please leave us a review on Spotify or Apple Podcasts if you enjoyed this episode. We always want to hear from our audience whether that's in the form of feedback, new idea or a guest recommendation! Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://afp-920373-injected.calisto.simplecastaudio.com/36cf10bf-f6dd-4a98-96a9-8eda9f59db4f/episodes/b01e1ee9-6741-4651-bdb1-5d1351c6ae0a/audio/128/default.mp3?aid=rss_feed&awCollectionId=36cf10bf-f6dd-4a98-96a9-8eda9f59db4f&awEpisodeId=b01e1ee9-6741-4651-bdb1-5d1351c6ae0a&feed=JT6pbPkg",
-      "feed_url": "https://feeds.simplecast.com/JT6pbPkg",
-      "source_type": "rss"
-    },
-    {
-      "source": "Invest Like the Best",
-      "domain": "invest",
-      "language": "en",
-      "title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
-      "published_at": "2026-12-03T13:00:00+00:00",
-      "url": "https://colossus.com/episode/built-to-keep-changing/",
-      "summary": "My guest today is Michael Dell, the founder and CEO of Dell. Few people have successfully navigated as many technology cycles as Michael. His first product was an upgrade kit for IBM computers, which he built in his dorm room, and today Dell is a major force behind the AI buildout and a key partner to SpaceX. Dell is also turning that technology on itself. Michael warned his team that a faster, cheaper competitor was coming, so they set out to become that company first. They're reimagining every process with AI, in what he calls a race with no finish line. Software projects that once took 100 people a year now take weeks and a few architects using coding agents. We also walk through the financial puzzle of taking Dell private, a deal one major bank said would never happen, and go back to his teenage years, when he used marriage licenses to sell newspapers. Now he brings that same creativity to philanthropy, including the $6.25 billion he and his wife Susan gave to America's kids through Invest America. After 42 years in tech, Michael says that today is the most exciting time ever, until tomorrow. I hope you enjoy this great conversation with Michael Dell. For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠here⁠⁠⁠. ----- Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠colossus.com/subscribe⁠⁠⁠⁠. ----- ⁠⁠⁠⁠Ramp’s⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠ramp.com/invest⁠⁠⁠⁠⁠ to sign up for free and get a $250 welcome bonus. ----- Trusted by thousands of businesses, ⁠⁠⁠⁠Vanta⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠⁠vanta.com/invest⁠⁠⁠⁠. ----- ⁠⁠⁠WorkOS⁠⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel. ----- ⁠⁠⁠Rogo⁠⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠⁠rogo.ai/invest⁠⁠⁠. ----- ⁠⁠⁠⁠Ridgeline⁠⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠⁠⁠⁠. ----- Editing and post-production work for this episode was provided by ⁠⁠⁠The Podcast Consultant⁠⁠⁠. Timestamps: (00:02:09) Bigger Than the Internet (00:07:32) The Rise of Neoclouds (00:11:15) Rebuilding the Company for AI (00:18:57) Transformation Starts at the Top (00:22:15) Michael's Teenage Hustles (00:29:02) From Pre-Med to PC Upgrades (00:37:06) The Leap Into R&D (00:43:47) Finding and Creating Tailwinds (00:48:09) Why Scale Matters More Than Ever (00:52:24) Taking Dell Private (00:58:49) Betting Big on EMC (01:02:30) Building Colossus at Elon Speed (01:07:18) Modular Data Centers (01:12:39) Where Dell Has an Edge (01:16:15) Supply Chain and Working Capital (01:20:03) What Could Slow the Buildout? (01:22:32) When Pushing Harder Won't Work (01:27:24) Change or Die (01:31:10) Taming the Mad Dog (01:33:25) Giving Every Child a Stake (01:43:01) Raising Curious Builders",
-      "audio_url": "https://traffic.megaphone.fm/CLS4793797903.mp3",
-      "feed_url": "https://feeds.megaphone.fm/CLS2859450455",
-      "source_type": "rss"
-    },
-    {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "Jensen called chip smuggling into China fake news. Our model says 1.5 GW got through.",
-      "published_at": "2026-12-03T12:01:07+00:00",
-      "url": "https://www.youtube.com/shorts/z3YKdGZDSBg",
-      "summary": "Jensen called chip smuggling into China fake news. Our model says 1.5 GW got through. \"Our chip tracking model estimates more than 1.5 gigawatts of restricted Nvidia compute made its way into China. That's more than a nuclear reactor.\" \"US prosecutors say smugglers heated serial number stickers, peeled them off, and put them on dummy servers.\" \"Cap the compute rentals, don't ban them. Let trusted cloud providers serve a limited amount of Chinese demand, with visibility into who's using it and ability to shut it off.\" \"If Washington really wants a choke point, look at the machines that manufacture the chips. Those are a lot harder to smuggle with a hair dryer.\"",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "z3YKdGZDSBg"
-    },
-    {
-      "source": "No Priors",
-      "domain": "ai",
-      "language": "en",
-      "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
-      "published_at": "2026-12-03T11:00:00+00:00",
-      "url": "https://traffic.megaphone.fm/PDP9765743126.mp3",
-      "summary": "America doesn’t need to “bring back” manufacturing. It needs to use the capacity it already has. Mark Elliot and Ben Duffield, two of the people behind Palantir Foundry, co-founded Lumaril, which uses AI to increase input from existing manufacturing plants: plastic recyclers, grain elevators, chemical facilities, and more. In this episode, Elad Gil speaks with Mark and Ben about how Lumaril connects to a plant’s existing sensors, cameras, and ERP systems. Mark and Ben talk about how Lumaril’s customer reinforcement learning models learn from the best human operators, then go beyond them, and how this has pushed one grain elevator to about 20% more throughput without any new equipment. They also discuss the impending crisis of knowledge transfer from retiring expert operators, why reindustrialization should start with ‘mothballed’ plants, why they get paid on production instead of selling software, and what they kept and dropped from their time at Palantir. Finally, they explain why the AGI view of self-building factories misses a key question: who’s going to operate them? Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @_markelliot | @lumaril Chapters: 00:00 – Trailer 01:00 – Ben Duffield and Mark Elliot Introduction 01:35 – Palantir early days and hypergrowth 03:40 – Moving into industrial AI 05:36 – Lumaril’s customers 07:24 – Bringing AI into industrial plants 09:57 – The model stack: custom RL models 10:46 – The operator retirement crisis 12:21 – Why we should celebrate the trades 13:59 – Reindustrializing the US 17:03 – Lumaril: Selling production, not software 19:04 – Palantir lessons to keep and unlearn 22:51 – Why Lumaril is forward deployed 24:24 – Hiring for curiosity 27:15 – Designing for the physical world 30:34 – Building for the next 100 years 33:32 – Why the AGI view misses the operator problem 35:55 – Reasons for optimism 37:53 – Conclusion",
-      "audio_url": "https://traffic.megaphone.fm/PDP9765743126.mp3",
-      "feed_url": "https://feeds.megaphone.fm/nopriors",
       "source_type": "rss"
     }
   ],
