@@ -1,9 +1,21 @@
 {
-  "generated_at": "2026-12-12T11:40:43.645786+00:00",
+  "generated_at": "2026-12-13T09:24:07.459808+00:00",
   "lookback_hours": 168,
   "source_count": 13,
-  "item_count": 25,
+  "item_count": 24,
   "podcasts": [
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+      "published_at": "2026-12-12T16:54:41+00:00",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+      "summary": "Community Wisdom 309",
+      "audio_url": "",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
     {
       "source": "a16z",
       "domain": "ai",
@@ -272,18 +284,6 @@
       "source_type": "rss"
     },
     {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
-      "published_at": "2026-12-07T13:02:54+00:00",
-      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-      "summary": "Watch now (41 mins) | 🎙️ Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports",
-      "audio_url": "https://api.substack.com/feed/podcast/227700511/255fb2391ec2dba7a9b78464b958c966.mp3",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
       "source": "Capital Allocators",
       "domain": "invest",
       "language": "en",
@@ -294,19 +294,6 @@
       "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.534_Darpan_Kapadia_-_AUDIO_V1.mp3?dest-id=482814",
       "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
       "source_type": "rss"
-    },
-    {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "NVIDIA is putting a data center in space. No joke.",
-      "published_at": "2026-12-05T20:43:06+00:00",
-      "url": "https://www.youtube.com/shorts/YYrDjobqNV0",
-      "summary": "NVIDIA is putting a data center in space. No joke. \"72 of the most powerful AI chips will be squeezed into a third of the size, strapped on a SpaceX satellite and sent out next year.\" \"These chips run really hot. One rack will be powering 100 hair dryers. On Earth, all of our data centers need their own proprietary cooling. In space, dump it in the void.\" \"SpaceX lined up $40 billion to buy these NVIDIA chips, with the chips as collateral. Some of these chips might be going to space. So good luck repossessing that.\" \"Last year a startup sent a GPU into orbit and trained it on Shakespeare. Genius, or the most expensive science project ever?\"",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "YYrDjobqNV0"
     }
   ],
   "errors": []
