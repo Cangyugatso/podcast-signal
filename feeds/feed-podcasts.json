@@ -1,9 +1,45 @@
 {
-  "generated_at": "2026-12-13T09:24:07.459808+00:00",
+  "generated_at": "2026-12-14T09:48:27.842219+00:00",
   "lookback_hours": 168,
   "source_count": 13,
   "item_count": 24,
   "podcasts": [
+    {
+      "source": "Capital Allocators",
+      "domain": "invest",
+      "language": "en",
+      "title": "Both Sides of the LP-GP Relationship – Dan Rasmussen & Lisa Murray (EP.532)",
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "url": "https://tedseides.libsyn.com/both-sides-of-the-lp-gp-relationship-dan-rasmussen-lisa-murray-ep532",
+      "summary": "Dan Rasmussen is the founder of Verdad Advisers, and his older sister, Lisa Murray, is Chief Investment Officer of the Ewing Marion Kauffman Foundation. Lisa forged the family path into investing, starting in equity research at Putnam. Dan followed through Bridgewater and Bain Capital before launching his own firm with about four years of work experience, a lot of research, and a thesis aimed squarely at private equity. Our conversation explores the LP-GP relationship from both seats at once. We discuss how well an allocator can know a manager, why Dan treats fundraising as matching rather than persuasion, and the debate over rolling locks that changed Lisa's view of terms. We then turn to launching new strategies, active versus passive, and private equity, where Dan's long-running critique meets Lisa's case for manager selection. We close with what each has learned from the other and what they'd do in the other's seat. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on X at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant",
+      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.532_Dan_Rasmussen_and_Lisa_Murray_-_AUDIO_V1.mp3?dest-id=482814",
+      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
+      "source_type": "rss"
+    },
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "published_at": "2026-12-13T13:31:59+00:00",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
+      "audio_url": "https://api.substack.com/feed/podcast/227884920/0d92a51fd7ca04f435157f2cf679c69d.mp3",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP",
+      "published_at": "2026-12-13T11:00:00+00:00",
+      "url": "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU",
+      "summary": "Whether AI can break the cryptography that runs the internet is a top-of-mind concern — with most of the discourse framed as zero-sum, all-or-nothing, or just doom-and-gloom pessimistic. With discourse (and disclosures!) running wild, we need a clean way to reason about everything that’s going on, beginning with the question of whether P = NP or P ≠ NP. The P vs. NP problem — simply put, if it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? — is one of the seven Millennium Prize Problems. It also represents the fundamental tension at the heart of our world today given recent AI advancements: whether we’ll get algorithmic progress or cryptographic progress. But a16z Frontier head of research Tim Roughgarden, a professor in the School of Mathematics at the Institute for Advanced Study, offers a more optimistic yet deeply grounded view. What if we can have both? It doesn’t have to be zero-sum, he argues, and in this episode, he gives us a useful framework for reasoning about advances across AI (and quantum), using Russell Impagliazzo’s “Five Worlds.” In this 1995 paper, the computer scientist and computational complexity theorist came up with five possible worlds — but each has concrete implications for our world today when it comes to AI and cryptography. So the a16z Frontier team (Roughgarden in conversation with Sonal Chokshi) explains P vs. NP, outlines the Five Worlds, and helps us reason about what’s going on right now, grounded in both theory and practice: Where are the opportunities, and where are the limitations? Resources: Follow Tim Roughgarden on X: https://x.com/Tim_Roughgarden Follow Sonal Chokshi on X: https://x.com/smc90 Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/f0eb9f18-043c-43a9-8e7b-3adede396e61/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=f0eb9f18-043c-43a9-8e7b-3adede396e61&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
     {
       "source": "Lenny's Podcast",
       "domain": "ai",
@@ -257,42 +293,6 @@
       "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
       "audio_url": "",
       "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
-      "published_at": "2026-12-08T11:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS",
-      "summary": "When Jeffrey Katzenberg first saw Pixar’s Luxo Jr. , he saw a new creative medium. Decades later, an AI-generated animated scene gave him the same feeling. Katzenberg looks back at the resistance Pixar faced inside Hollywood, including the fight to get Toy Story made, and argues that today’s backlash to AI follows a familiar pattern. His case is not that AI will make movies on its own, but that new tools can dramatically expand what artists are able to make and who can afford to make it. He also explains why Silicon Valley and Hollywood need each other, where AI companies have mishandled the story, and why consent, ownership, and compensation have to be part of the next creative era. Resources: Follow Jeffrey Katzenberg on X: https://x.com/jeffreykWNDR WndrCo: https://www.wndrco.com/ Referenced in the Episode: Jeffrey Katzenberg, “The World is Changing: AI For Creativity” https://x.com/jeffreykWNDR/status/2102774995315245469 Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/65c31d12-4c73-4ae4-a90a-e1ddd5eca777/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=65c31d12-4c73-4ae4-a90a-e1ddd5eca777&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
-      "published_at": "2026-12-07T16:01:47+00:00",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "audio_url": "",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Capital Allocators",
-      "domain": "invest",
-      "language": "en",
-      "title": "Powering the Future at LS Power - Darpan Kapadia (EP.531)",
-      "published_at": "2026-12-07T09:00:00+00:00",
-      "url": "https://tedseides.libsyn.com/powering-the-future-at-ls-power-darpan-kapadia-ep531",
-      "summary": "Darpan Kapadia is COO of LS Power, a leading development, investment, and operating company focused on North American power generation, electric transmission, and energy infrastructure. LS has raised $20 billion in private equity assets, currently operates 14GW of power generation across 132 gas-fired and renewable projects, and has built 780 miles of high-voltage transmission lines with another 400 miles in construction or development. Our conversation covers the surge in electricity demand, the challenges of expanding power supply, and the investment opportunities created by complexity and industry transitions. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on X at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant",
-      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.534_Darpan_Kapadia_-_AUDIO_V1.mp3?dest-id=482814",
-      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
       "source_type": "rss"
     }
   ],
