@@ -1,9 +1,45 @@
 {
-  "generated_at": "2026-12-15T15:53:51.798727+00:00",
+  "generated_at": "2026-12-16T09:41:04.161749+00:00",
   "lookback_hours": 168,
   "source_count": 13,
-  "item_count": 25,
+  "item_count": 23,
   "podcasts": [
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "published_at": "2026-12-16T05:10:37+00:00",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+      "audio_url": "",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "published_at": "2026-12-15T21:51:03+00:00",
+      "url": "https://latent.space/p/harbor/",
+      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "I want your feedback",
+      "published_at": "2026-12-15T20:02:30+00:00",
+      "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+      "summary": "Take the 2026 readers’ survey—fabulous prizes await!",
+      "audio_url": "",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
     {
       "source": "Lenny's Podcast",
       "domain": "ai",
@@ -185,18 +221,6 @@
       "source_type": "rss"
     },
     {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
-      "published_at": "2026-12-11T19:15:38+00:00",
-      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
-      "summary": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
-      "audio_url": "https://api.substack.com/feed/podcast/228765430/502949ea158f6a73df8afb3d8329efc7.mp3",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
       "source": "a16z",
       "domain": "ai",
       "language": "en",
@@ -206,30 +230,6 @@
       "summary": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built. Erik Torenberg sits down with Evans and Sinofsky following Evans’ new AI Questions presentation to discuss why AI adoption remains broad but shallow, whether foundation models become commodity infrastructure, and why giving everyone a chatbot is not the same thing as changing how a company works. They also get into agentic coding, AI CapEx, jobs, change management, and the shift from automating existing workflows to inventing entirely new ways of working. Resources: Follow Benedict Evans on X: https://x.com/benedictevans Benedict Evans: https://www.ben-evans.com/ Follow Steven Sinofsky on X: https://x.com/stevesi Follow Erik Torenberg on X: https://x.com/eriktorenberg Benedict Evans, “AI Questions”: https://www.ben-evans.com/presentations/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
       "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/3f681b05-fa1c-4b6e-b466-bf3df5f73e35/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=3f681b05-fa1c-4b6e-b466-bf3df5f73e35&feed=JGE3yC0V",
       "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "published_at": "2026-12-10T21:51:50+00:00",
-      "url": "https://latent.space/p/lovable/",
-      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-      "published_at": "2026-12-10T14:00:00+00:00",
-      "url": "https://latent.space/p/decision-models-security/",
-      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
       "source_type": "rss"
     },
     {
@@ -280,32 +280,6 @@
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
       "source_type": "youtube",
       "video_id": "icjpiZtrRKk"
-    },
-    {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "Is Amazon coming for NVIDIA?🚨",
-      "published_at": "2026-12-08T19:43:33+00:00",
-      "url": "https://www.youtube.com/shorts/9PNerL87fCU",
-      "summary": "Is Amazon coming for NVIDIA?🚨 “Trainium3 is like, oh, this is Amazon Basics GB300.” Myron and Clara join Jordan Nanos this week to unpack Trainium3SR’s four gigs of SRAM per package, fast tokens at up to 4,000 per second, Trainium4's 10x compute and 1,152-chip NeuronLink scale-up, and why SemiAnalysis still won’t let its own analysts use fast tokens.",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "9PNerL87fCU"
-    },
-    {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent)",
-      "published_at": "2026-12-08T18:35:21+00:00",
-      "url": "https://www.youtube.com/watch?v=D3dB9OAHXSE",
-      "summary": "Amazon walked into re:Invent 2026 with Trainium3SR, an SRAM decode chip that packs 4 GB of SRAM into each package, almost an order of magnitude more than the 500 MB on NVIDIA's Groq LP30. Until now Amazon paired Trainium for prefill with Cerebras for decode. Now it has its own decode part, and it runs air-cooled next to the Trainium racks already in its datacenters. Jordan Nanos (@JordanNanos) sits down with Myron Xie and Clara Ee to explain how Trainium3SR stacks up against Groq and Cerebras, why Jordan is rethinking his doubts about fast tokens when SemiAnalysis still won't let its own analysts use them, what took Trainium4 from 6x to 10x the compute of Trainium3, why its 1,152-chip NeuronLink scale-up runs on near-packaged optics instead of CPO, how Graviton5 holds up against AMD Venice now that Meta is renting its cores, and what changes when Annapurna starts selling chips outside AWS. Referenced: The Everything Store Now Sells Annapurna Silicon: https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna Chapters: (00:00) Amazon's SRAM Chip (04:45) NeuronLink Switching (06:12) EFA and SRD (07:52) How Decode Runs (10:51) Trainium3SR vs Groq vs Cerebras (15:46) Do Fast Tokens Matter? (21:24) Trainium4 (23:25) Scale-Up to 1,152 Chips (27:54) NPO Is Here (33:09) Graviton5 (36:23) Annapurna Sells Chips (38:44) Closing Thoughts Ship dates, lane counts and cost figures discussed are SemiAnalysis estimates. Opinions are the speakers' own. Not financial advice.",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "D3dB9OAHXSE"
     }
   ],
   "errors": []
