@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-16T09:41:04.161749+00:00",
+  "generated_at": "2026-12-17T02:00:21.864269+00:00",
   "lookback_hours": 168,
   "source_count": 13,
   "item_count": 23,
   "podcasts": [
+    {
+      "source": "All-In Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "published_at": "2026-12-16T17:00:00+00:00",
+      "url": "https://allinchamathjason.libsyn.com/andy-jassy-amazons-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight",
+      "summary": "(0:00) Amazon CEO Andy Jassy joins Friedberg! (1:25) Building AWS and Who Wins Enterprise AI (8:54) How AI Is Rewriting Software Engineering (13:17) Amazon's AI Stack and the $220B Infrastructure Bet (22:28) Power Limits, Data Center Backlash, and the China Race (33:15) AI's Near-Term Risk: Cybersecurity and Quantum (40:53) Open vs. Closed Models: Who Controls AI? (47:16) NYC vs Amazon (57:44) How Amazon Picks Big Bets and Knows When to Quit Thanks to our partners for making this possible: As wealth grows, complexity compounds. Between investments, tax strategy and estate planning, coordinating it all can feel like a full-time job. Creative Planning can help with the heavy lifting. Learn more at CreativePlanning.com/AllIn Zcash is encrypted Bitcoin. In an age of AI-powered surveillance, financial privacy is freedom. Protect your wealth from prying eyes. Download Vizor Wallet and start using Zcash today. Learn more at https://vizor.cash Follow Andy: https://x.com/ajassy Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/friedberg Follow on X: https://x.com/theallinpod Follow on Instagram: https://www.instagram.com/theallinpod Follow on TikTok: https://www.tiktok.com/@allin Follow on LinkedIn: https://www.linkedin.com/company/allinpod Intro Music Credit: https://rb.gy/tppkzl https://x.com/yung_spielburg Intro Video Credit: https://x.com/TheZachEffect #allin #tech #news",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/AUDIO_100_Andy_Jassy_INT.mp3?dest-id=1928300",
+      "feed_url": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
+      "source_type": "rss"
+    },
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "The Big Ideas Shaping 2027",
+      "published_at": "2026-12-16T11:00:00+00:00",
+      "url": "https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB",
+      "summary": "What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episode, 11 a16z investors share what they’re watching in 2027, from AI-powered hardware engineering and continuously learning software to biocomputing, medical robotics, and a new approach to cybersecurity. They explain why the next advances may depend on closing the loop between designing and doing: models that learn from manufacturing and scientific experiments, software that adapts to individual customers, robots that expand access to clinical care, and security agents that continuously test and defend increasingly autonomous systems. Resources: Follow Joel de la Garza: https://x.com/YODELAGARZA Follow Stephenie Zhang: https://x.com/steph_zhang Follow Owen Colby: https://x.com/OwenColby Follow Christian Keil — @pronounced_kyle egctracker.com Follow Shangda Xu: @shangdaxu teapawt Follow Jessica Leão: @jesslionness GeneDAI Follow Lisha Li: @lishali88 sotwe Follow Seema Amble: @seema_amble Snipd Follow Fabrizio Serafini: @fabserafini Twiscan Follow Guy Wuollet: @guywuolletjr Andreessen Horowitz Follow Eva Steinman: @evajsteinman teapawt Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/d0f43be3-44dd-4664-9896-82494cfdf2e9/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=d0f43be3-44dd-4664-9896-82494cfdf2e9&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
     {
       "source": "Latent Space",
       "domain": "ai",
@@ -221,18 +245,6 @@
       "source_type": "rss"
     },
     {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
-      "published_at": "2026-12-11T11:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ",
-      "summary": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built. Erik Torenberg sits down with Evans and Sinofsky following Evans’ new AI Questions presentation to discuss why AI adoption remains broad but shallow, whether foundation models become commodity infrastructure, and why giving everyone a chatbot is not the same thing as changing how a company works. They also get into agentic coding, AI CapEx, jobs, change management, and the shift from automating existing workflows to inventing entirely new ways of working. Resources: Follow Benedict Evans on X: https://x.com/benedictevans Benedict Evans: https://www.ben-evans.com/ Follow Steven Sinofsky on X: https://x.com/stevesi Follow Erik Torenberg on X: https://x.com/eriktorenberg Benedict Evans, “AI Questions”: https://www.ben-evans.com/presentations/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/3f681b05-fa1c-4b6e-b466-bf3df5f73e35/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=3f681b05-fa1c-4b6e-b466-bf3df5f73e35&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
       "source": "Invest Like the Best",
       "domain": "invest",
       "language": "en",
@@ -267,19 +279,6 @@
       "audio_url": "https://traffic.megaphone.fm/APO6625143032.mp3",
       "feed_url": "https://anchor.fm/s/9603714/podcast/rss",
       "source_type": "rss"
-    },
-    {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "Everyone wants fast tokens. Few will pay the premium.",
-      "published_at": "2026-12-09T18:55:07+00:00",
-      "url": "https://www.youtube.com/shorts/icjpiZtrRKk",
-      "summary": "Everyone wants fast tokens. Few will pay the premium. \"There are certainly some specific niches that really need fast tokens: the quants and the HFT guys. But are you willing to pay a huge premium? For most people, probably not.\" \"Even at SemiAnalysis, where we use a lot of tokens in our work, we're not scared to pay up for frontier models. But we've been banned from using fast tokens.\" \"I always have a craving for fast tokens. But if we're a quant shop, we don't deploy the typical AI servers. We just replace the standard CX7 NICs with FPGAs. There's going to be some market segmentation there.\" Watch the Full Podcast on YouTube.",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "icjpiZtrRKk"
     }
   ],
   "errors": []
