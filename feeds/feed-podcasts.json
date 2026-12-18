@@ -1,9 +1,93 @@
 {
-  "generated_at": "2026-12-17T02:00:21.864269+00:00",
+  "generated_at": "2026-12-18T01:11:02.135500+00:00",
   "lookback_hours": 168,
   "source_count": 13,
-  "item_count": 23,
+  "item_count": 22,
   "podcasts": [
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "Why Venture Is Still Undersized | StepStone’s Brian Borton",
+      "published_at": "2026-12-17T16:45:07+00:00",
+      "url": "https://a16z.simplecast.com/episodes/why-venture-is-still-undersized-stepstones-brian-borton-gdHqqlCZ",
+      "summary": "Venture capital is getting bigger, but Brian Borton argues the opportunity is expanding even faster. a16z’s Jen Kha and David George sit down with Borton, a partner at StepStone Group focused on venture capital and growth equity, to discuss why dismissing large venture funds simply because of their size misses how dramatically the asset class has changed. They get into the power law behind venture returns, why concentration and “ball control” matter, how companies staying private longer expands the investable market, and why AI, robotics, defense, healthcare, and other industries are creating businesses that can be capital intensive while still generating high returns on capital. They also discuss how LPs should rethink venture allocations, why the best investors focus on product cycles rather than trying to time capital cycles, and Brian’s argument that venture may increasingly serve as a hedge against future uncertainty. Resources: Brian Borton at StepStone Group: https://www.stepstonegroup.com/members/brian-borton/ Follow Brian Borton on X: https://x.com/borton Follow Jen Kha on X: https://x.com/jkhamehl Follow David George on X: https://x.com/DavidGeorge83 Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/df8bf331-93b9-4c1d-be7a-1d25363ee11f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=df8bf331-93b9-4c1d-be7a-1d25363ee11f&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+      "audio_url": "",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "published_at": "2026-12-17T14:07:52+00:00",
+      "url": "https://latent.space/p/langchain-agents/",
+      "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2835b-59cc-7dc2-a1a2-5f6ea259a626/01a2835b-5bda-7f20-a395-11e0ba440259.mp3",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "No Priors",
+      "domain": "ai",
+      "language": "en",
+      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+      "published_at": "2026-12-17T11:00:00+00:00",
+      "url": "https://traffic.megaphone.fm/PDP3056685044.mp3",
+      "summary": "AI didn’t just get faster this year—we may have seen decades, if not a century, of progress in a single month. So what happens when that speed hits biology, robotics, hardware, and cybersecurity all at once? In this end-of-year episode, Elad Gil and Sarah Guo look back at advancements in AI in 2026 and look forward to 2027 and beyond. They cover AI-native drug discovery and why regulation, not science, may be pharma's real bottleneck. They also discuss biohacking and DIY treatment, Claude teaching itself to use a robotic arm in 30 minutes, and AI-driven hardware design. They also touch on the shift from single agents to agent teams, the coming \"vulnpocalypse\" in cybersecurity, and a precise definition of recursive self-improvement (RSI). Plus, Elad predicts that 99% of people will barely notice AI next year, while the 1% using it deeply will move exponentially. Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil Chapters: 00:00 – Trailer 00:32 – Sci-fi recommendations 03:07 – A century of progress in one month 04:10 – Is math a bottleneck for progress? 05:33 – AI in biology and drug discovery 09:01 – Why drug development has stagnated 11:38 – Robotics and AI 13:46 – AI designing its own hardware 15:18 – Inventing around chip and supply-chain bottlenecks 17:57 – Agent swarms, or agent teams? 18:55 – Cybersecurity and the ‘vulnpocalypse’ 22:40 – Acting like you believe in RSI 24:18 – 99% unaffected, 1% massively accelerated 27:14 – Most major AI labs are now public 28:07 – Conclusion",
+      "audio_url": "https://traffic.megaphone.fm/PDP3056685044.mp3",
+      "feed_url": "https://feeds.megaphone.fm/nopriors",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "published_at": "2026-12-17T08:45:17+00:00",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+      "audio_url": "",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "The Acquirers Podcast",
+      "domain": "invest",
+      "language": "en",
+      "title": "Why a Veteran Value Investor Is Buying AI Stocks | John Buckingham",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "url": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Why-a-Veteran-Value-Investor-Is-Buying-AI-Stocks--John-Buckingham-e3uct15",
+      "summary": "Is Micron a screaming bargain, or are investors capitalizing peak earnings?John Buckingham, founder of Value87 Investment Partners and a professional investor since 1987, joins Tobias Carlisle and Jake Taylor on Value: After Hours to discuss finding value in the AI boom, investing in deeply cyclical businesses and knowing when to sell your biggest winners.Jake examines an extraordinary statistic from Micron’s financial history. By his calculations, approximately 98% of seven years of free cash flow arrived in a single year. Which year represents the real earning power of the business? Value: After Hours is a podcast about value investing, Fintwit, and all things finance and investment by investors Tobias Carlisle, and Jake Taylor. We are live every Tuesday at 1.30pm E / 10.30am P. What the singularity means for your money. In 47 seconds a day: ⁠⁠⁠⁠thelastinvestment.com⁠⁠⁠⁠ ⁠⁠⁠⁠Investing in AI and the Singularity Whitepaper⁠⁠⁠⁠ My new book ⁠⁠⁠⁠⁠⁠⁠⁠⁠Crash Test Dummy: How to Survive the Coming Market Crash (and Thrive in the Next Boom)⁠⁠⁠⁠⁠⁠⁠⁠⁠ is now available via ⁠⁠⁠⁠⁠⁠⁠⁠⁠https://link.amazon/B04hl5L95⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠VALUE OPTIONS LETTER⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Three to five curated ideas every week — cash-secured puts, covered calls, and spreads on businesses we'd want to own at strikes we'd be willing to pay. Every trade includes the business thesis in plain English, the fair-value estimate and its key assumptions, the specific option trade with target premium, and the pre-identified exit criteria. Every idea reviewed and approved by an analyst before it hits your inbox. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ valueoptionsletter.com/subscribe⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── See our latest episodes at ⁠⁠⁠⁠⁠acquirersmultiple.com/podcast⁠⁠⁠⁠⁠ About Jake Jake's Twitter: https://twitter.com/farnamjake1 Jake's book: The Rebel Allocator https://amzn.to/2sgip3l ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠VALUE OPTIONS LETTER⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Three to five curated ideas every week — cash-secured puts, covered calls, and spreads on businesses we'd want to own at strikes we'd be willing to pay. Every trade includes the business thesis in plain English, the fair-value estimate and its key assumptions, the specific option trade with target premium, and the pre-identified exit criteria. Every idea reviewed and approved by an analyst before it hits your inbox. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠valueoptionsletter.com/subscribe⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── ABOUT THE PODCAST Hi, I'm Tobias Carlisle. I launched The Acquirers Podcast to discuss the process of finding undervalued stocks, deep value investing, hedge funds, activism, buyouts, and special situations. We uncover the tactics and strategies for finding good investments, managing risk, dealing with bad luck, and maximizing success. ⁠⁠⁠⁠⁠⁠⁠SEE LATEST EPISODES⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠SEE OUR FREE DEEP VALUE STOCK SCREENER ⁠⁠⁠⁠⁠⁠⁠ FOLLOW TOBIAS ⁠⁠⁠⁠⁠⁠⁠Acquirers Multiple⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠Acquirers Funds⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠Twitter⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠LinkedIn⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠Facebook⁠⁠⁠⁠⁠⁠⁠ ABOUT TOBIAS CARLISLE Principal, Acquirers Funds. Author of books on investing, most recently ⁠⁠⁠⁠⁠⁠⁠Crash Test Dummy⁠⁠⁠⁠⁠⁠⁠ . Co-host of Value: After Hours. Former activist hedge fund analyst, general counsel of an ASX-listed company, and M&A lawyer. Based in Los Angeles.",
+      "audio_url": "https://traffic.megaphone.fm/APO5143253891.mp3",
+      "feed_url": "https://anchor.fm/s/9603714/podcast/rss",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "published_at": "2026-12-17T02:22:56+00:00",
+      "url": "https://latent.space/p/dyno/",
+      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a281bc-e138-73a1-b0ea-caac4bda0caf/01a281bc-e338-7a87-a12d-a428b8c13327.mp3",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
     {
       "source": "All-In Podcast",
       "domain": "ai",
@@ -37,18 +121,6 @@
       "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
       "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
       "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "published_at": "2026-12-15T21:51:03+00:00",
-      "url": "https://latent.space/p/harbor/",
-      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3",
       "feed_url": "https://www.latent.space/feed",
       "source_type": "rss"
     },
@@ -98,18 +170,6 @@
       "summary": "Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensity of AI is forcing Silicon Valley to rethink a playbook built for businesses where the marginal cost of adding a customer was close to zero. Alan explains how bottlenecks in power, data center construction financing, and chip financing are creating what he calls “indigestion” across the AI infrastructure buildout, including Sixth Street’s estimate that roughly $200 billion of chips are currently sitting in warehouses. They also discuss how Sixth Street evaluates opportunities across the AI stack, why Alan currently finds parts of the application layer more attractive than infrastructure credit, and what technology companies can learn from private capital about managing risk. The conversation also covers Alan’s experience building Sixth Street, why he believes the best investment organizations are firms rather than collections of funds, and how culture, incentives, and cross-disciplinary expertise can become durable competitive advantages. Resources: Alan Waxman on LinkedIn: https://www.linkedin.com/in/alan-waxman-6164191a7/ Follow David Haber on X: https://x.com/dhaber Learn more about Sixth Street: https://sixthstreet.com/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
       "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/1e62f586-e42e-4912-9bf0-d636ed5cbf6c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=1e62f586-e42e-4912-9bf0-d636ed5cbf6c&feed=JGE3yC0V",
       "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-      "published_at": "2026-12-15T07:03:53+00:00",
-      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-      "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
       "source_type": "rss"
     },
     {
@@ -185,18 +245,6 @@
       "source_type": "rss"
     },
     {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "What If Superintelligence Belonged to Everyone? | Prime Intellect",
-      "published_at": "2026-12-12T11:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/what-if-superintelligence-belonged-to-everyone-prime-intellect-1R31CvIJ",
-      "summary": "What if superintelligence belonged not to one company or government, but to everyone? For The Method , Sophia Dew visits Prime Intellect, where co-founder and CEO Vincent Weisser is building toward open superintelligence: infrastructure and agents designed to make increasingly capable AI available to individuals, companies, and countries rather than concentrating it in a single system. Weisser explains why he expects superintelligence to emerge from societies of self-improving agents rather than one “god model,” how that could accelerate scientific discovery, and why optimism, plurality, and human agency are central to the future he wants to build. Resources: Follow Vincent Weisser on X: https://x.com/vincentweisser Follow Prime Intellect on X: https://x.com/PrimeIntellect Prime Intellect: https://www.primeintellect.ai/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/476b26fb-479f-443b-8c39-320cf2b31710/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=476b26fb-479f-443b-8c39-320cf2b31710&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
       "source": "The Acquirers Podcast",
       "domain": "invest",
       "language": "en",
@@ -209,30 +257,6 @@
       "source_type": "rss"
     },
     {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-      "published_at": "2026-12-12T04:30:34+00:00",
-      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-      "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-      "published_at": "2026-12-12T01:57:00+00:00",
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
       "source": "All-In Podcast",
       "domain": "ai",
       "language": "en",
@@ -242,42 +266,6 @@
       "summary": "(0:00) Episode 300 and Dario wins TIME Person of the Year! (4:07) Open source surging vs closed model token usage and spend (16:45) Anthropic's power grab, the end of open source? (44:13) Massive negative impact of potential open source restrictions (55:11) Nvidia's new business model: end-to-end compliance and ownership for chip tracking, datacenter/national security hypocrisy (1:05:31) Recession risk, Fed hikes again, AI debt contagion? Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/friedberg Follow on X: https://x.com/theallinpod Follow on Instagram: https://www.instagram.com/theallinpod Follow on TikTok: https://www.tiktok.com/@allin Follow on LinkedIn: https://www.linkedin.com/company/allinpod Intro Music Credit: https://rb.gy/tppkzl https://x.com/yung_spielburg Intro Video Credit: https://x.com/TheZachEffect Referenced in the show: https://darioamodei.com/post/we-must-pace-the-frontier-part-2 https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools https://www.entrepreneur.com/business-news/claude-ai-submitted-a-fake-homicide-tip-to-police-raising-new-ai-safety-concerns https://x.com/jakozloski/status/2126281598517576049 https://x.com/jakozloski/status/2126394971456504150 https://x.com/JensenHuang/status/2080643682408321103 https://x.com/kevinnbass/status/2125816567027941681 https://x.com/DarioAmodei/status/2129813875638100084 https://misanthropicstatement.com https://x.com/tegmark/status/2123079474639962552 https://x.com/DeItaone/status/2131006392911695942 https://x.com/davidsacks/status/2131050582475784193 https://x.com/aviancapital/status/2130830513170481317 https://tech.yahoo.com/science/articles/china-x-ray-system-sees-123837094.html",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E300_Ch.mp3?dest-id=1928300",
       "feed_url": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
-      "source_type": "rss"
-    },
-    {
-      "source": "Invest Like the Best",
-      "domain": "invest",
-      "language": "en",
-      "title": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
-      "published_at": "2026-12-10T13:00:00+00:00",
-      "url": "https://colossus.com/episode/the-efficiency-frontier/",
-      "summary": "My guests today are Ben and Asher Spector, the brothers behind Flapping Airplanes. Back at MIT, Ben co-founded a student accelerator called Prod and bought his classmates dinner to talk them into starting companies. One of those was Cursor, and watching it grow into a generational company gave them both the confidence to take a big swing of their own. Now they run a 23-person lab betting against what they call the end of history, the idea that AI has become just a race for compute. We get into why they think models are thousands of times less data efficient than humans, how closing that gap could unlock a $10 trillion robotics market, and the megakernels they use to squeeze more out of every GPU. When I asked people which founders they were most excited about, these two came up more than anyone, and I can't wait to see what Flapping Airplanes becomes. I hope you enjoy this great conversation. For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠here⁠⁠⁠⁠. ----- Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠colossus.com/subscribe⁠⁠⁠⁠⁠. ----- ⁠⁠⁠⁠⁠Ramp’s⁠⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠⁠ramp.com/invest⁠⁠⁠⁠⁠⁠ to sign up for free and get a $250 welcome bonus. ----- Trusted by thousands of businesses, ⁠⁠⁠⁠⁠Vanta⁠⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠⁠⁠vanta.com/invest⁠⁠⁠⁠⁠. ----- ⁠⁠⁠⁠WorkOS⁠⁠⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel. ----- ⁠⁠⁠⁠Rogo⁠⁠⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠⁠⁠rogo.ai/invest⁠⁠⁠⁠. ----- ⁠⁠⁠⁠⁠Ridgeline⁠⁠⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠⁠⁠⁠⁠. ----- Editing and post-production work for this episode was provided by ⁠⁠⁠⁠The Podcast Consultant⁠⁠⁠⁠. Timestamps: (00:02:15) Flapping Airplanes’ Bet on Efficiency (00:08:06) The Limits of Today’s Scaling Recipe (00:14:03) Rethinking How Models Are Trained (00:20:24) What AI Efficiency Unlocks (00:24:32) Why Humans Learn From Less (00:32:52) How Megakernels Keep GPUs Busy (00:41:25) Designing Models Around Hardware (00:46:19) Building a Different Frontier Lab (00:52:23) Inside a 23-Person Team (00:55:46) The Big Labs’ Scale Advantage (00:58:47) What AI Could Do for America (01:01:05) The Bull Case for Compute (01:05:44) How Flapping Airplanes Got Started (01:13:05) Turning Students Into Founders (01:18:58) Fundraising and Finding Tailwinds (01:24:33) Why Talent Clusters Matter (01:31:24) The Kindest Thing",
-      "audio_url": "https://traffic.megaphone.fm/CLS9020335976.mp3",
-      "feed_url": "https://feeds.megaphone.fm/CLS2859450455",
-      "source_type": "rss"
-    },
-    {
-      "source": "No Priors",
-      "domain": "ai",
-      "language": "en",
-      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
-      "published_at": "2026-12-10T11:00:00+00:00",
-      "url": "https://traffic.megaphone.fm/PDP6562642866.mp3",
-      "summary": "Cognition went from zero to $1.3 billion of revenue in two years. Scott Wu, co-founder and CEO of Cognition, breaks down how Devin, their AI software engineer, is reshaping enterprise AI, software engineering, and cybersecurity. Scott joins Elad Gil and Sarah Guo to talk about why Cognition is model-agnostic, how Citibank is using Devin to cut spend on outsourcing, why individual hackers now have nation-state attack capabilities, and why recursive self-improvement is already changing how the next generation of AI models gets built. He also shares his AI-pilled view on knowledge work, robotics, biology, and why he believes AI won’t kill software engineering jobs, but instead create far more of them. Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @ScottWu46 | @cognition Chapters: 00:00 – Trailer 00:32 – Scott Wu Introduction 01:07 – Devin: the first AI coding agent 03:04 – Will AI kill software engineering jobs? 04:48 – How Citibank uses Devin to cut outsourcing 06:07 – Why Devin is model-agnostic 07:32 – Why the “SaaS-pocalypse” is overblown 09:59 – The “Vuln-pocalypse”: AI and cybersecurity 13:40 – Security vs. safety 15:30 – Is the internet over, or is this a one-time cost? 18:05 – Recursive self-improvement (RSI) 21:52 – Change management and intelligence saturation 22:44 – Will coding agents take over all knowledge work? 25:10 – Model capability vs. default behavior 27:35 – Scott’s most AI-pilled hot takes 33:13 – AI in the physical world: robotics 34:55 – AI in biology: is the bottleneck data or regulation? 37:55 – Poker, Go, and the hidden depth of intelligence 44:17 – High-risk strategy and decisions 46:42 – Cognition’s growth and what’s next 48:32 – Conclusion",
-      "audio_url": "https://traffic.megaphone.fm/PDP6562642866.mp3",
-      "feed_url": "https://feeds.megaphone.fm/nopriors",
-      "source_type": "rss"
-    },
-    {
-      "source": "The Acquirers Podcast",
-      "domain": "invest",
-      "language": "en",
-      "title": "Bitcoin Pays No Dividend. What’s It Worth?",
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "url": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Bitcoin-Pays-No-Dividend--Whats-It-Worth-e3tt6lv",
-      "summary": "A stock gives you a claim on a business. A bond promises payments. What are you buying when you buy bitcoin? Eric Balchunas and James Seyffart, authors of Both Sides of the Coin, join Tobias Carlisle to examine the case for scarcity, the comparison with gold, and how a value investor might think about an asset with no cash flows to discount. Value: After Hours is a podcast about value investing, Fintwit, and all things finance and investment by investors Tobias Carlisle, and Jake Taylor. We are live every Tuesday at 1.30pm E / 10.30am P. What the singularity means for your money. In 47 seconds a day: ⁠⁠⁠thelastinvestment.com⁠⁠⁠ ⁠⁠⁠Investing in AI and the Singularity Whitepaper⁠⁠⁠ My new book ⁠⁠⁠⁠⁠⁠⁠⁠Crash Test Dummy: How to Survive the Coming Market Crash (and Thrive in the Next Boom)⁠⁠⁠⁠⁠⁠⁠⁠ is now available via ⁠⁠⁠⁠⁠⁠⁠⁠https://link.amazon/B04hl5L95⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠VALUE OPTIONS LETTER⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Three to five curated ideas every week — cash-secured puts, covered calls, and spreads on businesses we'd want to own at strikes we'd be willing to pay. Every trade includes the business thesis in plain English, the fair-value estimate and its key assumptions, the specific option trade with target premium, and the pre-identified exit criteria. Every idea reviewed and approved by an analyst before it hits your inbox. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ valueoptionsletter.com/subscribe⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── See our latest episodes at ⁠⁠⁠⁠acquirersmultiple.com/podcast⁠⁠⁠⁠ About Jake Jake's Twitter: https://twitter.com/farnamjake1 Jake's book: The Rebel Allocator https://amzn.to/2sgip3l ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠VALUE OPTIONS LETTER⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Three to five curated ideas every week — cash-secured puts, covered calls, and spreads on businesses we'd want to own at strikes we'd be willing to pay. Every trade includes the business thesis in plain English, the fair-value estimate and its key assumptions, the specific option trade with target premium, and the pre-identified exit criteria. Every idea reviewed and approved by an analyst before it hits your inbox. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠valueoptionsletter.com/subscribe⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── ABOUT THE PODCAST Hi, I'm Tobias Carlisle. I launched The Acquirers Podcast to discuss the process of finding undervalued stocks, deep value investing, hedge funds, activism, buyouts, and special situations. We uncover the tactics and strategies for finding good investments, managing risk, dealing with bad luck, and maximizing success. ⁠⁠⁠⁠⁠⁠SEE LATEST EPISODES⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠SEE OUR FREE DEEP VALUE STOCK SCREENER ⁠⁠⁠⁠⁠⁠ FOLLOW TOBIAS ⁠⁠⁠⁠⁠⁠Acquirers Multiple⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠Acquirers Funds⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠Twitter⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠LinkedIn⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠Facebook⁠⁠⁠⁠⁠⁠ ABOUT TOBIAS CARLISLE Principal, Acquirers Funds. Author of books on investing, most recently ⁠⁠⁠⁠⁠⁠Crash Test Dummy⁠⁠⁠⁠⁠⁠ . Co-host of Value: After Hours. Former activist hedge fund analyst, general counsel of an ASX-listed company, and M&A lawyer. Based in Los Angeles.",
-      "audio_url": "https://traffic.megaphone.fm/APO6625143032.mp3",
-      "feed_url": "https://anchor.fm/s/9603714/podcast/rss",
       "source_type": "rss"
     }
   ],
