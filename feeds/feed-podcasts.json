@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-20T00:22:45.671586+00:00",
+  "generated_at": "2026-12-21T00:53:01.263605+00:00",
   "lookback_hours": 168,
   "source_count": 13,
   "item_count": 22,
   "podcasts": [
+    {
+      "source": "Lex Fridman",
+      "domain": "ai",
+      "language": "en",
+      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "published_at": "2026-12-20T22:41:25+00:00",
+      "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+      "summary": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/boris-cherny-katelyn-lesse-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Boris’s X: https://x.com/bcherny Katelyn’s X: https://x.com/katelyn_lesse Boris’s Website: https://borischerny.com/ Katelyn’s Website: https://katelynlesse.com Claude: https://claude.ai Claude Code: https://claude.com/product/claude-code Anthropic: https://anthropic.com SPONSORS: To support this podcast, check out our sponsors & get discounts: Crosby: AI law firm for commercial contracts. Go to https://crosby.ai/lex Shop: Turns any AI agent into your personal shopper. Go to https://shop.md/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinklmnt.com/lex NetSuite: Business management software. Go to https://netsuite.ai/lex Plaud: AI-powered note-taking devices and software. Go to https://plaud.ai/lex Higgsfield AI: AI-based video generation, filmmaking, and creative studio. Go to https://higgsfield.ai Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (03:04) – Sponsors, Comments, and Reflections (09:50) – Engineering behind Claude & Claude Code (11:19) – Claude writes 100% of Claude Code (25:00) – Strategies of working with Claude (35:46) – 10x to 100x programming productivity gains (1:01:24) – Multi-agent AI systems (1:14:03) – The Bitter Lesson (1:26:00) – Hiring engineers and advice for young people (1:31:57) – Claude vs competition (1:49:45) – AI swarms (1:59:22) – AI effect on jobs and meaning (2:09:40) – Harness engineering (2:29:39) – Nature of intelligence PODCAST LINKS: – Podcast Website: https://lexfridman.com/podcast – Apple Podcasts: https://apple.co/2lwqZIr – Spotify: https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL – RSS: https://lexfridman.com/feed/podcast/ – Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4 – Clips Channel: https://www.youtube.com/lexclips",
+      "audio_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
+      "feed_url": "https://lexfridman.com/feed/podcast/",
+      "source_type": "rss"
+    },
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji",
+      "published_at": "2026-12-20T19:23:43+00:00",
+      "url": "https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m",
+      "summary": "The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier Head of Research Tim Roughgarden and Research Partner Scott Duke Kominers to examine what the data says about how companies adopt AI, why some organizations capture more value than others, and where the marginal returns on AI spend are highest. They discuss organizational change, token budgets, generalized versus specialized models, human-AI complements, and a fundamental economic question: should we think of AI as capital, labor, or an entirely new input to production? Resources: Follow Ronnie Chatterji on X: https://x.com/RonnieChatterji Follow Tim Roughgarden on X: https://x.com/Tim_Roughgarden Follow Scott Duke Kominers on X: https://x.com/skominers Research: How Companies Are Organizing Work Around Agents – https://hbr.org/2026/12/research-how-... OpenAI’s Enterprise Signals report — https://openai.com/signals/enterprise... Business demand for frontier intelligence — https://openai.com/index/the-demand-f... AI’s effect on freelance work – https://openai.com/index/ai-effect-on... How AI is expanding what people do at work — https://openai.com/index/how-ai-is-ex... AI is becoming a first hire for small businesses — https://openai.com/index/ai-first-hir... Science at the frontier – https://openai.com/index/science-at-t... Research acceleration and “the jagged frontier” – https://openai.com/index/research-acc... Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7c28b01a-7997-40a4-ac31-f96d3c27507e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7c28b01a-7997-40a4-ac31-f96d3c27507e&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
     {
       "source": "Lenny's Podcast",
       "domain": "ai",
@@ -221,18 +245,6 @@
       "source_type": "rss"
     },
     {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "AI Needs a New Capital Playbook | Alan Waxman",
-      "published_at": "2026-12-15T11:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J",
-      "summary": "Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensity of AI is forcing Silicon Valley to rethink a playbook built for businesses where the marginal cost of adding a customer was close to zero. Alan explains how bottlenecks in power, data center construction financing, and chip financing are creating what he calls “indigestion” across the AI infrastructure buildout, including Sixth Street’s estimate that roughly $200 billion of chips are currently sitting in warehouses. They also discuss how Sixth Street evaluates opportunities across the AI stack, why Alan currently finds parts of the application layer more attractive than infrastructure credit, and what technology companies can learn from private capital about managing risk. The conversation also covers Alan’s experience building Sixth Street, why he believes the best investment organizations are firms rather than collections of funds, and how culture, incentives, and cross-disciplinary expertise can become durable competitive advantages. Resources: Alan Waxman on LinkedIn: https://www.linkedin.com/in/alan-waxman-6164191a7/ Follow David Haber on X: https://x.com/dhaber Learn more about Sixth Street: https://sixthstreet.com/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/1e62f586-e42e-4912-9bf0-d636ed5cbf6c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=1e62f586-e42e-4912-9bf0-d636ed5cbf6c&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
       "source": "Lenny's Podcast",
       "domain": "ai",
       "language": "en",
@@ -254,18 +266,6 @@
       "summary": "I opened the door to my sister's house on Thanksgiving and will see her again on a family vacation. I expect all kinds of laughter and jostling, but I don't expect to have any conversations about LP-GP relationships. My guests on today's show can't say the same thing. Dan Rasmussen, founder of Verdad Advisers, and Lisa Murray, CIO of the Ewing Marion Kauffman Foundation, are siblings. We got together in between the marquee holidays to take advantage of their unique relationship and explore both sides of the LP-GP partnership, the merits of conventional investment wisdom, and lessons they've learned from each other. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on X at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant",
       "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.532_Dan_Rasmussen_and_Lisa_Murray_-_AUDIO_V1.mp3?dest-id=482814",
       "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
-      "source_type": "rss"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-      "published_at": "2026-12-13T13:31:59+00:00",
-      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-      "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
-      "audio_url": "https://api.substack.com/feed/podcast/227884920/0d92a51fd7ca04f435157f2cf679c69d.mp3",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
       "source_type": "rss"
     }
   ],
