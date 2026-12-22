@@ -1,9 +1,118 @@
 {
-  "generated_at": "2026-12-21T00:53:01.263605+00:00",
+  "generated_at": "2026-12-22T02:59:08.806707+00:00",
   "lookback_hours": 168,
   "source_count": 13,
-  "item_count": 22,
+  "item_count": 26,
   "podcasts": [
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+      "published_at": "2026-12-21T21:09:52+00:00",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "audio_url": "",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+      "published_at": "2026-12-21T20:38:06+00:00",
+      "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+      "summary": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
+      "audio_url": "https://api.substack.com/feed/podcast/230225230/cdfbc2f62db229a901b6a5b084b4ab9d.mp3",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "published_at": "2026-12-21T19:58:55+00:00",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+      "audio_url": "",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "url": "https://latent.space/p/yc-ai/",
+      "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a298e4-0569-7131-9ab3-9186861ac98a/01a298e4-079b-7a7e-9bf2-fa03f9dd4276.mp3",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "From Xbox to Roblox: The New Rules of Consumer AI",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "url": "https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze",
+      "summary": "a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shifts can teach us about building consumer products in the AI era. Drawing on his experience across Xbox, Zynga, YouTube, Google Assistant, and Roblox, Manuel explains what happens when creation becomes dramatically cheaper, why games and community continue to converge, and how AI could turn creation itself into a form of entertainment. They also revisit the early vision for Google Assistant, what today’s agents get right, and why product taste and judgment become more important, not less, when teams can build almost anything. Resources: Follow Manuel Bronstein on X: https://x.com/mbronstein Manuel Bronstein on LinkedIn: https://www.linkedin.com/in/manuelbronstein Follow Josh Elman on X: https://x.com/joshelman Learn more about Josh Elman at a16z: https://a16z.com/author/josh-elman/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/48800ed2-bad1-4665-972e-06071485e35a/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=48800ed2-bad1-4665-972e-06071485e35a&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
+    {
+      "source": "Capital Allocators",
+      "domain": "invest",
+      "language": "en",
+      "title": "Year In Review 2026 (EP.533)",
+      "published_at": "2026-12-21T09:00:00+00:00",
+      "url": "https://tedseides.libsyn.com/year-in-review-2026-ep533",
+      "summary": "For this year's annual review, Hank and I cover investment trends and highlights from this year's Summits and the podcast. With the Year in Review, we also kick off our countdown of the most popular episodes of 2026. We'll drop two this week and the top three next week. Wishing you a relaxing, enjoyable, and very happy holiday! AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on Twitter at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant ( ⁠ https://thepodcastconsultant.com ⁠ )",
+      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_Year_in_review_-_AUDIO_V1.mp3?dest-id=482814",
+      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
+      "source_type": "rss"
+    },
+    {
+      "source": "Capital Allocators",
+      "domain": "invest",
+      "language": "en",
+      "title": "Top 5 of 2026: #4: Kieran Goodwin",
+      "published_at": "2026-12-21T08:50:00+00:00",
+      "url": "https://tedseides.libsyn.com/top-5-of-2026-4-kieran-goodwin",
+      "summary": "We're counting down the top 5 episodes of 2026. At #4, it's Kieran Goodwin from Saba Capital. Kieran warned of significant risks in the private credit market in the midst of interval fund redemptions. It's a fun listen, even if his prognostications have not yet played out. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on Twitter at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant ( ⁠ https://thepodcastconsultant.com ⁠ )",
+      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_top_5_-_4_Kieran_Goodwin_-_REPLAY_V2.mp3?dest-id=482814",
+      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
+      "source_type": "rss"
+    },
+    {
+      "source": "Capital Allocators",
+      "domain": "invest",
+      "language": "en",
+      "title": "Top 5 of 2026: #5: Scott Kleinman",
+      "published_at": "2026-12-21T08:40:00+00:00",
+      "url": "https://tedseides.libsyn.com/top-5-of-2026-5-scott-kleinman",
+      "summary": "We're counting down the top 5 episodes of 2026. Coming in at #5 is Scott Kleinman from Apollo. Scott joined Apollo as its 13th employee and tracks the firm's growth over thirty years to the powerhouse it is today . AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on Twitter at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant ( ⁠ https://thepodcastconsultant.com ⁠ )",
+      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_top_5_-_5_Scott_Kleinman_-_REPLAY_V2.mp3?dest-id=482814",
+      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
+      "source_type": "rss"
+    },
+    {
+      "source": "SemiAnalysis",
+      "domain": "ai",
+      "language": "en",
+      "title": "How to Build AI Memory (HBM)",
+      "published_at": "2026-12-21T02:37:24+00:00",
+      "url": "https://www.youtube.com/shorts/vHFFtRy5NPg",
+      "summary": "HBM is 12 memory chips stacked on top of each other. Getting them there is the hard part. \"Each HBM4 stack talks over 2,048 data wires. So the stacks sit beside the GPU, on a slab of silicon full of wiring. This is an interposer.\" \"Nvidia's Rubin GPU uses eight stacks, for 288 gigabytes. Now you have 18 MacBook Airs of memory next to one chip.\" \"The first HBM shipped in 2015, on an AMD graphics card for gaming. It had 4 gigabytes. Rubin has 72 times that.\" \"Add a grinder, a slab of silicon, and one very nervous person in charge of dust. Congratulations. You just built an HBM stack. Which, technically, is still 12 memory chips stacked on top of each other.\"",
+      "audio_url": "",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
+      "source_type": "youtube",
+      "video_id": "vHFFtRy5NPg"
+    },
     {
       "source": "Lex Fridman",
       "domain": "ai",
@@ -11,7 +120,7 @@
       "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
       "published_at": "2026-12-20T22:41:25+00:00",
       "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
-      "summary": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/boris-cherny-katelyn-lesse-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Boris’s X: https://x.com/bcherny Katelyn’s X: https://x.com/katelyn_lesse Boris’s Website: https://borischerny.com/ Katelyn’s Website: https://katelynlesse.com Claude: https://claude.ai Claude Code: https://claude.com/product/claude-code Anthropic: https://anthropic.com SPONSORS: To support this podcast, check out our sponsors & get discounts: Crosby: AI law firm for commercial contracts. Go to https://crosby.ai/lex Shop: Turns any AI agent into your personal shopper. Go to https://shop.md/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinklmnt.com/lex NetSuite: Business management software. Go to https://netsuite.ai/lex Plaud: AI-powered note-taking devices and software. Go to https://plaud.ai/lex Higgsfield AI: AI-based video generation, filmmaking, and creative studio. Go to https://higgsfield.ai Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (03:04) – Sponsors, Comments, and Reflections (09:50) – Engineering behind Claude & Claude Code (11:19) – Claude writes 100% of Claude Code (25:00) – Strategies of working with Claude (35:46) – 10x to 100x programming productivity gains (1:01:24) – Multi-agent AI systems (1:14:03) – The Bitter Lesson (1:26:00) – Hiring engineers and advice for young people (1:31:57) – Claude vs competition (1:49:45) – AI swarms (1:59:22) – AI effect on jobs and meaning (2:09:40) – Harness engineering (2:29:39) – Nature of intelligence PODCAST LINKS: – Podcast Website: https://lexfridman.com/podcast – Apple Podcasts: https://apple.co/2lwqZIr – Spotify: https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL – RSS: https://lexfridman.com/feed/podcast/ – Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4 – Clips Channel: https://www.youtube.com/lexclips",
+      "summary": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/boris-cherny-katelyn-lesse-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Boris’s X: https://x.com/bcherny Katelyn’s X: https://x.com/katelyn_lesse Boris’s Website: https://borischerny.com/ Katelyn’s Website: https://katelynlesse.com Claude: https://claude.ai Claude Code: https://claude.com/product/claude-code Anthropic: https://anthropic.com SPONSORS: To support this podcast, check out our sponsors & get discounts: Crosby: AI law firm for commercial contracts. Go to https://crosby.ai/lex Shop: Turns any AI agent into your personal shopper. Go to https://shop.md/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinklmnt.com/lex NetSuite: Business management software. Go to https://netsuite.ai/lex Plaud: AI-powered note-taking devices and software. Go to https://plaud.ai/lex Higgsfield AI: AI-based video generation, filmmaking, and creative studio. Go to https://higgsfield.ai Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (03:04) – Sponsors, Comments, and Reflections (09:50) – Engineering behind Claude & Claude Code (11:19) – Claude writes 100% of Claude Code (25:00) – Strategies of working with Claude (35:46) – 10x to 100x programming productivity gains (1:01:24) – Multi-agent AI systems (1:14:03) – The Bitter Lesson (1:26:00) – Hiring engineers and advice for young people (1:31:57) – Claude vs competition (1:49:45) – AI swarms (1:59:22) – AI effect on jobs and meaning (2:09:40) – Harness engineering (2:29:39) – Nature of intelligence PODCAST LINKS: – Podcast Website: https://lexfridman.com/podcast – Apple Podcasts: https://apple.co/2lwqZIr – Spotify: https://open.spotify.com/episode/0t3NFoql3jFVlFW5iTWfIN – RSS: https://lexfridman.com/feed/podcast/ – Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4 – Clips Channel: https://www.youtube.com/lexclips",
       "audio_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
       "feed_url": "https://lexfridman.com/feed/podcast/",
       "source_type": "rss"
@@ -125,18 +234,6 @@
       "source_type": "rss"
     },
     {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-      "published_at": "2026-12-18T03:39:31+00:00",
-      "url": "https://latent.space/p/ainews-claude-conjectures/",
-      "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
       "source": "a16z",
       "domain": "ai",
       "language": "en",
@@ -146,18 +243,6 @@
       "summary": "Venture capital is getting bigger, but Brian Borton argues the opportunity is expanding even faster. a16z’s Jen Kha and David George sit down with Borton, a partner at StepStone Group focused on venture capital and growth equity, to discuss why dismissing large venture funds simply because of their size misses how dramatically the asset class has changed. They get into the power law behind venture returns, why concentration and “ball control” matter, how companies staying private longer expands the investable market, and why AI, robotics, defense, healthcare, and other industries are creating businesses that can be capital intensive while still generating high returns on capital. They also discuss how LPs should rethink venture allocations, why the best investors focus on product cycles rather than trying to time capital cycles, and Brian’s argument that venture may increasingly serve as a hedge against future uncertainty. Resources: Brian Borton at StepStone Group: https://www.stepstonegroup.com/members/brian-borton/ Follow Brian Borton on X: https://x.com/borton Follow Jen Kha on X: https://x.com/jkhamehl Follow David George on X: https://x.com/DavidGeorge83 Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
       "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/df8bf331-93b9-4c1d-be7a-1d25363ee11f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=df8bf331-93b9-4c1d-be7a-1d25363ee11f&feed=JGE3yC0V",
       "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "Top 5 AI Software Development Trends of 2026",
-      "published_at": "2026-12-17T15:00:00+00:00",
-      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-      "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
       "source_type": "rss"
     },
     {
@@ -197,18 +282,6 @@
       "source_type": "rss"
     },
     {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "The Big Ideas Shaping 2027",
-      "published_at": "2026-12-16T11:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB",
-      "summary": "What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episode, 11 a16z investors share what they’re watching in 2027, from AI-powered hardware engineering and continuously learning software to biocomputing, medical robotics, and a new approach to cybersecurity. They explain why the next advances may depend on closing the loop between designing and doing: models that learn from manufacturing and scientific experiments, software that adapts to individual customers, robots that expand access to clinical care, and security agents that continuously test and defend increasingly autonomous systems. Resources: Follow Joel de la Garza: https://x.com/YODELAGARZA Follow Stephenie Zhang: https://x.com/steph_zhang Follow Owen Colby: https://x.com/OwenColby Follow Christian Keil — @pronounced_kyle egctracker.com Follow Shangda Xu: @shangdaxu teapawt Follow Jessica Leão: @jesslionness GeneDAI Follow Lisha Li: @lishali88 sotwe Follow Seema Amble: @seema_amble Snipd Follow Fabrizio Serafini: @fabserafini Twiscan Follow Guy Wuollet: @guywuolletjr Andreessen Horowitz Follow Eva Steinman: @evajsteinman teapawt Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/d0f43be3-44dd-4664-9896-82494cfdf2e9/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=d0f43be3-44dd-4664-9896-82494cfdf2e9&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
       "source": "Lenny's Podcast",
       "domain": "ai",
       "language": "en",
@@ -242,30 +315,6 @@
       "summary": "My guest today is Todd Combs, who spent 15 years investing alongside Warren Buffett at Berkshire Hathaway and now runs JPMorgan’s Strategic Investment Group. In 2018, I joined Todd for one of Warren’s famous six-hour dinners. Someone asked Warren how long he'd spent going through the loan book of a company he was buying. I’ll never forget his answer: “Price is my diligence.” We discuss what he meant by that and how an exercise Warren and Todd used to do before lunch helped them find Apple. The question of what to pay comes up again with Anthropic, Todd’s first investment at JPMorgan. He explains why he thought it was a better investment at $350 billion than it had been at $60 billion. We also talk about what pulled him away from Berkshire and how he’s backing founders working to rebuild American industry. One of my favorite stories comes near the end, when Todd recalls a lunch where Elon Musk laid out all the reasons Charlie Munger was supposedly wrong about his investment in BYD, and what Charlie did next. We recorded this episode just after Warren's passing, and I'm grateful Todd shared so many memories of their 15 years together. I hope you enjoy them as much as I did. For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠here⁠⁠⁠⁠⁠. ----- Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠⁠colossus.com/subscribe⁠⁠⁠⁠⁠⁠. ----- ⁠⁠⁠⁠⁠⁠Ramp’s⁠⁠⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠⁠⁠ramp.com/invest⁠⁠⁠⁠⁠⁠⁠ to sign up for free and get a $250 welcome bonus. ----- Trusted by thousands of businesses, ⁠⁠⁠⁠⁠⁠Vanta⁠⁠⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠⁠⁠⁠vanta.com/invest⁠⁠⁠⁠⁠⁠. ----- ⁠⁠⁠⁠⁠WorkOS⁠⁠⁠⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel. ----- ⁠⁠⁠⁠⁠Rogo⁠⁠⁠⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠⁠⁠⁠rogo.ai/invest⁠⁠⁠⁠⁠. ----- ⁠⁠⁠⁠⁠⁠Ridgeline⁠⁠⁠⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠⁠⁠⁠⁠⁠. ----- Timestamps: (00:02:13) Remembering Warren Buffett (00:06:03) How Berkshire Judged Business Durability (00:11:24) Berkshire’s Approach to Tech Investing (00:16:08) How Buffett Cut Through Noise (00:23:40) What Todd Learned From Charlie Munger (00:28:30) Dealmaking at Berkshire’s Scale (00:35:26) \"Price Is My Diligence\" (00:39:06) Leaving Berkshire (00:43:13) The Case for Rebuilding American Industry (00:50:00) WuXi and the Advantage of Integration (00:53:35) JPMorgan’s Strategic Investment Mandate (00:58:10) Why Big Companies Leave Openings (01:02:18) Investing in Anthropic (01:06:12) When to Pass on a Deal (01:10:40) The Odds of Everything Going Right (01:13:19) How Startups Are Changing Defense (01:18:59) Bottlenecks in AI and Biopharma (01:23:41) How Todd Evaluates Founders (01:28:52) Finding Generational Companies Early (01:33:37) What Buffett and Munger Valued (01:38:46) Where Investors Can Still Find an Edge (01:43:18) Munger’s Lunch With Musk (01:49:28) The Case for Owning Fewer Stocks (01:53:25) America’s Strengths and AI’s Limits (01:57:37) The Kindest Thing",
       "audio_url": "https://traffic.megaphone.fm/CLS2951061670.mp3",
       "feed_url": "https://feeds.megaphone.fm/CLS2859450455",
-      "source_type": "rss"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-      "published_at": "2026-12-14T16:01:57+00:00",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
-      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "audio_url": "",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Capital Allocators",
-      "domain": "invest",
-      "language": "en",
-      "title": "Inside LP-GP Relationships from Siblings – Dan Rasmussen and Lisa Murray (EP.532)",
-      "published_at": "2026-12-14T09:00:00+00:00",
-      "url": "https://tedseides.libsyn.com/both-sides-of-the-lp-gp-relationship-dan-rasmussen-lisa-murray-ep532",
-      "summary": "I opened the door to my sister's house on Thanksgiving and will see her again on a family vacation. I expect all kinds of laughter and jostling, but I don't expect to have any conversations about LP-GP relationships. My guests on today's show can't say the same thing. Dan Rasmussen, founder of Verdad Advisers, and Lisa Murray, CIO of the Ewing Marion Kauffman Foundation, are siblings. We got together in between the marquee holidays to take advantage of their unique relationship and explore both sides of the LP-GP partnership, the merits of conventional investment wisdom, and lessons they've learned from each other. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on X at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant",
-      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.532_Dan_Rasmussen_and_Lisa_Murray_-_AUDIO_V1.mp3?dest-id=482814",
-      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
       "source_type": "rss"
     }
   ],
