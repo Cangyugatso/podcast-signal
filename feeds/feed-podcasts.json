@@ -1,9 +1,94 @@
 {
-  "generated_at": "2026-12-22T02:59:08.806707+00:00",
+  "generated_at": "2026-12-23T01:55:56.988602+00:00",
   "lookback_hours": 168,
   "source_count": 13,
-  "item_count": 26,
+  "item_count": 28,
   "podcasts": [
+    {
+      "source": "SemiAnalysis",
+      "domain": "ai",
+      "language": "en",
+      "title": "Chip Teardown: How Labs Slice Phone Chips to the Nanometer",
+      "published_at": "2026-12-22T22:30:47+00:00",
+      "url": "https://www.youtube.com/shorts/ghxtBiHJBMQ",
+      "summary": "A chip is a skyscraper of wiring, and electrons mostly see the roof. Huawei's Kirin 9030 phone chip has 14 floors of metal.\" \"Fine. You polish away one floor, photograph it, and repeat. This is delayering.\" \"But looking down hides how tall everything is. So you turn it sideways and slice through the transistors. A beam of ions carves the slice as thin as 15 nanometers.\" \"Then you fire electrons straight through it. This is a transmission electron microscope. Now you have a side view of individual transistors. Over 6,000 of those slices stack up to one sheet of paper.",
+      "audio_url": "",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
+      "source_type": "youtube",
+      "video_id": "ghxtBiHJBMQ"
+    },
+    {
+      "source": "Dwarkesh Patel",
+      "domain": "ai",
+      "language": "en",
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "published_at": "2026-12-22T17:17:06+00:00",
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "summary": "Watch now (71 mins) | The most important and neglected trend in AI.",
+      "audio_url": "https://api.substack.com/feed/podcast/230458923/f4c9d6217cc379d6e33043e235067d06.mp3",
+      "feed_url": "https://www.dwarkesh.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "published_at": "2026-12-22T13:31:57+00:00",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "summary": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+      "audio_url": "https://api.substack.com/feed/podcast/228761111/b498429609b6f4c615a9adcaaecd40ea.mp3",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Invest Like the Best",
+      "domain": "invest",
+      "language": "en",
+      "title": "Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]",
+      "published_at": "2026-12-22T13:00:00+00:00",
+      "url": "https://colossus.com/episode/human-watermarks/",
+      "summary": "My guest today is Jeremy Stern, the editor-in-chief of Colossus. Over lunch, he and I were trying to put into words what we could spend the next few decades studying together. The phrase he landed on was \"human excellence.\" When I asked him who best embodied that idea, he told me about David, a bomb technician from East Texas who served alongside him in the Army. David turned down every chance to become an officer so he could devote himself to his craft. We begin with that story and what Jeremy believes Leo Tolstoy could have learned from David. Later, I ask Jeremy what would make him proudest when he looks back on Colossus. He gives me two answers and says they're in conflict. He wants us to have chosen the people the world will still care about in 100 years. And he wants the stories to be so good that readers don't care who they're about. For Jeremy, it's because a great profile lets you spend time with two people, the subject and the writer. And if AI does the writing, you lose the person who keeps you coming back. I've loved working with Jeremy these past two years. I hope you enjoy his company as much as I do. For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠⁠here⁠⁠⁠⁠⁠⁠. ----- Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠⁠⁠colossus.com/subscribe⁠⁠⁠⁠⁠⁠⁠. ----- ⁠⁠⁠⁠⁠⁠⁠Ramp’s⁠⁠⁠⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠⁠⁠⁠ramp.com/invest⁠⁠⁠⁠⁠⁠⁠⁠ to sign up for free and get a $250 welcome bonus. ----- Trusted by thousands of businesses, ⁠⁠⁠⁠⁠⁠⁠Vanta⁠⁠⁠⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠⁠⁠⁠⁠vanta.com/invest⁠⁠⁠⁠⁠⁠⁠. ----- ⁠⁠⁠⁠⁠⁠WorkOS⁠⁠⁠⁠⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel. ----- ⁠⁠⁠⁠⁠⁠Rogo⁠⁠⁠⁠⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠⁠⁠⁠⁠rogo.ai/invest⁠⁠⁠⁠⁠⁠. ----- ⁠⁠⁠⁠⁠⁠⁠Ridgeline⁠⁠⁠⁠⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠⁠⁠⁠⁠⁠⁠. ----- Timestamps: (00:02:15) The Pursuit of Human Excellence (00:10:00) Why Colossus Writes Profiles (00:14:51) What Technology Can't Decide for Us (00:19:15) Can AI Art Give You Chills? (00:23:06) How Writers Leave Human Watermarks (00:27:10) What Makes a Great Profile Subject (00:32:35) A Writer's Education in Russia (00:40:25) Why Jeremy Chose Bomb Disposal (00:43:24) The Psychology of Power (00:47:26) Nine Months With Walter Russell Mead (00:51:03) The Rise of Independent Media (00:55:59) The Case for a Fair Hearing (01:01:48) The CIA and the Art of Patronage (01:08:43) Lana Del Rey and American Self-Invention (01:15:29) The Kindest Thing",
+      "audio_url": "https://traffic.megaphone.fm/CLS8582811518.mp3",
+      "feed_url": "https://feeds.megaphone.fm/CLS2859450455",
+      "source_type": "rss"
+    },
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "Gemini Is at the Frontier. Now Comes the Product Race.",
+      "published_at": "2026-12-22T11:00:00+00:00",
+      "url": "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g",
+      "summary": "Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster model iteration, the gap between model and product velocity, and what makes AI agents trustworthy enough to act on our behalf. They also cover general versus specialized agents, agent swarms, Google’s full-stack advantage, and why the best AI products may need to optimize for experience, not just productivity. Resources: Follow Melvin Johnson on X: https://x.com/melvinjohnsonp Melvin Johnson on LinkedIn: https://www.linkedin.com/in/melvinjosej Follow Logan Kilpatrick on X: https://x.com/OfficialLoganK Logan Kilpatrick on LinkedIn: https://www.linkedin.com/in/logankilpatrick/ Follow Anish Acharya on X: https://x.com/illscience Follow Alex Immerman on X: https://x.com/aleximm Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/956e88a6-9a63-4864-adf9-5dfb8e34a794/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=956e88a6-9a63-4864-adf9-5dfb8e34a794&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
+    {
+      "source": "No Priors",
+      "domain": "ai",
+      "language": "en",
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "published_at": "2026-12-22T11:00:00+00:00",
+      "url": "https://traffic.megaphone.fm/PDP9010028082.mp3",
+      "summary": "NVIDIA’s next chapter could reshape not just AI, but America’s economy, national security, and the future of the company itself. In this special episode of No Priors, Sarah Guo and Gavin Baker are joined by Jensen Huang, Founder, President and CEO of NVIDIA to speak about his return to leadership, NVIDIA’s next chapter, and what it will take for America to win the AI race. Jensen explains why AI is an industrial revolution, not just a technology shift, and why America needs to lead across the entire AI stack, from chips and data centers to models, energy, and manufacturing. He discusses NVIDIA’s plans to retain ownership of its computing infrastructure throughout the supply chain, how this could create one of the world’s largest recurring revenue businesses, and the critical steps NVIDIA is taking for national security. They also talk about why open-source models are essential for cybersecurity, and how specialized AI could help every American company become an intelligence company. Finally, Jensen explains NVIDIA’s management team, its approach to succession planning, and his own personal lessons. Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @GavinSBaker | @JensenHuang | @nvidia Chapters: 00:00 - Jensen Huang Introduction 00:45 - Jensen's Return and Personal Reflections 02:05 - Winning the AI Race 04:10 - AI and Reshaping of the Economy 06:10 - NVIDIA and American National Security 08:15 - A New Business Model 11:13 - NVIDIA as a Critical Infrastructure Company 12:48 - Rebuilding Trust and Compliance 17:30 - Open Source and AI Cybersecurity 19:51 - NVIDIA's Open Source Strategy 22:06 - Building Specialized Intelligence 23:30 - NVIDIA's Leadership Architecture 27:30 - Succession Planning and the Next CEO 32:20 - How NVIDIA's 60-Person Management Team Works 34:45 - Empowerment Through Transparency 36:37 - Jensen's Next Chapter and NVIDIA's Future 39:16 - Conclusion",
+      "audio_url": "https://traffic.megaphone.fm/PDP9010028082.mp3",
+      "feed_url": "https://feeds.megaphone.fm/nopriors",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "published_at": "2026-12-22T03:18:21+00:00",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+      "audio_url": "",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
     {
       "source": "Lenny's Podcast",
       "domain": "ai",
@@ -210,18 +295,6 @@
       "source_type": "rss"
     },
     {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-      "published_at": "2026-12-18T15:00:00+00:00",
-      "url": "https://latent.space/p/atlassian/",
-      "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2890c-6139-769b-b5ce-acb296a5332c/01a2890c-62bc-7f14-b39c-ff573d3e2c6a.mp3",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
       "source": "a16z",
       "domain": "ai",
       "language": "en",
@@ -230,18 +303,6 @@
       "url": "https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO",
       "summary": "AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions of dollars. a16z’s David Haber sits down with Blue Owl co-CEO Marc Lipschultz to discuss how private markets evolved from a niche corner of finance into a major source of long-duration capital. Marc traces Blue Owl’s growth across private credit, GP stakes, and real assets, and explains the common philosophy connecting those businesses: predictability, privacy, and partnership. They also get into the extraordinary capital requirements of data centers and digital infrastructure, why public and private markets will both be needed to fund the buildout, and how the worlds of Silicon Valley and alternative asset management are increasingly converging. Resources: Follow Marc Lipschultz on X: https://x.com/MarcLipschultz Blue Owl Capital: https://www.blueowl.com/ Follow David Haber on X: https://x.com/dhaber Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
       "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/f5daa2f0-6ec8-4b42-8ec8-f0f5acd2b198/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=f5daa2f0-6ec8-4b42-8ec8-f0f5acd2b198&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "Why Venture Is Still Undersized | StepStone’s Brian Borton",
-      "published_at": "2026-12-17T16:45:07+00:00",
-      "url": "https://a16z.simplecast.com/episodes/why-venture-is-still-undersized-stepstones-brian-borton-gdHqqlCZ",
-      "summary": "Venture capital is getting bigger, but Brian Borton argues the opportunity is expanding even faster. a16z’s Jen Kha and David George sit down with Borton, a partner at StepStone Group focused on venture capital and growth equity, to discuss why dismissing large venture funds simply because of their size misses how dramatically the asset class has changed. They get into the power law behind venture returns, why concentration and “ball control” matter, how companies staying private longer expands the investable market, and why AI, robotics, defense, healthcare, and other industries are creating businesses that can be capital intensive while still generating high returns on capital. They also discuss how LPs should rethink venture allocations, why the best investors focus on product cycles rather than trying to time capital cycles, and Brian’s argument that venture may increasingly serve as a hedge against future uncertainty. Resources: Brian Borton at StepStone Group: https://www.stepstonegroup.com/members/brian-borton/ Follow Brian Borton on X: https://x.com/borton Follow Jen Kha on X: https://x.com/jkhamehl Follow David George on X: https://x.com/DavidGeorge83 Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/df8bf331-93b9-4c1d-be7a-1d25363ee11f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=df8bf331-93b9-4c1d-be7a-1d25363ee11f&feed=JGE3yC0V",
       "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
       "source_type": "rss"
     },
@@ -279,42 +340,6 @@
       "summary": "(0:00) Amazon CEO Andy Jassy joins Friedberg! (1:25) Building AWS and Who Wins Enterprise AI (8:54) How AI Is Rewriting Software Engineering (13:17) Amazon's AI Stack and the $220B Infrastructure Bet (22:28) Power Limits, Data Center Backlash, and the China Race (33:15) AI's Near-Term Risk: Cybersecurity and Quantum (40:53) Open vs. Closed Models: Who Controls AI? (47:16) NYC vs Amazon (57:44) How Amazon Picks Big Bets and Knows When to Quit Thanks to our partners for making this possible: As wealth grows, complexity compounds. Between investments, tax strategy and estate planning, coordinating it all can feel like a full-time job. Creative Planning can help with the heavy lifting. Learn more at CreativePlanning.com/AllIn Zcash is encrypted Bitcoin. In an age of AI-powered surveillance, financial privacy is freedom. Protect your wealth from prying eyes. Download Vizor Wallet and start using Zcash today. Learn more at https://vizor.cash Follow Andy: https://x.com/ajassy Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/friedberg Follow on X: https://x.com/theallinpod Follow on Instagram: https://www.instagram.com/theallinpod Follow on TikTok: https://www.tiktok.com/@allin Follow on LinkedIn: https://www.linkedin.com/company/allinpod Intro Music Credit: https://rb.gy/tppkzl https://x.com/yung_spielburg Intro Video Credit: https://x.com/TheZachEffect #allin #tech #news",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/AUDIO_100_Andy_Jassy_INT.mp3?dest-id=1928300",
       "feed_url": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
-      "source_type": "rss"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "I want your feedback",
-      "published_at": "2026-12-15T20:02:30+00:00",
-      "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
-      "summary": "Take the 2026 readers’ survey—fabulous prizes await!",
-      "audio_url": "",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
-      "published_at": "2026-12-15T13:31:52+00:00",
-      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
-      "summary": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
-      "audio_url": "https://api.substack.com/feed/podcast/228761237/ae286bf70b2f013d99628537ec07d99f.mp3",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Invest Like the Best",
-      "domain": "invest",
-      "language": "en",
-      "title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
-      "published_at": "2026-12-15T13:00:00+00:00",
-      "url": "https://colossus.com/episode/the-price-of-certainty/",
-      "summary": "My guest today is Todd Combs, who spent 15 years investing alongside Warren Buffett at Berkshire Hathaway and now runs JPMorgan’s Strategic Investment Group. In 2018, I joined Todd for one of Warren’s famous six-hour dinners. Someone asked Warren how long he'd spent going through the loan book of a company he was buying. I’ll never forget his answer: “Price is my diligence.” We discuss what he meant by that and how an exercise Warren and Todd used to do before lunch helped them find Apple. The question of what to pay comes up again with Anthropic, Todd’s first investment at JPMorgan. He explains why he thought it was a better investment at $350 billion than it had been at $60 billion. We also talk about what pulled him away from Berkshire and how he’s backing founders working to rebuild American industry. One of my favorite stories comes near the end, when Todd recalls a lunch where Elon Musk laid out all the reasons Charlie Munger was supposedly wrong about his investment in BYD, and what Charlie did next. We recorded this episode just after Warren's passing, and I'm grateful Todd shared so many memories of their 15 years together. I hope you enjoy them as much as I did. For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠here⁠⁠⁠⁠⁠. ----- Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠⁠colossus.com/subscribe⁠⁠⁠⁠⁠⁠. ----- ⁠⁠⁠⁠⁠⁠Ramp’s⁠⁠⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠⁠⁠ramp.com/invest⁠⁠⁠⁠⁠⁠⁠ to sign up for free and get a $250 welcome bonus. ----- Trusted by thousands of businesses, ⁠⁠⁠⁠⁠⁠Vanta⁠⁠⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠⁠⁠⁠vanta.com/invest⁠⁠⁠⁠⁠⁠. ----- ⁠⁠⁠⁠⁠WorkOS⁠⁠⁠⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel. ----- ⁠⁠⁠⁠⁠Rogo⁠⁠⁠⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠⁠⁠⁠rogo.ai/invest⁠⁠⁠⁠⁠. ----- ⁠⁠⁠⁠⁠⁠Ridgeline⁠⁠⁠⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠⁠⁠⁠⁠⁠. ----- Timestamps: (00:02:13) Remembering Warren Buffett (00:06:03) How Berkshire Judged Business Durability (00:11:24) Berkshire’s Approach to Tech Investing (00:16:08) How Buffett Cut Through Noise (00:23:40) What Todd Learned From Charlie Munger (00:28:30) Dealmaking at Berkshire’s Scale (00:35:26) \"Price Is My Diligence\" (00:39:06) Leaving Berkshire (00:43:13) The Case for Rebuilding American Industry (00:50:00) WuXi and the Advantage of Integration (00:53:35) JPMorgan’s Strategic Investment Mandate (00:58:10) Why Big Companies Leave Openings (01:02:18) Investing in Anthropic (01:06:12) When to Pass on a Deal (01:10:40) The Odds of Everything Going Right (01:13:19) How Startups Are Changing Defense (01:18:59) Bottlenecks in AI and Biopharma (01:23:41) How Todd Evaluates Founders (01:28:52) Finding Generational Companies Early (01:33:37) What Buffett and Munger Valued (01:38:46) Where Investors Can Still Find an Edge (01:43:18) Munger’s Lunch With Musk (01:49:28) The Case for Owning Fewer Stocks (01:53:25) America’s Strengths and AI’s Limits (01:57:37) The Kindest Thing",
-      "audio_url": "https://traffic.megaphone.fm/CLS2951061670.mp3",
-      "feed_url": "https://feeds.megaphone.fm/CLS2859450455",
       "source_type": "rss"
     }
   ],
