@@ -1,9 +1,95 @@
 {
-  "generated_at": "2026-12-24T02:10:47.278069+00:00",
+  "generated_at": "2026-12-25T02:05:23.268920+00:00",
   "lookback_hours": 168,
   "source_count": 13,
-  "item_count": 29,
+  "item_count": 31,
   "podcasts": [
+    {
+      "source": "SemiAnalysis",
+      "domain": "ai",
+      "language": "en",
+      "title": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
+      "published_at": "2026-12-24T20:31:47+00:00",
+      "url": "https://www.youtube.com/watch?v=ak0hRffAS_0",
+      "summary": "SemiAnalysis forecast 50 gigawatts of new datacenter capacity in 2027 (worldwide, outside China), and people pushed back. Now the answer is \"yeah, that's a given.\" Jordan Nanos (@JordanNanos) sits down with Jeremie Eliahou Ontiveros (@JeremieEO) and Reyk Knuhtsen (@robotknower) to explain why Jeremie expects SpaceX to build more than Amazon next year, why Reyk thinks CoreWeave gets vindicated, what kind of neocloud struggles, and how 20 agents turned a week of research into an afternoon. Then come the bets, and the losers owe a public apology. Referenced: Datacenters 2027: The Year of Acceleration: https://newsletter.semianalysis.com/p/datacenters-2027-the-year-of-acceleration SpaceX 10GW in 2027: https://newsletter.semianalysis.com/p/spacex-10gw-in-2027-why-its-real The Chinese AI Infrastructure Boom: https://newsletter.semianalysis.com/p/the-chinese-ai-infrastructure-boom Claude Code is the Inflection Point: https://newsletter.semianalysis.com/p/claude-code-is-the-inflection-point Chapters: (00:00) Opening (00:53) The 50 Gigawatt Consensus (02:28) Demand Dips, SpaceX Builds (03:37) A Year Ago (05:00) Neoclouds in 2026 (06:53) The Leasing Signal (08:50) How the Work Changed (10:18) Working From Slack (12:45) What Shipped (15:51) One Database (16:17) 2027 Hot Takes (18:24) The $46B Request (19:06) The Cyber Bet (20:43) Neoclouds Struggle (23:15) GPU Rental Prices (25:21) The H100 Bet Predictions and opinions are the speakers' own. Not financial advice.",
+      "audio_url": "",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
+      "source_type": "youtube",
+      "video_id": "ak0hRffAS_0"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "published_at": "2026-12-24T19:22:22+00:00",
+      "url": "https://latent.space/p/greptile/",
+      "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89/01a2a96e-0e36-70dd-b626-8d8d70923380.mp3",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "url": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66",
+      "summary": "What did it take to turn a university browser project into the basis for a startup? Marc Andreessen joins investor Mike Maples Jr. on Starting Greatness to tell the story in his own words, from working on Mosaic at the University of Illinois to co-founding Netscape. Marc takes Mike through the early days of the web browser, what it was like to build for a market that barely existed, and the journey toward product-market fit. This conversation originally appeared on Starting Greatness and was cross-posted to the a16z feed. Resources: Follow Marc Andreessen on X: https://x.com/pmarca Marc Andreessen on Substack: https://pmarca.substack.com/ Follow Mike Maples Jr. on X: https://x.com/m2jr Original a16z episode: https://a16z.com/podcast/the-journey-from-0-to-1-from-mosaic-to-netscape/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/37b3fbe5-2aae-4e09-b27a-de43cb179cbd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=37b3fbe5-2aae-4e09-b27a-de43cb179cbd&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "published_at": "2026-12-24T08:09:05+00:00",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "audio_url": "",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "The Acquirers Podcast",
+      "domain": "invest",
+      "language": "en",
+      "title": "Who Will Replace Warren Buffett? | The Value After Hours Christmas Special",
+      "published_at": "2026-12-24T08:00:00+00:00",
+      "url": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Who-Will-Replace-Warren-Buffett---The-Value-After-Hours-Christmas-Special-e3uta0j",
+      "summary": "Bill Brewster is back. The original *Value: After Hours* crew reunites for our annual Christmas special, putting our reputations on the line with a series of increasingly ridiculous predictions for 2027.Will eggs outperform the S&P 500? Will more companies join the trillion-dollar club than get cut in half? Will Berkshire Hathaway spend more on buybacks than it earns in investment income? And how many times will Tesla lose the combined market capitalization of Ford and General Motors in a single week?Then comes the **2027 fantasy stock draft**.We take the Magnificent Seven, add Broadcom and Taiwan Semiconductor, and each select three stocks. Whoever picks the single worst-performing stock of 2027 wins.We also discuss who might inherit Warren Buffett's role as the voice of American investing, whether AI is making businesses harder to value, and what happens to competitive advantages when everyone has access to extraordinary intelligence.**Featuring Tobias Carlisle, Jake Taylor and Bill Brewster.**Merry Christmas and happy holidays from Value: After Hours.* For educational purposes only *Value: After Hours is a podcast about value investing, Fintwit, and all things finance and investment by investors Tobias Carlisle, and Jake Taylor. See our latest episodes We are live every Tuesday at 1.30pm E / 10.30am P. What the singularity means for your money. In 47 seconds a day: ⁠⁠⁠⁠⁠thelastinvestment.com⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠Investing in AI and the Singularity Whitepaper⁠⁠⁠⁠⁠ My new book ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Crash Test Dummy: How to Survive the Coming Market Crash (and Thrive in the Next Boom)⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ is now available via ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://link.amazon/B04hl5L95⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠VALUE OPTIONS LETTER⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ (Affiliate link: we earn a commission if you subscribe.) ────────────────────── See our latest episodes at ⁠⁠⁠⁠⁠⁠acquirersmultiple.com/podcast⁠⁠⁠⁠⁠⁠ About Jake Jake's Twitter: https://twitter.com/farnamjake1 Jake's book: The Rebel Allocator https://amzn.to/2sgip3l ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠VALUE OPTIONS LETTER⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Three to five curated ideas every week — cash-secured puts, covered calls, and spreads on businesses we'd want to own at strikes we'd be willing to pay. Every trade includes the business thesis in plain English, the fair-value estimate and its key assumptions, the specific option trade with target premium, and the pre-identified exit criteria. Every idea reviewed and approved by an analyst before it hits your inbox. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠valueoptionsletter.com/subscribe⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── ABOUT THE PODCAST Hi, I'm Tobias Carlisle. I launched The Acquirers Podcast to discuss the process of finding undervalued stocks, deep value investing, hedge funds, activism, buyouts, and special situations. We uncover the tactics and strategies for finding good investments, managing risk, dealing with bad luck, and maximizing success. ⁠⁠⁠⁠⁠⁠⁠⁠SEE LATEST EPISODES⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠SEE OUR FREE DEEP VALUE STOCK SCREENER ⁠⁠⁠⁠⁠⁠⁠⁠ FOLLOW TOBIAS ⁠⁠⁠⁠⁠⁠⁠⁠Acquirers Multiple⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠Acquirers Funds⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠Twitter⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠LinkedIn⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠Facebook⁠⁠⁠⁠⁠⁠⁠⁠ ABOUT TOBIAS CARLISLE Principal, Acquirers Funds. Author of books on investing, most recently ⁠⁠⁠⁠⁠⁠⁠⁠Crash Test Dummy⁠⁠⁠⁠⁠⁠⁠⁠ . Co-host of Value: After Hours. Former activist hedge fund analyst, general counsel of an ASX-listed company, and M&A lawyer. Based in Los Angeles.",
+      "audio_url": "https://traffic.megaphone.fm/APO2685406953.mp3",
+      "feed_url": "https://anchor.fm/s/9603714/podcast/rss",
+      "source_type": "rss"
+    },
+    {
+      "source": "All-In Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+      "published_at": "2026-12-24T04:08:00+00:00",
+      "url": "https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source",
+      "summary": "(0:00) Hugging Face CEO, Clément Delangue joins Jason! (1:16) Open Source vs. Frontier Models (8:20) Inside the OpenAI Hugging Face Hack & Guardrails That Backfire (21:15) NVIDIA's Hugging Face Deal & Open Source Driving Down Frontier AI Prices (28:50) US vs. China in AI, Building vs. Renting AI & Protecting Your Edge (36:48) Backing Jensen, NVIDIA's Open-Source Commitment & Getting Back to Building (41:57) Physical Robotics Meets AI, Apple's Local AI Opportunity & America's Open-Source Comeback Thanks to our partner for making this possible! Airwallex is a leading global payments and financial platform for modern businesses, offering trusted solutions to manage everything from business accounts, payments, treasury, and spend management to embedded finance. Learn more at https://airwallex.com/allin Follow Clément: https://x.com/ClementDelangue Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/friedberg Follow on X: https://x.com/theallinpod Follow on Instagram: https://www.instagram.com/theallinpod Follow on TikTok: https://www.tiktok.com/@allin Follow on LinkedIn: https://www.linkedin.com/company/allinpod Intro Music Credit: https://rb.gy/tppkzl https://x.com/yung_spielburg Intro Video Credit: https://x.com/TheZachEffect #allin #tech #news",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/FAUDIO_Clement_INT.mp3?dest-id=1928300",
+      "feed_url": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
+      "source_type": "rss"
+    },
+    {
+      "source": "SemiAnalysis",
+      "domain": "ai",
+      "language": "en",
+      "title": "Why AI Datacenters Are Building Their Own Power Plants",
+      "published_at": "2026-12-24T02:28:34+00:00",
+      "url": "https://www.youtube.com/shorts/SapBQ1FdTl4",
+      "summary": "\"Some campuses stay islands. Some go nuclear. On December 11th, 2026, Texas approved Amazon drawing 1,200 megawatts from the Comanche Peak nuclear plant. That's nearly a million homes, behind a reactor's meter.\" \"Add a gas pipeline, a battery yard, and a command against blowing up power plants. Congratulations. You just built your own utility.\" \"Then the utility calls. Your connection is ready. Your power plant becomes the backup.\" \"So you plug it into the grid. Technically, you have power.\"",
+      "audio_url": "",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
+      "source_type": "youtube",
+      "video_id": "SapBQ1FdTl4"
+    },
     {
       "source": "Latent Space",
       "domain": "ai",
@@ -174,30 +260,6 @@
       "source_type": "rss"
     },
     {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "published_at": "2026-12-21T19:58:55+00:00",
-      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "published_at": "2026-12-21T16:00:00+00:00",
-      "url": "https://latent.space/p/yc-ai/",
-      "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a298e4-0569-7131-9ab3-9186861ac98a/01a298e4-079b-7a7e-9bf2-fa03f9dd4276.mp3",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
       "source": "a16z",
       "domain": "ai",
       "language": "en",
@@ -295,18 +357,6 @@
       "source_type": "rss"
     },
     {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "Martin Casado: Go Find the Frontier | Dialectic",
-      "published_at": "2026-12-19T11:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g",
-      "summary": "a16z General Partner Martin Casado joins Jackson Dahl on Dialectic to discuss why AI is changing the relationship between capital and innovation, what venture investors actually contribute, and why he thinks we’re still dramatically underestimating how much remains to be built. Martin explains why AI makes it possible to deploy enormous amounts of capital against technical problems, why he believes the frontier labs won’t capture all the value, and why the biggest constraint may now be our own ambition. They also discuss what Martin looks for in disruptive technology, why he rarely does traditional technical diligence, the role of government in AI risk, and his advice for building a lasting career: forget hustle culture and learn to endure. Resources: Follow Martin Casado on X: https://x.com/martin_casado Follow Jackson Dahl: https://x.com/jacksondahl Watch the video: https://youtu.be/f_QrAbqCEKQ?si=HY6nk8hQ_BbJu8jy Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/be7ddfa2-00ee-40e4-8579-404e52a60dcf/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=be7ddfa2-00ee-40e4-8579-404e52a60dcf&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
       "source": "The Acquirers Podcast",
       "domain": "invest",
       "language": "en",
@@ -328,30 +378,6 @@
       "summary": "(0:00) Bestie intros! (0:20) Lutnick's Senate hearing, the \"guilty until innocent\" problem (23:22) China relationship, Nvidia rallies, RSI/AI escape velocity, hardware/software reaction (40:35) Mamdani scores big win over Amazon in NYC over DSP drivers (49:55) Reacting to Warren Buffett's leaked $160B will Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/friedberg Follow on X: https://x.com/theallinpod Follow on Instagram: https://www.instagram.com/theallinpod Follow on TikTok: https://www.tiktok.com/@allin Follow on LinkedIn: https://www.linkedin.com/company/allinpod Intro Music Credit: https://rb.gy/tppkzl https://x.com/yung_spielburg Intro Video Credit: https://x.com/TheZachEffect Referenced in the show: https://x.com/CBSNews/status/2129988082686476612 https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html https://www.wsj.com/politics/national-security/china-biden-chip-manufacturing-gina-raimondo-b98c2606 https://x.com/RyanFedasiuk/status/2128985469748699587 https://x.com/firesidealpha/status/2130780120625611072 https://x.com/socialcapital/status/2133292083100401995 https://x.com/NYCMayor/status/2133679907976749071 https://x.com/amazonnews/status/2132962681065759057 https://www.businessinsider.com/amazons-joy-covey-killed-company-delivery-van-report-2019-12 https://www.propublica.org/article/senators-frustrated-by-amazons-evasive-response-to-questions-on-driver-safety https://x.com/DOGEQEEN/status/2133298624247558161",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E301_Ch.mp3?dest-id=1928300",
       "feed_url": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
-      "source_type": "rss"
-    },
-    {
-      "source": "No Priors",
-      "domain": "ai",
-      "language": "en",
-      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
-      "published_at": "2026-12-17T11:00:00+00:00",
-      "url": "https://traffic.megaphone.fm/PDP3056685044.mp3",
-      "summary": "AI didn’t just get faster this year—we may have seen decades, if not a century, of progress in a single month. So what happens when that speed hits biology, robotics, hardware, and cybersecurity all at once? In this end-of-year episode, Elad Gil and Sarah Guo look back at advancements in AI in 2026 and look forward to 2027 and beyond. They cover AI-native drug discovery and why regulation, not science, may be pharma's real bottleneck. They also discuss biohacking and DIY treatment, Claude teaching itself to use a robotic arm in 30 minutes, and AI-driven hardware design. They also touch on the shift from single agents to agent teams, the coming \"vulnpocalypse\" in cybersecurity, and a precise definition of recursive self-improvement (RSI). Plus, Elad predicts that 99% of people will barely notice AI next year, while the 1% using it deeply will move exponentially. Sign up for new podcasts every week. Email feedback to show@no-priors.com Follow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil Chapters: 00:00 – Trailer 00:32 – Sci-fi recommendations 03:07 – A century of progress in one month 04:10 – Is math a bottleneck for progress? 05:33 – AI in biology and drug discovery 09:01 – Why drug development has stagnated 11:38 – Robotics and AI 13:46 – AI designing its own hardware 15:18 – Inventing around chip and supply-chain bottlenecks 17:57 – Agent swarms, or agent teams? 18:55 – Cybersecurity and the ‘vulnpocalypse’ 22:40 – Acting like you believe in RSI 24:18 – 99% unaffected, 1% massively accelerated 27:14 – Most major AI labs are now public 28:07 – Conclusion",
-      "audio_url": "https://traffic.megaphone.fm/PDP3056685044.mp3",
-      "feed_url": "https://feeds.megaphone.fm/nopriors",
-      "source_type": "rss"
-    },
-    {
-      "source": "The Acquirers Podcast",
-      "domain": "invest",
-      "language": "en",
-      "title": "Why a Veteran Value Investor Is Buying AI Stocks | John Buckingham",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "url": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Why-a-Veteran-Value-Investor-Is-Buying-AI-Stocks--John-Buckingham-e3uct15",
-      "summary": "Is Micron a screaming bargain, or are investors capitalizing peak earnings?John Buckingham, founder of Value87 Investment Partners and a professional investor since 1987, joins Tobias Carlisle and Jake Taylor on Value: After Hours to discuss finding value in the AI boom, investing in deeply cyclical businesses and knowing when to sell your biggest winners.Jake examines an extraordinary statistic from Micron’s financial history. By his calculations, approximately 98% of seven years of free cash flow arrived in a single year. Which year represents the real earning power of the business? Value: After Hours is a podcast about value investing, Fintwit, and all things finance and investment by investors Tobias Carlisle, and Jake Taylor. We are live every Tuesday at 1.30pm E / 10.30am P. What the singularity means for your money. In 47 seconds a day: ⁠⁠⁠⁠thelastinvestment.com⁠⁠⁠⁠ ⁠⁠⁠⁠Investing in AI and the Singularity Whitepaper⁠⁠⁠⁠ My new book ⁠⁠⁠⁠⁠⁠⁠⁠⁠Crash Test Dummy: How to Survive the Coming Market Crash (and Thrive in the Next Boom)⁠⁠⁠⁠⁠⁠⁠⁠⁠ is now available via ⁠⁠⁠⁠⁠⁠⁠⁠⁠https://link.amazon/B04hl5L95⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠VALUE OPTIONS LETTER⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Three to five curated ideas every week — cash-secured puts, covered calls, and spreads on businesses we'd want to own at strikes we'd be willing to pay. Every trade includes the business thesis in plain English, the fair-value estimate and its key assumptions, the specific option trade with target premium, and the pre-identified exit criteria. Every idea reviewed and approved by an analyst before it hits your inbox. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ valueoptionsletter.com/subscribe⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── See our latest episodes at ⁠⁠⁠⁠⁠acquirersmultiple.com/podcast⁠⁠⁠⁠⁠ About Jake Jake's Twitter: https://twitter.com/farnamjake1 Jake's book: The Rebel Allocator https://amzn.to/2sgip3l ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠VALUE OPTIONS LETTER⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Three to five curated ideas every week — cash-secured puts, covered calls, and spreads on businesses we'd want to own at strikes we'd be willing to pay. Every trade includes the business thesis in plain English, the fair-value estimate and its key assumptions, the specific option trade with target premium, and the pre-identified exit criteria. Every idea reviewed and approved by an analyst before it hits your inbox. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠valueoptionsletter.com/subscribe⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── ABOUT THE PODCAST Hi, I'm Tobias Carlisle. I launched The Acquirers Podcast to discuss the process of finding undervalued stocks, deep value investing, hedge funds, activism, buyouts, and special situations. We uncover the tactics and strategies for finding good investments, managing risk, dealing with bad luck, and maximizing success. ⁠⁠⁠⁠⁠⁠⁠SEE LATEST EPISODES⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠SEE OUR FREE DEEP VALUE STOCK SCREENER ⁠⁠⁠⁠⁠⁠⁠ FOLLOW TOBIAS ⁠⁠⁠⁠⁠⁠⁠Acquirers Multiple⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠Acquirers Funds⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠Twitter⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠LinkedIn⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠Facebook⁠⁠⁠⁠⁠⁠⁠ ABOUT TOBIAS CARLISLE Principal, Acquirers Funds. Author of books on investing, most recently ⁠⁠⁠⁠⁠⁠⁠Crash Test Dummy⁠⁠⁠⁠⁠⁠⁠ . Co-host of Value: After Hours. Former activist hedge fund analyst, general counsel of an ASX-listed company, and M&A lawyer. Based in Los Angeles.",
-      "audio_url": "https://traffic.megaphone.fm/APO5143253891.mp3",
-      "feed_url": "https://anchor.fm/s/9603714/podcast/rss",
       "source_type": "rss"
     }
   ],
