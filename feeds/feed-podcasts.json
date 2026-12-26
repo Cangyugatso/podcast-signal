@@ -1,9 +1,21 @@
 {
-  "generated_at": "2026-12-25T02:05:23.268920+00:00",
+  "generated_at": "2026-12-26T01:59:20.821551+00:00",
   "lookback_hours": 168,
   "source_count": 13,
-  "item_count": 31,
+  "item_count": 30,
   "podcasts": [
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "REPLAY: Inside Apple Software Design [2019]",
+      "published_at": "2026-12-25T11:00:00+00:00",
+      "url": "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM",
+      "summary": "How do you make typing on glass feel natural? Former Apple software engineer Ken Kocienda joins Frank Chen to explain how the iPhone team tackled the touchscreen keyboard and how Apple developed software under Steve Jobs. Ken takes us from the early days of building Safari to the first iPhone, describing how teams were organized, what it was like to demo for Jobs, and how Apple’s secrecy shaped the way engineers collaborated. The conversation gets into the design decisions and working habits behind products people now use every day. Resources: Follow Ken Kocienda on X: https://x.com/kocienda Ken Kocienda on LinkedIn: https://www.linkedin.com/in/kenkocienda Original a16z episode and transcript: https://a16z.com/podcast/inside-apple-software-design/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7fa99e20-6cad-43b4-8c24-41484536a362/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7fa99e20-6cad-43b4-8c24-41484536a362&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
     {
       "source": "SemiAnalysis",
       "domain": "ai",
@@ -333,18 +345,6 @@
       "source_type": "rss"
     },
     {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji",
-      "published_at": "2026-12-20T19:23:43+00:00",
-      "url": "https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m",
-      "summary": "The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier Head of Research Tim Roughgarden and Research Partner Scott Duke Kominers to examine what the data says about how companies adopt AI, why some organizations capture more value than others, and where the marginal returns on AI spend are highest. They discuss organizational change, token budgets, generalized versus specialized models, human-AI complements, and a fundamental economic question: should we think of AI as capital, labor, or an entirely new input to production? Resources: Follow Ronnie Chatterji on X: https://x.com/RonnieChatterji Follow Tim Roughgarden on X: https://x.com/Tim_Roughgarden Follow Scott Duke Kominers on X: https://x.com/skominers Research: How Companies Are Organizing Work Around Agents – https://hbr.org/2026/12/research-how-... OpenAI’s Enterprise Signals report — https://openai.com/signals/enterprise... Business demand for frontier intelligence — https://openai.com/index/the-demand-f... AI’s effect on freelance work – https://openai.com/index/ai-effect-on... How AI is expanding what people do at work — https://openai.com/index/how-ai-is-ex... AI is becoming a first hire for small businesses — https://openai.com/index/ai-first-hir... Science at the frontier – https://openai.com/index/science-at-t... Research acceleration and “the jagged frontier” – https://openai.com/index/research-acc... Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7c28b01a-7997-40a4-ac31-f96d3c27507e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7c28b01a-7997-40a4-ac31-f96d3c27507e&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
       "source": "Lenny's Podcast",
       "domain": "ai",
       "language": "en",
@@ -366,18 +366,6 @@
       "summary": "Is the AI boom masking a recession in the rest of the economy?Tobias Carlisle and Tim Travis discuss a market increasingly divided between extraordinary investment in artificial intelligence and deteriorating conditions in housing, consumer spending and banking.With Nvidia falling out of favor, Oracle betting the company on data centers and valuations coming down across Big Tech, are some of the biggest beneficiaries of the AI boom becoming value stocks?We also examine Todd Combs’ account of how Warren Buffett screened for investments, why Charlie Munger liked selling puts during the BP oil spill, and where investors might find opportunities as volatility returns.Subscribe to the Value Options Letter: https://valueoptionsletter.com/subscribe #ValueInvesting #StockMarket #WarrenBuffett #Nvidia #OptionsTrading 00:00 Introducing Value & Vol00:29 The Market Correction and Rising Volatility00:57 Housing Recession — Echoes of 1991 and 200803:23 What Restoration Hardware Reveals About the Economy05:19 Is the AI Boom Masking a Recession?06:12 The American Consumer Is Running Out of Money09:38 Is Nvidia Finally Cheap?12:26 Oracle’s Massive Bet on AI Data Centers13:48 The Economics of Building Data Centers18:01 Can Big Tech Earn a Return on AI Spending?21:45 AI Agents Are Changing Everything26:01 Will AI Models Become Commodities?28:29 Charlie Munger and Selling Puts During a Crisis29:53 Warren Buffett’s Three Investing Rules31:27 Banks Are Down 20% — Time to Buy?35:11 Why the Stock Market Is Deteriorating36:19 Falling Valuations and the Dot-Com Bubble37:31 The Bull Case for AI Infrastructure40:30 The Biggest Threat to AI Companies43:23 Value Options Letter and What's Next ────────────────────── My new book ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Crash Test Dummy: How to Survive the Coming Market Crash (and Thrive in the Next Boom)⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ is now available via ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://link.amazon/B04hl5L95⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── See our latest episodes at https://acquirersmultiple.com/podcast ABOUT THE PODCAST Hi, I'm Tobias Carlisle. I launched The Acquirers Podcast to discuss the process of finding undervalued stocks, deep value investing, hedge funds, activism, buyouts, and special situations. We uncover the tactics and strategies for finding good investments, managing risk, dealing with bad luck, and maximizing success. ⁠⁠⁠⁠⁠⁠⁠⁠⁠SEE LATEST EPISODES⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠SEE OUR FREE DEEP VALUE STOCK SCREENER ⁠⁠⁠⁠⁠⁠⁠⁠⁠ FOLLOW TOBIAS ⁠⁠⁠⁠⁠⁠⁠⁠⁠Acquirers Multiple⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠Acquirers Funds⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠Twitter⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠LinkedIn⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠Facebook⁠⁠⁠⁠⁠⁠⁠⁠⁠ ABOUT TOBIAS CARLISLE Principal, Acquirers Funds. Author of books on investing, most recently ⁠⁠⁠⁠⁠⁠⁠⁠⁠Crash Test Dummy⁠⁠⁠⁠⁠⁠⁠⁠⁠ . Co-host of Value: After Hours. Former activist hedge fund analyst, general counsel of an ASX-listed company, and M&A lawyer. Based in Los Angeles.",
       "audio_url": "https://traffic.megaphone.fm/APO2250010465.mp3",
       "feed_url": "https://anchor.fm/s/9603714/podcast/rss",
-      "source_type": "rss"
-    },
-    {
-      "source": "All-In Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
-      "published_at": "2026-12-19T00:45:00+00:00",
-      "url": "https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will",
-      "summary": "(0:00) Bestie intros! (0:20) Lutnick's Senate hearing, the \"guilty until innocent\" problem (23:22) China relationship, Nvidia rallies, RSI/AI escape velocity, hardware/software reaction (40:35) Mamdani scores big win over Amazon in NYC over DSP drivers (49:55) Reacting to Warren Buffett's leaked $160B will Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/friedberg Follow on X: https://x.com/theallinpod Follow on Instagram: https://www.instagram.com/theallinpod Follow on TikTok: https://www.tiktok.com/@allin Follow on LinkedIn: https://www.linkedin.com/company/allinpod Intro Music Credit: https://rb.gy/tppkzl https://x.com/yung_spielburg Intro Video Credit: https://x.com/TheZachEffect Referenced in the show: https://x.com/CBSNews/status/2129988082686476612 https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html https://www.wsj.com/politics/national-security/china-biden-chip-manufacturing-gina-raimondo-b98c2606 https://x.com/RyanFedasiuk/status/2128985469748699587 https://x.com/firesidealpha/status/2130780120625611072 https://x.com/socialcapital/status/2133292083100401995 https://x.com/NYCMayor/status/2133679907976749071 https://x.com/amazonnews/status/2132962681065759057 https://www.businessinsider.com/amazons-joy-covey-killed-company-delivery-van-report-2019-12 https://www.propublica.org/article/senators-frustrated-by-amazons-evasive-response-to-questions-on-driver-safety https://x.com/DOGEQEEN/status/2133298624247558161",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E301_Ch.mp3?dest-id=1928300",
-      "feed_url": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
       "source_type": "rss"
     }
   ],
