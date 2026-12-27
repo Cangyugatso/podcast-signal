@@ -1,9 +1,34 @@
 {
-  "generated_at": "2026-12-26T01:59:20.821551+00:00",
+  "generated_at": "2026-12-27T01:08:43.608535+00:00",
   "lookback_hours": 168,
   "source_count": 13,
-  "item_count": 30,
+  "item_count": 29,
   "podcasts": [
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "published_at": "2026-12-26T23:44:20+00:00",
+      "url": "https://latent.space/p/goodfire-2/",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2998b-bd11-710e-ab3f-383c11dfe75a/01a2b4b2-426a-711f-aabc-b571a667791d.mp3",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "SemiAnalysis",
+      "domain": "ai",
+      "language": "en",
+      "title": "2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)",
+      "published_at": "2026-12-26T12:00:01+00:00",
+      "url": "https://www.youtube.com/watch?v=rfLgMnNM0JY",
+      "summary": "For the first half of 2026, everyone asked SemiAnalysis the same thing: what's the next bottleneck? Then June came around, and the question became who is going to pay for all of it. Jordan Nanos (@JordanNanos) sits down with Clara Ee, Nick Doyle and Abhilash Jain (@AbhilashJain17) to explain which June note drew a ton of backlash, why the CUDA moat ended for inference, how investors changed their minds on optics every two months, and which model each of them actually opens every day. Then come the 2027 predictions: at least four neocloud acquisitions, CPU units growing on the same order as Nvidia GPUs, and OpenAI winning back the median Twitter user. Referenced: Claude Code is the Inflection Point: https://newsletter.semianalysis.com/p/claude-code-is-the-inflection-point Chapters: (00:00) Opening (00:42) The Claude Code Year (07:06) Notes That Moved Markets (11:42) The Jensen News Cycle (14:00) The CUDA Moat (15:24) The New Bottleneck (16:55) The Optics Trade (21:11) Inside SemiAnalysis (25:01) 2027 Hot Takes (25:52) Neocloud Acquisitions (28:30) CPUs vs GPUs (32:15) Compute Efficiency (35:52) OpenAI's Comeback (38:24) Which Model? Predictions and opinions are the speakers' own. Not financial advice.",
+      "audio_url": "",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
+      "source_type": "youtube",
+      "video_id": "rfLgMnNM0JY"
+    },
     {
       "source": "a16z",
       "domain": "ai",
@@ -236,18 +261,6 @@
       "source_type": "rss"
     },
     {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-      "published_at": "2026-12-22T03:18:21+00:00",
-      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-      "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
       "source": "Lenny's Podcast",
       "domain": "ai",
       "language": "en",
@@ -342,30 +355,6 @@
       "summary": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/boris-cherny-katelyn-lesse-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Boris’s X: https://x.com/bcherny Katelyn’s X: https://x.com/katelyn_lesse Boris’s Website: https://borischerny.com/ Katelyn’s Website: https://katelynlesse.com Claude: https://claude.ai Claude Code: https://claude.com/product/claude-code Anthropic: https://anthropic.com SPONSORS: To support this podcast, check out our sponsors & get discounts: Crosby: AI law firm for commercial contracts. Go to https://crosby.ai/lex Shop: Turns any AI agent into your personal shopper. Go to https://shop.md/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinklmnt.com/lex NetSuite: Business management software. Go to https://netsuite.ai/lex Plaud: AI-powered note-taking devices and software. Go to https://plaud.ai/lex Higgsfield AI: AI-based video generation, filmmaking, and creative studio. Go to https://higgsfield.ai Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (03:04) – Sponsors, Comments, and Reflections (09:50) – Engineering behind Claude & Claude Code (11:19) – Claude writes 100% of Claude Code (25:00) – Strategies of working with Claude (35:46) – 10x to 100x programming productivity gains (1:01:24) – Multi-agent AI systems (1:14:03) – The Bitter Lesson (1:26:00) – Hiring engineers and advice for young people (1:31:57) – Claude vs competition (1:49:45) – AI swarms (1:59:22) – AI effect on jobs and meaning (2:09:40) – Harness engineering (2:29:39) – Nature of intelligence PODCAST LINKS: – Podcast Website: https://lexfridman.com/podcast – Apple Podcasts: https://apple.co/2lwqZIr – Spotify: https://open.spotify.com/episode/0t3NFoql3jFVlFW5iTWfIN – RSS: https://lexfridman.com/feed/podcast/ – Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4 – Clips Channel: https://www.youtube.com/lexclips",
       "audio_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
       "feed_url": "https://lexfridman.com/feed/podcast/",
-      "source_type": "rss"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
-      "published_at": "2026-12-19T16:10:03+00:00",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
-      "summary": "Community Wisdom 310",
-      "audio_url": "",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "The Acquirers Podcast",
-      "domain": "invest",
-      "language": "en",
-      "title": "Todd Combs Reveals Warren Buffett’s 3 Rules for Buying Stocks",
-      "published_at": "2026-12-19T08:00:00+00:00",
-      "url": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Todd-Combs-Reveals-Warren-Buffetts-3-Rules-for-Buying-Stocks-e3uhngd",
-      "summary": "Is the AI boom masking a recession in the rest of the economy?Tobias Carlisle and Tim Travis discuss a market increasingly divided between extraordinary investment in artificial intelligence and deteriorating conditions in housing, consumer spending and banking.With Nvidia falling out of favor, Oracle betting the company on data centers and valuations coming down across Big Tech, are some of the biggest beneficiaries of the AI boom becoming value stocks?We also examine Todd Combs’ account of how Warren Buffett screened for investments, why Charlie Munger liked selling puts during the BP oil spill, and where investors might find opportunities as volatility returns.Subscribe to the Value Options Letter: https://valueoptionsletter.com/subscribe #ValueInvesting #StockMarket #WarrenBuffett #Nvidia #OptionsTrading 00:00 Introducing Value & Vol00:29 The Market Correction and Rising Volatility00:57 Housing Recession — Echoes of 1991 and 200803:23 What Restoration Hardware Reveals About the Economy05:19 Is the AI Boom Masking a Recession?06:12 The American Consumer Is Running Out of Money09:38 Is Nvidia Finally Cheap?12:26 Oracle’s Massive Bet on AI Data Centers13:48 The Economics of Building Data Centers18:01 Can Big Tech Earn a Return on AI Spending?21:45 AI Agents Are Changing Everything26:01 Will AI Models Become Commodities?28:29 Charlie Munger and Selling Puts During a Crisis29:53 Warren Buffett’s Three Investing Rules31:27 Banks Are Down 20% — Time to Buy?35:11 Why the Stock Market Is Deteriorating36:19 Falling Valuations and the Dot-Com Bubble37:31 The Bull Case for AI Infrastructure40:30 The Biggest Threat to AI Companies43:23 Value Options Letter and What's Next ────────────────────── My new book ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Crash Test Dummy: How to Survive the Coming Market Crash (and Thrive in the Next Boom)⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ is now available via ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://link.amazon/B04hl5L95⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ────────────────────── See our latest episodes at https://acquirersmultiple.com/podcast ABOUT THE PODCAST Hi, I'm Tobias Carlisle. I launched The Acquirers Podcast to discuss the process of finding undervalued stocks, deep value investing, hedge funds, activism, buyouts, and special situations. We uncover the tactics and strategies for finding good investments, managing risk, dealing with bad luck, and maximizing success. ⁠⁠⁠⁠⁠⁠⁠⁠⁠SEE LATEST EPISODES⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠SEE OUR FREE DEEP VALUE STOCK SCREENER ⁠⁠⁠⁠⁠⁠⁠⁠⁠ FOLLOW TOBIAS ⁠⁠⁠⁠⁠⁠⁠⁠⁠Acquirers Multiple⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠Acquirers Funds⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠Twitter⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠LinkedIn⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠Facebook⁠⁠⁠⁠⁠⁠⁠⁠⁠ ABOUT TOBIAS CARLISLE Principal, Acquirers Funds. Author of books on investing, most recently ⁠⁠⁠⁠⁠⁠⁠⁠⁠Crash Test Dummy⁠⁠⁠⁠⁠⁠⁠⁠⁠ . Co-host of Value: After Hours. Former activist hedge fund analyst, general counsel of an ASX-listed company, and M&A lawyer. Based in Los Angeles.",
-      "audio_url": "https://traffic.megaphone.fm/APO2250010465.mp3",
-      "feed_url": "https://anchor.fm/s/9603714/podcast/rss",
       "source_type": "rss"
     }
   ],
