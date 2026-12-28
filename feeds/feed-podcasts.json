@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T01:08:43.608535+00:00",
+  "generated_at": "2026-12-28T01:54:41.791596+00:00",
   "lookback_hours": 168,
   "source_count": 13,
-  "item_count": 29,
+  "item_count": 28,
   "podcasts": [
     {
       "source": "Latent Space",
@@ -12,7 +12,7 @@
       "published_at": "2026-12-26T23:44:20+00:00",
       "url": "https://latent.space/p/goodfire-2/",
       "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
-      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2998b-bd11-710e-ab3f-383c11dfe75a/01a2b4b2-426a-711f-aabc-b571a667791d.mp3",
+      "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2998b-bd11-710e-ab3f-383c11dfe75a/01a2b99b-cb87-7b4f-878d-0d63305fe441.mp3",
       "feed_url": "https://www.latent.space/feed",
       "source_type": "rss"
     },
@@ -344,18 +344,6 @@
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
       "source_type": "youtube",
       "video_id": "vHFFtRy5NPg"
-    },
-    {
-      "source": "Lex Fridman",
-      "domain": "ai",
-      "language": "en",
-      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
-      "published_at": "2026-12-20T22:41:25+00:00",
-      "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
-      "summary": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/boris-cherny-katelyn-lesse-transcript CONTACT LEX: Feedback – give feedback to Lex: https://lexfridman.com/survey AMA – submit questions, videos or call-in: https://lexfridman.com/ama Hiring – join our team: https://lexfridman.com/hiring Other – other ways to get in touch: https://lexfridman.com/contact EPISODE LINKS: Boris’s X: https://x.com/bcherny Katelyn’s X: https://x.com/katelyn_lesse Boris’s Website: https://borischerny.com/ Katelyn’s Website: https://katelynlesse.com Claude: https://claude.ai Claude Code: https://claude.com/product/claude-code Anthropic: https://anthropic.com SPONSORS: To support this podcast, check out our sponsors & get discounts: Crosby: AI law firm for commercial contracts. Go to https://crosby.ai/lex Shop: Turns any AI agent into your personal shopper. Go to https://shop.md/lex LMNT: Zero-sugar electrolyte drink mix. Go to https://drinklmnt.com/lex NetSuite: Business management software. Go to https://netsuite.ai/lex Plaud: AI-powered note-taking devices and software. Go to https://plaud.ai/lex Higgsfield AI: AI-based video generation, filmmaking, and creative studio. Go to https://higgsfield.ai Perplexity: AI-powered answer engine. Go to https://perplexity.ai/ OUTLINE: (00:00) – Introduction (03:04) – Sponsors, Comments, and Reflections (09:50) – Engineering behind Claude & Claude Code (11:19) – Claude writes 100% of Claude Code (25:00) – Strategies of working with Claude (35:46) – 10x to 100x programming productivity gains (1:01:24) – Multi-agent AI systems (1:14:03) – The Bitter Lesson (1:26:00) – Hiring engineers and advice for young people (1:31:57) – Claude vs competition (1:49:45) – AI swarms (1:59:22) – AI effect on jobs and meaning (2:09:40) – Harness engineering (2:29:39) – Nature of intelligence PODCAST LINKS: – Podcast Website: https://lexfridman.com/podcast – Apple Podcasts: https://apple.co/2lwqZIr – Spotify: https://open.spotify.com/episode/0t3NFoql3jFVlFW5iTWfIN – RSS: https://lexfridman.com/feed/podcast/ – Podcast Playlist: https://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4 – Clips Channel: https://www.youtube.com/lexclips",
-      "audio_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
-      "feed_url": "https://lexfridman.com/feed/podcast/",
-      "source_type": "rss"
     }
   ],
   "errors": []
