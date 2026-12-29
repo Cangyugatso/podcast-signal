@@ -1,9 +1,69 @@
 {
-  "generated_at": "2026-12-28T01:54:41.791596+00:00",
+  "generated_at": "2026-12-29T04:06:19.635161+00:00",
   "lookback_hours": 168,
   "source_count": 13,
-  "item_count": 28,
+  "item_count": 21,
   "podcasts": [
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+      "published_at": "2026-12-28T16:01:03+00:00",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "audio_url": "",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Latent Space",
+      "domain": "ai",
+      "language": "en",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "url": "https://latent.space/p/ai-media-2026/",
+      "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+      "audio_url": "",
+      "feed_url": "https://www.latent.space/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "Lenny's Podcast",
+      "domain": "ai",
+      "language": "en",
+      "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "published_at": "2026-12-28T13:02:52+00:00",
+      "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "summary": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+      "audio_url": "https://api.substack.com/feed/podcast/229686697/6a86080bcee60e03f85ad26fa0a2e527.mp3",
+      "feed_url": "https://www.lennysnewsletter.com/feed",
+      "source_type": "rss"
+    },
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
+      "published_at": "2026-12-28T11:00:00+00:00",
+      "url": "https://a16z.simplecast.com/episodes/replay-mellody-hobson-and-ben-horowitz-talk-investing-career-and-star-wars-2016-Oyeh0hmU",
+      "summary": "How did Mellody Hobson find her way into investing? In this conversation from the 2015 a16z Tech Summit, Hobson talks with Ben Horowitz about her path into finance, how she developed as an investor, and how she was reading the markets at the time. The conversation also turns to Star Wars, with Mellody sharing her perspective as George Lucas’s spouse. No spoilers. Resources: Follow Mellody Hobson on Instagram: https://www.instagram.com/mellodyhobson/ Mellody Hobson on LinkedIn: https://www.linkedin.com/in/mellodyhobson Follow Ben Horowitz on X: https://x.com/bhorowitz Original a16z episode: https://a16z.com/podcast/a16z-podcast-mellody-hobson-and-ben-horowitz-talk-investing-career-and-star-wars/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/9604bbcf-7c71-4ab5-8e4a-ed92628d1101/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=9604bbcf-7c71-4ab5-8e4a-ed92628d1101&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
+    {
+      "source": "Capital Allocators",
+      "domain": "invest",
+      "language": "en",
+      "title": "Top 5 of 2026: #3: Paul Enright",
+      "published_at": "2026-12-28T09:00:00+00:00",
+      "url": "https://tedseides.libsyn.com/top-5-of-2026-3-paul-enright",
+      "summary": "We're counting down the top 5 episodes of 2026. Coming in at #3 is Paul Enright. Paul spent most of his investing career at Viking, retired, went back as Chairman of Fundamental Equities for Jain Global, and recently retired again. He offers frameworks on equity investing from inside both fundamental and multi-manager pod shops and on how AI is changing equity research. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on Twitter at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership",
+      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_top_5_-_3_Paul_Enright_-_REPLAY_V1.mp3?dest-id=482814",
+      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
+      "source_type": "rss"
+    },
     {
       "source": "Latent Space",
       "domain": "ai",
@@ -17,19 +77,6 @@
       "source_type": "rss"
     },
     {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)",
-      "published_at": "2026-12-26T12:00:01+00:00",
-      "url": "https://www.youtube.com/watch?v=rfLgMnNM0JY",
-      "summary": "For the first half of 2026, everyone asked SemiAnalysis the same thing: what's the next bottleneck? Then June came around, and the question became who is going to pay for all of it. Jordan Nanos (@JordanNanos) sits down with Clara Ee, Nick Doyle and Abhilash Jain (@AbhilashJain17) to explain which June note drew a ton of backlash, why the CUDA moat ended for inference, how investors changed their minds on optics every two months, and which model each of them actually opens every day. Then come the 2027 predictions: at least four neocloud acquisitions, CPU units growing on the same order as Nvidia GPUs, and OpenAI winning back the median Twitter user. Referenced: Claude Code is the Inflection Point: https://newsletter.semianalysis.com/p/claude-code-is-the-inflection-point Chapters: (00:00) Opening (00:42) The Claude Code Year (07:06) Notes That Moved Markets (11:42) The Jensen News Cycle (14:00) The CUDA Moat (15:24) The New Bottleneck (16:55) The Optics Trade (21:11) Inside SemiAnalysis (25:01) 2027 Hot Takes (25:52) Neocloud Acquisitions (28:30) CPUs vs GPUs (32:15) Compute Efficiency (35:52) OpenAI's Comeback (38:24) Which Model? Predictions and opinions are the speakers' own. Not financial advice.",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "rfLgMnNM0JY"
-    },
-    {
       "source": "a16z",
       "domain": "ai",
       "language": "en",
@@ -40,19 +87,6 @@
       "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7fa99e20-6cad-43b4-8c24-41484536a362/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7fa99e20-6cad-43b4-8c24-41484536a362&feed=JGE3yC0V",
       "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
       "source_type": "rss"
-    },
-    {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
-      "published_at": "2026-12-24T20:31:47+00:00",
-      "url": "https://www.youtube.com/watch?v=ak0hRffAS_0",
-      "summary": "SemiAnalysis forecast 50 gigawatts of new datacenter capacity in 2027 (worldwide, outside China), and people pushed back. Now the answer is \"yeah, that's a given.\" Jordan Nanos (@JordanNanos) sits down with Jeremie Eliahou Ontiveros (@JeremieEO) and Reyk Knuhtsen (@robotknower) to explain why Jeremie expects SpaceX to build more than Amazon next year, why Reyk thinks CoreWeave gets vindicated, what kind of neocloud struggles, and how 20 agents turned a week of research into an afternoon. Then come the bets, and the losers owe a public apology. Referenced: Datacenters 2027: The Year of Acceleration: https://newsletter.semianalysis.com/p/datacenters-2027-the-year-of-acceleration SpaceX 10GW in 2027: https://newsletter.semianalysis.com/p/spacex-10gw-in-2027-why-its-real The Chinese AI Infrastructure Boom: https://newsletter.semianalysis.com/p/the-chinese-ai-infrastructure-boom Claude Code is the Inflection Point: https://newsletter.semianalysis.com/p/claude-code-is-the-inflection-point Chapters: (00:00) Opening (00:53) The 50 Gigawatt Consensus (02:28) Demand Dips, SpaceX Builds (03:37) A Year Ago (05:00) Neoclouds in 2026 (06:53) The Leasing Signal (08:50) How the Work Changed (10:18) Working From Slack (12:45) What Shipped (15:51) One Database (16:17) 2027 Hot Takes (18:24) The $46B Request (19:06) The Cyber Bet (20:43) Neoclouds Struggle (23:15) GPU Rental Prices (25:21) The H100 Bet Predictions and opinions are the speakers' own. Not financial advice.",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "ak0hRffAS_0"
     },
     {
       "source": "Latent Space",
@@ -115,19 +149,6 @@
       "source_type": "rss"
     },
     {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "Why AI Datacenters Are Building Their Own Power Plants",
-      "published_at": "2026-12-24T02:28:34+00:00",
-      "url": "https://www.youtube.com/shorts/SapBQ1FdTl4",
-      "summary": "\"Some campuses stay islands. Some go nuclear. On December 11th, 2026, Texas approved Amazon drawing 1,200 megawatts from the Comanche Peak nuclear plant. That's nearly a million homes, behind a reactor's meter.\" \"Add a gas pipeline, a battery yard, and a command against blowing up power plants. Congratulations. You just built your own utility.\" \"Then the utility calls. Your connection is ready. Your power plant becomes the backup.\" \"So you plug it into the grid. Technically, you have power.\"",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "SapBQ1FdTl4"
-    },
-    {
       "source": "Latent Space",
       "domain": "ai",
       "language": "en",
@@ -174,31 +195,6 @@
       "audio_url": "https://traffic.megaphone.fm/APO2599774914.mp3",
       "feed_url": "https://anchor.fm/s/9603714/podcast/rss",
       "source_type": "rss"
-    },
-    {
-      "source": "Latent Space",
-      "domain": "ai",
-      "language": "en",
-      "title": "[AINews] The $100M market for your company's data",
-      "published_at": "2026-12-23T07:44:11+00:00",
-      "url": "https://latent.space/p/ainews-openhands-micro1/",
-      "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
-      "audio_url": "",
-      "feed_url": "https://www.latent.space/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "Chip Teardown: How Labs Slice Phone Chips to the Nanometer",
-      "published_at": "2026-12-22T22:30:47+00:00",
-      "url": "https://www.youtube.com/shorts/ghxtBiHJBMQ",
-      "summary": "A chip is a skyscraper of wiring, and electrons mostly see the roof. Huawei's Kirin 9030 phone chip has 14 floors of metal.\" \"Fine. You polish away one floor, photograph it, and repeat. This is delayering.\" \"But looking down hides how tall everything is. So you turn it sideways and slice through the transistors. A beam of ions carves the slice as thin as 15 nanometers.\" \"Then you fire electrons straight through it. This is a transmission electron microscope. Now you have a side view of individual transistors. Over 6,000 of those slices stack up to one sheet of paper.",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "ghxtBiHJBMQ"
     },
     {
       "source": "Dwarkesh Patel",
@@ -259,92 +255,13 @@
       "audio_url": "https://traffic.megaphone.fm/PDP9010028082.mp3",
       "feed_url": "https://feeds.megaphone.fm/nopriors",
       "source_type": "rss"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-      "published_at": "2026-12-21T21:09:52+00:00",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "audio_url": "",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "Lenny's Podcast",
-      "domain": "ai",
-      "language": "en",
-      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-      "published_at": "2026-12-21T20:38:06+00:00",
-      "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-      "summary": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
-      "audio_url": "https://api.substack.com/feed/podcast/230225230/cdfbc2f62db229a901b6a5b084b4ab9d.mp3",
-      "feed_url": "https://www.lennysnewsletter.com/feed",
-      "source_type": "rss"
-    },
-    {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "From Xbox to Roblox: The New Rules of Consumer AI",
-      "published_at": "2026-12-21T11:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze",
-      "summary": "a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shifts can teach us about building consumer products in the AI era. Drawing on his experience across Xbox, Zynga, YouTube, Google Assistant, and Roblox, Manuel explains what happens when creation becomes dramatically cheaper, why games and community continue to converge, and how AI could turn creation itself into a form of entertainment. They also revisit the early vision for Google Assistant, what today’s agents get right, and why product taste and judgment become more important, not less, when teams can build almost anything. Resources: Follow Manuel Bronstein on X: https://x.com/mbronstein Manuel Bronstein on LinkedIn: https://www.linkedin.com/in/manuelbronstein Follow Josh Elman on X: https://x.com/joshelman Learn more about Josh Elman at a16z: https://a16z.com/author/josh-elman/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/48800ed2-bad1-4665-972e-06071485e35a/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=48800ed2-bad1-4665-972e-06071485e35a&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
-    },
-    {
-      "source": "Capital Allocators",
-      "domain": "invest",
-      "language": "en",
-      "title": "Year In Review 2026 (EP.533)",
-      "published_at": "2026-12-21T09:00:00+00:00",
-      "url": "https://tedseides.libsyn.com/year-in-review-2026-ep533",
-      "summary": "For this year's annual review, Hank and I cover investment trends and highlights from this year's Summits and the podcast. With the Year in Review, we also kick off our countdown of the most popular episodes of 2026. We'll drop two this week and the top three next week. Wishing you a relaxing, enjoyable, and very happy holiday! AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on Twitter at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant ( ⁠ https://thepodcastconsultant.com ⁠ )",
-      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_Year_in_review_-_AUDIO_V1.mp3?dest-id=482814",
-      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
-      "source_type": "rss"
-    },
-    {
-      "source": "Capital Allocators",
-      "domain": "invest",
-      "language": "en",
-      "title": "Top 5 of 2026: #4: Kieran Goodwin",
-      "published_at": "2026-12-21T08:50:00+00:00",
-      "url": "https://tedseides.libsyn.com/top-5-of-2026-4-kieran-goodwin",
-      "summary": "We're counting down the top 5 episodes of 2026. At #4, it's Kieran Goodwin from Saba Capital. Kieran warned of significant risks in the private credit market in the midst of interval fund redemptions. It's a fun listen, even if his prognostications have not yet played out. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on Twitter at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant ( ⁠ https://thepodcastconsultant.com ⁠ )",
-      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_top_5_-_4_Kieran_Goodwin_-_REPLAY_V2.mp3?dest-id=482814",
-      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
-      "source_type": "rss"
-    },
-    {
-      "source": "Capital Allocators",
-      "domain": "invest",
-      "language": "en",
-      "title": "Top 5 of 2026: #5: Scott Kleinman",
-      "published_at": "2026-12-21T08:40:00+00:00",
-      "url": "https://tedseides.libsyn.com/top-5-of-2026-5-scott-kleinman",
-      "summary": "We're counting down the top 5 episodes of 2026. Coming in at #5 is Scott Kleinman from Apollo. Scott joined Apollo as its 13th employee and tracks the firm's growth over thirty years to the powerhouse it is today . AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on Twitter at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant ( ⁠ https://thepodcastconsultant.com ⁠ )",
-      "audio_url": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_top_5_-_5_Scott_Kleinman_-_REPLAY_V2.mp3?dest-id=482814",
-      "feed_url": "https://rss.libsyn.com/shows/94820/destinations/482814.xml",
-      "source_type": "rss"
-    },
-    {
-      "source": "SemiAnalysis",
-      "domain": "ai",
-      "language": "en",
-      "title": "How to Build AI Memory (HBM)",
-      "published_at": "2026-12-21T02:37:24+00:00",
-      "url": "https://www.youtube.com/shorts/vHFFtRy5NPg",
-      "summary": "HBM is 12 memory chips stacked on top of each other. Getting them there is the hard part. \"Each HBM4 stack talks over 2,048 data wires. So the stacks sit beside the GPU, on a slab of silicon full of wiring. This is an interposer.\" \"Nvidia's Rubin GPU uses eight stacks, for 288 gigabytes. Now you have 18 MacBook Airs of memory next to one chip.\" \"The first HBM shipped in 2015, on an AMD graphics card for gaming. It had 4 gigabytes. Rubin has 72 times that.\" \"Add a grinder, a slab of silicon, and one very nervous person in charge of dust. Congratulations. You just built an HBM stack. Which, technically, is still 12 memory chips stacked on top of each other.\"",
-      "audio_url": "",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
-      "source_type": "youtube",
-      "video_id": "vHFFtRy5NPg"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "SemiAnalysis",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
+      "error": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg: HTTP Error 503: Service Unavailable"
+    }
+  ]
 }
