@@ -1,9 +1,21 @@
 {
-  "generated_at": "2027-01-01T02:21:57.833972+00:00",
+  "generated_at": "2027-01-02T02:22:43.020001+00:00",
   "lookback_hours": 168,
   "source_count": 13,
   "item_count": 22,
   "podcasts": [
+    {
+      "source": "a16z",
+      "domain": "ai",
+      "language": "en",
+      "title": "REPLAY: Why We Should Be Optimistic About the Future [Jan, 2020]",
+      "published_at": "2027-01-01T23:04:09+00:00",
+      "url": "https://a16z.simplecast.com/episodes/replay-why-we-should-be-optimistic-about-the-future-jan-2020-4z3F8KSt",
+      "summary": "Many skeptics thought the internet would never reach mass adoption, but today it’s shaping global culture, is integral to our lives -- and it's just the beginning. In this conversation from our 2019 innovation summit, Kevin Kelly (Founding Executive Editor, WIRED magazine) and Marc Andreessen sit down to discuss the evolution of technology, key trends, and why they're the most optimistic people in the room. Resources: Find Kevin on X: https://x.com/kevin2kelly Find Marc on X: https://x.com/pmarca Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/cfbf2968-b9b1-4dc5-b715-48925e2e9d9a/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=cfbf2968-b9b1-4dc5-b715-48925e2e9d9a&feed=JGE3yC0V",
+      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
+      "source_type": "rss"
+    },
     {
       "source": "Latent Space",
       "domain": "ai",
@@ -259,18 +271,6 @@
       "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf_KhBXw5TIV0A7butjgFhg",
       "source_type": "youtube",
       "video_id": "rfLgMnNM0JY"
-    },
-    {
-      "source": "a16z",
-      "domain": "ai",
-      "language": "en",
-      "title": "REPLAY: Inside Apple Software Design [2019]",
-      "published_at": "2026-12-25T11:00:00+00:00",
-      "url": "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM",
-      "summary": "How do you make typing on glass feel natural? Former Apple software engineer Ken Kocienda joins Frank Chen to explain how the iPhone team tackled the touchscreen keyboard and how Apple developed software under Steve Jobs. Ken takes us from the early days of building Safari to the first iPhone, describing how teams were organized, what it was like to demo for Jobs, and how Apple’s secrecy shaped the way engineers collaborated. The conversation gets into the design decisions and working habits behind products people now use every day. Resources: Follow Ken Kocienda on X: https://x.com/kocienda Ken Kocienda on LinkedIn: https://www.linkedin.com/in/kenkocienda Original a16z episode and transcript: https://a16z.com/podcast/inside-apple-software-design/ Stay Updated: Find a16z on YouTube: YouTube Find a16z on X Find a16z on LinkedIn Listen to the a16z Show on Spotify Listen to the a16z Show on Apple Podcasts Follow our host: https://twitter.com/eriktorenberg Please note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7fa99e20-6cad-43b4-8c24-41484536a362/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7fa99e20-6cad-43b4-8c24-41484536a362&feed=JGE3yC0V",
-      "feed_url": "https://feeds.simplecast.com/JGE3yC0V",
-      "source_type": "rss"
     }
   ],
   "errors": []
